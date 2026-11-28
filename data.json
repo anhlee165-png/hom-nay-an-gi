@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-28T20:30:30.000Z",
+ "updated": "2026-11-28T20:31:14.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -333,6 +333,13 @@
    "name": "Cầu Giấy",
    "lat": 21.0333,
    "lng": 105.79,
+   "sf": "ha-noi"
+  },
+  {
+   "id": "ha-noi-nam-tu-liem",
+   "name": "Nam Từ Liêm",
+   "lat": 21.018,
+   "lng": 105.765,
    "sf": "ha-noi"
   }
  ],
@@ -39215,6 +39222,562 @@
    "cityId": "ha-noi-cau-giay",
    "links": [
     "https://spf.shopee.vn/6VPn9e7l5h"
+   ],
+   "tags": [
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1602",
+   "name": "Bánh Mì Cay Hải Phòng, Xôi Đặc Biệt & Đồ Ăn Vặt - Ly Béo",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/8AY1AOdYoO"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì",
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1603",
+   "name": "Bánh Cuốn Nóng, Mỳ Gà Tần & Bún Chả - Đại Mỗ",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/gS0C6FVTQ"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "mì gà tần",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1604",
+   "name": "Anh Khải Bánh Cuốn, Bún Chả & Gà Tần",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/60TWYFIY7k"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1605",
+   "name": "Bún Bò Huế 65 & Bánh Mì Cay Hải Phòng - Phố Nhổn",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/50azLlyeOJ"
+   ],
+   "tags": [
+    "bánh mì",
+    "bún bò",
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1606",
+   "name": "Bánh Mì Phúc Anh - Bánh Mì Que & Thịt Xiên Nướng",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/60TWYLyk3K"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1607",
+   "name": "Lòng Trần Cháo - Phở Gà & Bún Đậu Mẹt - Mễ Trì Thượng",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/60TWb9glp2"
+   ],
+   "tags": [
+    "phở",
+    "bún đậu",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1608",
+   "name": "Thu Hường - Bún, Miến, Phở & Cháo Gà",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/W8a4ObPLT"
+   ],
+   "tags": [
+    "phở",
+    "cháo gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1609",
+   "name": "Bún Riêu Cua Vị Xưa - 124 Phố Hoè Thị",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/80EayIZHsa"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1610",
+   "name": "Cơm Tấm Sườn Nướng Chú Cọ - Cổng Làng Phú Đô Đường Lê Quang Đạo",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/2LaEDcQoqs"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1611",
+   "name": "MC Phố Bún - Bún Bò Huế & Bún Đậu Mẹt - 20 Mễ Trì Hạ",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/60TWYb0emx"
+   ],
+   "tags": [
+    "bún bò",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1612",
+   "name": "Bún Bò Huế - Lê Quang Đạo",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/80EaxvHyQV"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1613",
+   "name": "Lan Hương - Bún Cá Cay & Bánh Đa Cá Hải Phòng",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/6AmwjwfvWl"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1614",
+   "name": "Chân Gà Sốt Thái, Mì Xào Linh Thư - Nhân Mỹ",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/40iSEkulQC"
+   ],
+   "tags": [
+    "mì xào",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1615",
+   "name": "Nem Nướng Nha Trang & Chân Cánh Gà - Quán Gia Đình - Lê Quang Đạo",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/7AfTwmcVlb"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1616",
+   "name": "Bánh Mỳ Donner Kebab Bánh Mỳ Vũ - Ăn Vặt - Phú Mỹ",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/3VmBbq8KMy"
+   ],
+   "tags": [
+    "kebab",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1617",
+   "name": "Giona - Cơm Gà Xối Mỡ, Sốt Me & Cay - Mễ Trì",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/7fbkX2f0A7"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1618",
+   "name": "Cơm Gà Xối Mắm - Tân Mỹ",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/114qeNKVKK"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1619",
+   "name": "Cơm Rang Mắm - Thiên Hiền",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/2BGnyymDS5"
+   ],
+   "tags": [
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1620",
+   "name": "Cơm Rang Ngon - Phú Đô",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/2BGo28PPil"
+   ],
+   "tags": [
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1621",
+   "name": "Quang Anh - Bánh Cuốn Nóng, Bún Chả & Gà Tần - Mỹ Đình",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/5qA6PHsI47"
+   ],
+   "tags": [
+    "bún chả",
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1622",
+   "name": "Bún Chả Hà Thành - Mễ Trì",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/Lp9rGttRx"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1623",
+   "name": "Bún Đậu Bạn Tôi - Bún Đậu Mắm Tôm - Hồ Tùng Mậu",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/8pnhv5pDjE"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1624",
+   "name": "Bún Đậu Mẹt - Ngõ 80 Xuân Phương",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/9V3Okh33m1"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1625",
+   "name": "Mỳ Cay Seoul 38 - Trà Sữa",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/70M3jmuaGp"
+   ],
+   "tags": [
+    "mì cay",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1626",
+   "name": "Ốc, Lẩu & Nướng 4 Mùa",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/7Kyu99t1oi"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1627",
+   "name": "Lẩu Hải Sản - Mực Nướng - Hàu Nướng - Miếu Đầm",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/3LSlNzZA18"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1628",
+   "name": "Nem Chua Rán GenZ, Chân Gà Sốt Thái & Chân Gà Sả Tắc - Bếp Nhà Còi",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/3B9LB0gAqq"
+   ],
+   "tags": [
+    "chân gà",
+    "nem chua rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1629",
+   "name": "Bếp Lê Na - Bánh Tráng, Mỳ Trộn Indomie",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/9fMouQEKSx"
+   ],
+   "tags": [
+    "indomie",
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1630",
+   "name": "Mì Trộn Indomie & Ăn Vặt Online - Nguyễn Văn Giáp",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/1gKXR3eV4l"
+   ],
+   "tags": [
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1631",
+   "name": "bbq Chicken - Gà rán Hàn Quốc - Vinhome Gardenia Hàm Nghi",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/1gKXRY1NB5"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1632",
+   "name": "Tiệm Trà Chanh & Sinh Tố 1989 - Trà Sữa, Chè & Bún Đậu",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/114qei6S8V"
+   ],
+   "tags": [
+    "chè",
+    "bún đậu",
+    "trà sữa",
+    "sinh tố",
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1633",
+   "name": "Quán Cô Béo - Xoài, Cóc Bao Tử & Hoa Quả Dầm - Ngõ 31 Phùng Khoang",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/40iSARcGOO"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1634",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - Hateco Apollo Hà Nội",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/5LDpkWy95N"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1635",
+   "name": "Ca Tri Ần - Trà Sữa & Cà Phê - Hồ Tùng Mậu",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/30puzQuWrB"
+   ],
+   "tags": [
+    "cà phê",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1636",
+   "name": "Trà Sữa TocoToco - Vincom Mega Mall Vinhomes Smart City",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/5AuPbAY18Q"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1637",
+   "name": "NgoanHiHi - Trà Trái Cây Tươi, Nước Ép & Mỳ Thái Tomyum",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/9fMoueurf7"
+   ],
+   "tags": [
+    "trà trái cây",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1638",
+   "name": "Bánh Mì - Nước Ép Hấu Iu Dấu",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/7VIKPbYiwc"
+   ],
+   "tags": [
+    "nước ép",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1639",
+   "name": "Trà Chanh Smile",
+   "area": "Q. Nam Từ Liêm",
+   "city": "Nam Từ Liêm",
+   "cityId": "ha-noi-nam-tu-liem",
+   "links": [
+    "https://spf.shopee.vn/60TWYxezYg"
    ],
    "tags": [
     "trà chanh"
