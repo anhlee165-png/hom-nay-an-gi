@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-27T16:06:53.000Z",
+ "updated": "2026-11-28T20:29:40.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -319,6 +319,13 @@
    "name": "Hà Đông",
    "lat": 20.9714,
    "lng": 105.7788,
+   "sf": "ha-noi"
+  },
+  {
+   "id": "ha-noi-long-bien",
+   "name": "Long Biên",
+   "lat": 21.047,
+   "lng": 105.888,
    "sf": "ha-noi"
   }
  ],
@@ -38201,6 +38208,388 @@
    ],
    "tags": [
     "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1532",
+   "name": "Bánh Cuốn Thu Thảo - Phúc Lợi",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/9V3OlNkjB2"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1533",
+   "name": "Bánh Mỳ Ơ",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/3LSlQ1Iyoq"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1534",
+   "name": "Mỳ Cay, Bánh Mỳ & Hoa Quả - Ngọc Thụy",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/2qWUqn3yPC"
+   ],
+   "tags": [
+    "bánh mì",
+    "mì cay",
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1535",
+   "name": "Phở Hường Gà",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/2LaEDZk2iX"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1536",
+   "name": "Phở Khải - Ngọc Lâm",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/6VPnBebHCS"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1537",
+   "name": "Bún Riêu Cua, Chân & Cánh Gà Nướng - 253C Ngọc Lâm",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/3g5bmAPY7o"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1538",
+   "name": "Bà Mậu Béo - Súp Gà & Tào Phớ - Ô Cách",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/8VArZUD6yG"
+   ],
+   "tags": [
+    "súp gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1539",
+   "name": "Bún Bò Trộn Hà Nội Cs2 - Ô Cách",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/8AY195sxMt"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1540",
+   "name": "Bún Cá Măng Cay 99 - Việt Hưng",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/1Lhh2An7Lb"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1541",
+   "name": "Hoa Mộc Quán - Cơm Văn Phòng & Cơm Gà - 85b Nguyễn Văn Hưởng",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/8AY1AKFbRR"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1542",
+   "name": "Bún Chả Tre",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/BVjdjBoWd"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1543",
+   "name": "Bún Chả Cô Kim - Nguyễn Lam",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/9AQYMHCopC"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1544",
+   "name": "Bún Đậu Ngon - Sài Đồng",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/2gD4ZQTykR"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1545",
+   "name": "Bún Đậu Gỏi Cuốn Nguyễn Lam - Kinh Doanh Đồ Ăn Đồ Uống - Nguyễn Lam",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/8KrRMTeBJn"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1546",
+   "name": "Dừa Food - Bún Đậu Mắm Tôm, Gà Ủ Muối & Đồ Ăn Vặt",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/W8a2SGaMV"
+   ],
+   "tags": [
+    "gà ủ muối",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1547",
+   "name": "Phong Ngân - Lẩu & Nướng - Long Biên 1",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/AUvvv7Q07v"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1548",
+   "name": "Lẩu Ship Online Hạnh Nguyễn",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/2LaEFhxKsc"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1549",
+   "name": "IC Food - Mỳ Trộn Indomie - Ô Cách",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/2qWUoyfVWC"
+   ],
+   "tags": [
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1550",
+   "name": "Miu Ăn Vặt - Bánh Tráng Trộn - Phố Hoàng Như Tiếp",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/6VPn907HRo"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1551",
+   "name": "Sữa Chua Trân Châu Hạ Long - Ngô Gia Tự",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/3qP1y5d0e4"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1552",
+   "name": "Quán Online Yu Duong - Cafe Muối & Sữa Chua Trân Châu - Vũ Xuân Thiều",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/6fjDPVTLfM"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1553",
+   "name": "Hoa Quả 88 - Ngọc Thụy",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/8VArWxfP0n"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1554",
+   "name": "Phê La - Trà & Cà Phê Đặc Sản - Nguyễn Văn Cừ",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/2qWUp8kGdW"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1555",
+   "name": "Tiệm Cà Phê Giấy - Nguyễn Văn Linh",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/2BGo3i705a"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1556",
+   "name": "Trà Sữa Mixue - 75 Trường Lâm",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/9pgF6XmaG1"
+   ],
+   "tags": [
+    "trà sữa",
+    "mixue"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1557",
+   "name": "Đô Đô - Trà Sữa Đồng Giá - Ngọc Trì",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/20xNmaIQG2"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1558",
+   "name": "Vịt Quay Ông Thú - Cơm Tối & Nhậu Chiều",
+   "area": "Q. Long Biên",
+   "city": "Long Biên",
+   "cityId": "ha-noi-long-bien",
+   "links": [
+    "https://spf.shopee.vn/7fbkaSz1iD"
+   ],
+   "tags": [
+    "đồ nhậu"
    ],
    "hidden": false
   }
