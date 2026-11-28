@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-28T20:29:40.000Z",
+ "updated": "2026-11-28T20:30:30.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -326,6 +326,13 @@
    "name": "Long Biên",
    "lat": 21.047,
    "lng": 105.888,
+   "sf": "ha-noi"
+  },
+  {
+   "id": "ha-noi-cau-giay",
+   "name": "Cầu Giấy",
+   "lat": 21.0333,
+   "lng": 105.79,
    "sf": "ha-noi"
   }
  ],
@@ -38590,6 +38597,627 @@
    ],
    "tags": [
     "đồ nhậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1559",
+   "name": "Bình Gà - Gà Tươi & Xôi Gà",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/gS0CUgB7S"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1560",
+   "name": "Xôi Ngọc - Yên Hòa",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/9pgF9JwIeB"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1561",
+   "name": "Bánh Cuốn Nóng & Bún Chả Minh Huyền - Dương Quảng Hàm",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/AKcViEFT0V"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1562",
+   "name": "Bánh Mì Sài Gòn Tuấn Khang - Nguyễn Khang",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/6L6MwQVpYJ"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1563",
+   "name": "Bánh Mì Sài Gòn Cô Ba",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/3g5blp4Kmc"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1564",
+   "name": "Song Sinh - Phở Bò Gia Truyền",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/8VArWIABaT"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1565",
+   "name": "Huỳnh Oanh - Phở Bò Nam Định & Bún Bò Huế - 192 Nguyễn Đình Hoàn",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/4qHZABTuMX"
+   ],
+   "tags": [
+    "phở",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1566",
+   "name": "Bún Riêu Mýt - Bún Riêu Thịt Nướng & Bún Cá Chấm - 247 Trần Cung",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/60TWapoVOM"
+   ],
+   "tags": [
+    "bún riêu",
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1567",
+   "name": "BÚN RIÊU 37 - LẨU RIÊU CUA - 67 Phố Trung Kính",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/2LaEF5Y7rn"
+   ],
+   "tags": [
+    "bún riêu",
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1568",
+   "name": "Bánh Canh Ghẹ Út Còi - Duy Tân",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/6L6N0SVlLF"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1569",
+   "name": "Tiệm Mẹ Bia - Nước Ép, Cháo Sườn & Đồ Ăn Vặt - Nghĩa Tân",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/7VIKLBKdGc"
+   ],
+   "tags": [
+    "cháo sườn",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1570",
+   "name": "Bún Bò Huế 2Bro - Trần Thái Tông",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/qlQO4SiXz"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1571",
+   "name": "Du Food - Cháo Ếch Singapore, Cơm Chiên & Mỳ Xào - Cầu Giấy",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/4VeiljVT6Y"
+   ],
+   "tags": [
+    "mì xào",
+    "ếch"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1572",
+   "name": "Bảo Phong - Phở Bò, Cơm Rang & Mì Xào - Số 61 Nguyễn Khả Trạc",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/9078BJJFPy"
+   ],
+   "tags": [
+    "mì xào",
+    "phở",
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1573",
+   "name": "Hắt 2 Ô - Nem Nướng Nha Trang - Xuân Thủy",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/8VArWRQlHA"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1574",
+   "name": "Mỳ Cay 7 Cấp Độ - Nem Nướng Nha Trang - Trung Kính",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/40iSAbXOml"
+   ],
+   "tags": [
+    "nem nướng",
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1575",
+   "name": "Cơm Gà Sốt Cay, Cơm Trộn Cá Ngừ & Đồ Ăn Hàn - Moon 76",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/4qHZCNwQc7"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1576",
+   "name": "Kcc - Phở & Cơm Gà Xối Mắm - Trần Thái Tông",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/6q2dbqsNCF"
+   ],
+   "tags": [
+    "cơm gà",
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1577",
+   "name": "Phở Bò & Cơm Rang - Trần Thái Tông",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/4fy90syj8E"
+   ],
+   "tags": [
+    "cơm rang",
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1578",
+   "name": "Bún Chả Vân - Trần Thái Tông",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/9fMovGrtA5"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1579",
+   "name": "Thắng Hồng - Bún Chả & Nem Cua Bể - Nguyễn Ngọc Vũ",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/2gD4cAEzxE"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1580",
+   "name": "Bún Đậu Phố - Bún Đậu Mắm Tôm",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/1BOGpmNiuK"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1581",
+   "name": "Bún Đậu Mẹt Hồng Vân - Bún - Nguyễn Ngọc Vũ",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/40iSDMQTAw"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1582",
+   "name": "Gỏi Nhà Kem - Gỏi Cuốn, Phở Cuốn & Bún Trộn - Cầu Giấy",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/4LLIbmT9fI"
+   ],
+   "tags": [
+    "phở cuốn",
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1583",
+   "name": "Lẩu Ếch Đồng Quê - Trần Bình",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/3B9LBmInVT"
+   ],
+   "tags": [
+    "lẩu",
+    "ếch"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1584",
+   "name": "Bếp Phượng - Xôi, Mỳ & Lẩu",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/60TWbrlTag"
+   ],
+   "tags": [
+    "lẩu",
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1585",
+   "name": "Quán Hùng Béo - Mỳ Trộn Indomie & Đồ Ăn Vặt - Doãn Kế Thiện",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/7KyuBdwkPu"
+   ],
+   "tags": [
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1586",
+   "name": "Anh Gió Đồ Ăn Vặt - Nem Chua Rán, Xiên Que & Đồ Ăn Vặt - Nguyễn Khánh Toàn",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/5fqg9RgGSy"
+   ],
+   "tags": [
+    "nem chua rán",
+    "xiên que"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1587",
+   "name": "Nem Chua Rán Tạm Thương - Duy Tân",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/BVjfDZDQg"
+   ],
+   "tags": [
+    "nem chua rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1588",
+   "name": "Mix Chicken - Gà Rán - Trần Quốc Vượng",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/5LDplRrYCh"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1589",
+   "name": "Chicken88 - Gà Rán & Đồ Ăn Hàn Quốc - Nguyễn Khang",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/7KyuCbGhnc"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1590",
+   "name": "Tiệm Ăn Vặt AV - Bánh Mì & Bánh Tráng Phơi Sương",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/8AY18qQMsX"
+   ],
+   "tags": [
+    "bánh tráng",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1591",
+   "name": "Linh Hoa Quán - Chè, Ốc & Các Món Ăn Vặt",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/5qA6M6b8vS"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1592",
+   "name": "Chè Thái Lan Sweet Spoon - Yên Hòa",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/2qWUmeOwvB"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1593",
+   "name": "Trái Cây Nhập Khẩu Juli Fruits - Trái Cây - Ngõ 38 Đường Nguyễn Văn Huyên",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/6L6MxeRWqj"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1594",
+   "name": "Aventus Coffee - 47 Trần Thái Tông",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/1CJTT42oD"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1595",
+   "name": "The Coffee House - 03 Trung Hòa",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/3qP22sPWXi"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1596",
+   "name": "Royal Tea - Trà Sữa Trân Châu - Nguyễn Thị Định",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/6AmwkV0lu5"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1597",
+   "name": "Trà Sữa Te Amo - 147 Cầu Giấy",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/40iSEhb0Yz"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1598",
+   "name": "Tiệm Nhà Dâu - Gỏi Cuốn & Nước Ép Đà Lạt - Trần Quốc Hoàn",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/8pnhyvCD0M"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1599",
+   "name": "Sung Juice - Sinh Tố & Nước Ép Nguyên Chất - Trần Cung",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/9pgFBg8Gkm"
+   ],
+   "tags": [
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1600",
+   "name": "Chè Ngon Bốn Mùa - Nước Ép & Sinh Tố",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/80Eb0LwZiM"
+   ],
+   "tags": [
+    "sinh tố",
+    "chè",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1601",
+   "name": "Anh Bán Trà - Trà Chanh Đậm Vị",
+   "area": "Q. Cầu Giấy",
+   "city": "Cầu Giấy",
+   "cityId": "ha-noi-cau-giay",
+   "links": [
+    "https://spf.shopee.vn/6VPn9e7l5h"
+   ],
+   "tags": [
+    "trà chanh"
    ],
    "hidden": false
   }
