@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T04:31:29.000Z",
+ "updated": "2026-11-29T17:38:50.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -361,6 +361,13 @@
    "name": "Tân Bình",
    "lat": 10.802,
    "lng": 106.653,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-binh-thanh",
+   "name": "Bình Thạnh",
+   "lat": 10.805,
+   "lng": 106.71,
    "sf": "ho-chi-minh"
   }
  ],
@@ -41458,6 +41465,416 @@
    "cityId": "ho-chi-minh-tan-binh",
    "links": [
     "https://spf.shopee.vn/30pvOfqp7B"
+   ],
+   "tags": [
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1756",
+   "name": "Bánh Cuốn 16",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/4LLJXSbma4"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1757",
+   "name": "Bánh Mì - Giò Chả Ngọc Linh",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/70M4f9jWhL"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1758",
+   "name": "Bánh Mì Caro - 75 Xô Viết Nghệ Tĩnh",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/8pniqoSFe9"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1759",
+   "name": "Bún Riêu & Canh Bún - 75 Nguyễn Công Trứ",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/9zzgEVKGsc"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1760",
+   "name": "Hiền - Bánh Canh Cua",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/6AmxdLikMc"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1761",
+   "name": "Cơm Tấm Cô Thanh - Nguyễn Lâm",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/9V3PfuhGnQ"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1762",
+   "name": "Cơm Tấm Hiển Mập - Cơm Tấm - 246 Bùi Hữu Nghĩa",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/1gKYM3Bqzm"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1763",
+   "name": "Phá Lấu 55 - Phá Lấu , Há Cảo Chiên & Cút Lộn Xào Me - Vạn Kiếp",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/8VAsTxf2JQ"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1764",
+   "name": "Bún Bò Huế Chị Em",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/1W187cZhMT"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1765",
+   "name": "Bún Bò Sườn Bò & Bò Kho - Bếp Anh Xã",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/5qA7JHNbRo"
+   ],
+   "tags": [
+    "bún bò",
+    "bò kho"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1766",
+   "name": "Nem Nướng Nha Trang Bảo Ngọc - 132/103 Nguyễn Hữu Cảnh",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/2LaF89aYos"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1767",
+   "name": "Đệ Nhất Quán - Bún Đậu Mắm Tôm",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/114rVMHmbR"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1768",
+   "name": "Vua Bún - Bún Thịt Nướng & Bún Nước Tương",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/6fjEFHC6L5"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1769",
+   "name": "Kaiqua - Mì Cay Khô Hàn Quốc",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/9KjzQEfEFT"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1770",
+   "name": "Tiệm Lẩu Cù Lao",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/2gD5WDMlVO"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1771",
+   "name": "Lẩu Dê Tài Ký - 154 Bình Lợi",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/3qP2vIh5Lo"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1772",
+   "name": "Cái Tiệm Chân Gà - Ăn Vặt - Phan Văn Trị",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/4fy9ueVZNh"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1773",
+   "name": "Team Ăn Vặt - Mì Trộn, Lạp Xưởng Nướng Đá & Gà Rán - Điện Biên Phủ",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/5VXGreYPkf"
+   ],
+   "tags": [
+    "gà rán",
+    "lạp xưởng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1774",
+   "name": "Bánh Tráng Trộn & Ăn Vặt Hồng Anh - Võ Duy Ninh",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/3LSmI9UPHf"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1775",
+   "name": "BTM - Bánh Tráng SaTế Muối - Nguyễn Gia Trí",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/6VPo55De8k"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1776",
+   "name": "Ăn Vặt 33 Vạn Kiếp - Xiên Que Tự Chọn - Phường Gia Định",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/1LhhxRpgl5"
+   ],
+   "tags": [
+    "xiên que"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1777",
+   "name": "Ăn Vặt & Trái Cây Cắt Sẵn - Bin LaDen",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/6q2eUiiC4v"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1778",
+   "name": "Nguyên Fruit - Trái Cây Nhập Khẩu, Giỏ Quà & Trái Cây Mix",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/40iT7e70Iv"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1779",
+   "name": "wala cà phê - Bình Thạnh",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/1qdyV5ed79"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1780",
+   "name": "Be.U Matcha - Tea & Coffee - Mặt Tiền Chung Cư Ngô Tất Tố",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/6VPo6A7LKj"
+   ],
+   "tags": [
+    "cà phê",
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1781",
+   "name": "Trà Sữa Mẹ Nấu Tớ Bán - Chi Nhánh 1",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/6fjEGhOx0i"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1782",
+   "name": "Elior Original Taste - Sữa Đậu Nành & Trà Sữa",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/8pnir9sD4O"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1783",
+   "name": "Uy Bình - Sinh Tố & Nước Ép - Đường D5",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/9V3Ph35aGr"
+   ],
+   "tags": [
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1784",
+   "name": "Sinh Tố Boi",
+   "area": "Q. Bình Thạnh",
+   "city": "Bình Thạnh",
+   "cityId": "ho-chi-minh-binh-thanh",
+   "links": [
+    "https://spf.shopee.vn/AKcWgqk8I0"
    ],
    "tags": [
     "sinh tố"
