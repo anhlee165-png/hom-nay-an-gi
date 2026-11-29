@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:55:51.000Z",
+ "updated": "2026-11-29T17:55:53.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -466,6 +466,13 @@
    "name": "Liên Chiểu",
    "lat": 16.08,
    "lng": 108.15,
+   "sf": "da-nang"
+  },
+  {
+   "id": "da-nang-cam-le",
+   "name": "Cẩm Lệ",
+   "lat": 16.015,
+   "lng": 108.2,
    "sf": "da-nang"
   }
  ],
@@ -44575,6 +44582,118 @@
    "tags": [
     "trà sữa",
     "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1967",
+   "name": "Xôi Gà, Xôi Thịt & Sữa - Văn Tiến Dũng",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/2Vtg9KCHzt"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1968",
+   "name": "Bún Bò Huế Mụ Rơi - Bún Bò - Tôn Đản",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/6q2fJ2gg6u"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1969",
+   "name": "Bún Bò Huế - Đông Ba Quán",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/114sMTArrO"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1970",
+   "name": "BÚN ĐẬU MẮM TÔM - GIA MIN - 112 VĂN TIẾN DŨNG",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/9AQa5WRZaq"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1971",
+   "name": "Mỳ Cay, Tokbokki & Mỳ Trộn - Chung Cư Văn Tiến Dũng",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/80EcgSl8M7"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1972",
+   "name": "Trà Sữa Nhím - Tôn Đản",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/6L6OhXNEqu"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1973",
+   "name": "Mr. Quý - Nước Dừa & Trà Sữa - Văn Tiến Dũng",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/3qP3jZufV3"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1974",
+   "name": "Bún Mắm & Nước Ép Cô Hiền - Chợ Cẩm Lệ",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/7VIM6Fzr8A"
+   ],
+   "tags": [
+    "nước ép"
    ],
    "hidden": false
   }
