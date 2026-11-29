@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:39:16.000Z",
+ "updated": "2026-11-29T17:39:18.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -431,6 +431,13 @@
    "name": "Quận 7",
    "lat": 10.737,
    "lng": 106.722,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-quan-8",
+   "name": "Quận 8",
+   "lat": 10.74,
+   "lng": 106.665,
    "sf": "ho-chi-minh"
   }
  ],
@@ -43995,6 +44002,90 @@
    ],
    "tags": [
     "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1929",
+   "name": "Cơm Tấm Cô Quế - Cơm Trưa - Bùi Minh Trực",
+   "area": "Quận 8",
+   "city": "Quận 8",
+   "cityId": "ho-chi-minh-quan-8",
+   "links": [
+    "https://spf.shopee.vn/8pnioSuQgo"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1930",
+   "name": "Chị Gà - Cơm Tấm - Phạm Thế Hiển",
+   "area": "Quận 8",
+   "city": "Quận 8",
+   "cityId": "ho-chi-minh-quan-8",
+   "links": [
+    "https://spf.shopee.vn/5qA7J5xFSg"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1931",
+   "name": "Bún Chả Hà Nội Hoàng Linh 1 - Bún Chả - Bông Sao",
+   "area": "Quận 8",
+   "city": "Quận 8",
+   "cityId": "ho-chi-minh-quan-8",
+   "links": [
+    "https://spf.shopee.vn/3VmCSeHt2u"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1932",
+   "name": "Chị Hương - Bánh Tráng Chấm Trứng Bơ",
+   "area": "Quận 8",
+   "city": "Quận 8",
+   "cityId": "ho-chi-minh-quan-8",
+   "links": [
+    "https://spf.shopee.vn/20xOhUWHKV"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1933",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - Parc Mall Tạ Quang Bửu",
+   "area": "Quận 8",
+   "city": "Quận 8",
+   "cityId": "ho-chi-minh-quan-8",
+   "links": [
+    "https://spf.shopee.vn/8fUIc78vPa"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1934",
+   "name": "Trà Sữa TuiBao - Liên Tỉnh 5",
+   "area": "Quận 8",
+   "city": "Quận 8",
+   "cityId": "ho-chi-minh-quan-8",
+   "links": [
+    "https://spf.shopee.vn/qlRKxvvAO"
+   ],
+   "tags": [
+    "trà sữa"
    ],
    "hidden": false
   }
