@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:39:13.000Z",
+ "updated": "2026-11-29T17:39:16.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -424,6 +424,13 @@
    "name": "Quận 6",
    "lat": 10.747,
    "lng": 106.635,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-quan-7",
+   "name": "Quận 7",
+   "lat": 10.737,
+   "lng": 106.722,
    "sf": "ho-chi-minh"
   }
  ],
@@ -43520,6 +43527,474 @@
    ],
    "tags": [
     "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1896",
+   "name": "Xôi 5 Sao - Xôi Gà & Xôi Mặn",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/8pnis1EBAP"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1897",
+   "name": "Xôi Ông Lộc - Huỳnh Tấn Phát",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/5fqh768lkd"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1898",
+   "name": "Bánh Cuốn & Bánh Ướt Nóng Ị - Huỳnh Tấn Phát",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/80EbtDUrjw"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1899",
+   "name": "Xích Ký - Bánh Mì & Bánh Hỏi Heo Quay - Lê Văn Lương",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/8pniooyGDf"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1900",
+   "name": "KEBAB NHẬT DUY - Bánh Mì Thổ Nhĩ Kỳ - 11 Đường Số 10",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/6L6Nu1rVJ1"
+   ],
+   "tags": [
+    "bánh mì",
+    "kebab"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1901",
+   "name": "Linh Trang Anh - Phở Gà & Bún Thang Phố Cổ Hà Nội - Đường 79",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/8fUIcYNNy9"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1902",
+   "name": "Phở SOL - Cảnh Viên",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/gS16xeGeg"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1903",
+   "name": "Bún Riêu Chị Đẹp Q7 - Lâm Văn Bền",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/4LLJSy3aDd"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1904",
+   "name": "BÁNH CANH CUA ĐỒNG 491 - Bánh Canh Cua Đồng Bột Gạo - Lê Văn Lương",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/4LLJWQwtL0"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1905",
+   "name": "Cơm Tấm Ngọc Lý",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/9fMprL8HeN"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1906",
+   "name": "Súp Cua Há Cảo Cô Tiên - 520 Nguyễn Thị Thập",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/5VXGuxLrZu"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1907",
+   "name": "Tiệm Ăn Năm Xưa - Bún Bò Huế & Bò Kho - Q7",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/6L6Ns6Lce9"
+   ],
+   "tags": [
+    "bún bò",
+    "bò kho"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1908",
+   "name": "Nem Nướng Ninh Hòa Út Hương - 511B Huỳnh Tấn Phát",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/5AuQSKIBsI"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1909",
+   "name": "Bún Nước Lèo Sóc Trăng, Bánh Xèo & Bánh Khọt - Quán Ăn Miền Tây 83",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/60TXTQxhlG"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1910",
+   "name": "Chú Rùa - Cơm Gà & Miến Trộn Hàn Quốc - Nguyễn Thị Thập",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/6VPo26lgB7"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1911",
+   "name": "Việt Hương - Bún Đậu Mắm Tôm & Bún Chả Hà Nội",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/60TXR4nf1V"
+   ],
+   "tags": [
+    "bún chả",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1912",
+   "name": "Gỏi Cuốn & Bún Thịt Nướng Bảo Ngọc",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/5qA7JzFjFl"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1913",
+   "name": "Hẻm Đà Lạt - Bánh Ướt Lòng Gà Đà Lạt - Nguyễn Thị Thập",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/1qdyTd9gQy"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1914",
+   "name": "SaSin - Mì Cay 7 Cấp Độ Hàn Quốc - Nguyễn Thị Thập",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/3B9M4dD4uC"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1915",
+   "name": "Lu Na - Mì Cay & Ăn Vặt - Đường Số 8",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/8KrSI8cLsI"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1916",
+   "name": "PHÚ YÊN QUÁN - Lẩu Gà Lá É Phú Yên - Nguyễn Thị Thập",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/5LDqhRRUlx"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1917",
+   "name": "Lẩu Gà Lá É, Chân Gà Sốt Thái & Gà Phú Yên - Trần Xuân Soạn",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/4fy9uSNuC0"
+   ],
+   "tags": [
+    "lẩu",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1918",
+   "name": "Gà Rán & Burger Lotteria - Huỳnh Tấn Phát",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/9zzgBzLgu4"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1919",
+   "name": "GÀ RÁN SWEET CHICKEN - ĐƯỜNG SỐ 79",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/90791ToX6j"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1920",
+   "name": "Kim Loan - Bánh Tráng & Ăn Vặt Quận 7",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/8KrSFBuFM8"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1921",
+   "name": "Bếp Nhà Ngân - Bánh Tráng & Trà Sữa - Nguyễn Thị Thập",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/7AfUraXPXB"
+   ],
+   "tags": [
+    "bánh tráng",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1922",
+   "name": "TUTIMI - Milo Dầm - Trà Sữa & Cà Phê - Bùi Văn Ba",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/7Kyv1qZxJo"
+   ],
+   "tags": [
+    "cà phê",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1923",
+   "name": "K Coffee - 5 Hưng Phước 4",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/AAJ6Qj4x2h"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1924",
+   "name": "OHAR - Trà Sữa Thảo Mộc, Trà Thảo Mộc & Cafe - 179 Lê Văn Lương",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/3VmCVvXVKD"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1925",
+   "name": "Forever Beauty Eat Clean & Healthy Food - Salad, Detox & Fruit Juice",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/8AY22QbKCL"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1926",
+   "name": "Nước Ép ReViet Juice - 3/4A Đường 25A",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/1gKYJwB52F"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1927",
+   "name": "Newdays Matcha Tân Quy - Đường Số 30",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/8fUId6wFq0"
+   ],
+   "tags": [
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1928",
+   "name": "Chakura Bar - Matcha Latte - Quận 7",
+   "area": "Quận 7",
+   "city": "Quận 7",
+   "cityId": "ho-chi-minh-quan-7",
+   "links": [
+    "https://spf.shopee.vn/6q2eU71fWt"
+   ],
+   "tags": [
+    "matcha"
    ],
    "hidden": false
   }
