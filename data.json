@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:39:04.000Z",
+ "updated": "2026-11-29T17:39:07.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -403,6 +403,13 @@
    "name": "Quận 3",
    "lat": 10.783,
    "lng": 106.686,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-quan-4",
+   "name": "Quận 4",
+   "lat": 10.759,
+   "lng": 106.704,
    "sf": "ho-chi-minh"
   }
  ],
@@ -43045,6 +43052,119 @@
    "tags": [
     "nước ép",
     "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1864",
+   "name": "Bánh Cuốn Cô Hiền - Nguyễn Hữu Hào",
+   "area": "Quận 4",
+   "city": "Quận 4",
+   "cityId": "ho-chi-minh-quan-4",
+   "links": [
+    "https://spf.shopee.vn/5qA7JToeaw"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1865",
+   "name": "Phở Phong Cách - Đường Số 45",
+   "area": "Quận 4",
+   "city": "Quận 4",
+   "cityId": "ho-chi-minh-quan-4",
+   "links": [
+    "https://spf.shopee.vn/3qP2t1yePC"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1866",
+   "name": "Cháo Lòng Miền Tây - Tôn Đản",
+   "area": "Quận 4",
+   "city": "Quận 4",
+   "cityId": "ho-chi-minh-quan-4",
+   "links": [
+    "https://spf.shopee.vn/20xOlHUMc4"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1867",
+   "name": "Cơm Tấm 50 - Đường Số 25",
+   "area": "Quận 4",
+   "city": "Quận 4",
+   "cityId": "ho-chi-minh-quan-4",
+   "links": [
+    "https://spf.shopee.vn/3VmCT9aEOo"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1868",
+   "name": "Bún Cá Châu Đốc - Vĩnh Khánh",
+   "area": "Quận 4",
+   "city": "Quận 4",
+   "cityId": "ho-chi-minh-quan-4",
+   "links": [
+    "https://spf.shopee.vn/LpAhlsuU4"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1869",
+   "name": "Cơm Gà Chị Tư - Hoàng Diệu",
+   "area": "Quận 4",
+   "city": "Quận 4",
+   "cityId": "ho-chi-minh-quan-4",
+   "links": [
+    "https://spf.shopee.vn/LpAhcxe5A"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1870",
+   "name": "Chuối Chiên Mè & Bánh Tráng Trộn - Đoàn Văn Bơ",
+   "area": "Quận 4",
+   "city": "Quận 4",
+   "cityId": "ho-chi-minh-quan-4",
+   "links": [
+    "https://spf.shopee.vn/BVkW4a4O4"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1871",
+   "name": "Mẹ Sam - Sữa Chua Nhà Làm - Xóm Chiếu",
+   "area": "Quận 4",
+   "city": "Quận 4",
+   "cityId": "ho-chi-minh-quan-4",
+   "links": [
+    "https://spf.shopee.vn/907942pPJz"
+   ],
+   "tags": [
+    "sữa chua"
    ],
    "hidden": false
   }
