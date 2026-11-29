@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:38:59.000Z",
+ "updated": "2026-11-29T17:39:02.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -389,6 +389,13 @@
    "name": "Phú Nhuận",
    "lat": 10.799,
    "lng": 106.68,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-quan-1",
+   "name": "Quận 1",
+   "lat": 10.776,
+   "lng": 106.7,
    "sf": "ho-chi-minh"
   }
  ],
@@ -42704,6 +42711,191 @@
    "tags": [
     "trà sữa",
     "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1841",
+   "name": "Quán Bà Ba - Hủ Tiếu, Mỳ & Bánh Mì Bò Kho",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/4fy9qbwvCo"
+   ],
+   "tags": [
+    "bánh mì",
+    "bò kho"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1842",
+   "name": "Bánh Mì Thịt Nướng Dòn Dòn, Bánh Mì Chả Cá, Sữa Bắp - Võ Thị Sáu",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/7fblSd13Jp"
+   ],
+   "tags": [
+    "bánh mì",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1843",
+   "name": "Sơn Nga Phở Gà - Nguyễn Đình Chiểu",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/8fUIcEo1f1"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1844",
+   "name": "Bánh Canh Cua Út Thảo - Lê Thánh Tôn",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/40iT5hL1lH"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1845",
+   "name": "Cơm Tấm Bò Nướng Halal - Nam Kỳ Khởi Nghĩa",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/3LSmIlXY8M"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1846",
+   "name": "MATSUYA - Cơm Bò Chuẩn Vị Nhật - MPlaza Sài Gòn",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/7VILHNoV6N"
+   ],
+   "tags": [
+    "cơm bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1847",
+   "name": "Quán Ngon - Bún Chả Hà Nội & Đặc Sản Vùng Miền - Đề Thám",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/8VAsRCDO1a"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1848",
+   "name": "Bún Đậu Mắm Tôm 1975 - 14/5 Võ Văn Kiệt",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/3VmCTgbgIe"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1849",
+   "name": "Chị Tuyền - Bún Thịt Nướng",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/5VXGrE6Q4K"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1850",
+   "name": "Quyên - Chè Thập Cẩm & Sâm Bổ Lượng - Nguyễn Cư Trinh",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/7pvBhp2q0m"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1851",
+   "name": "22:22 Cà Phê - Lương Hữu Khánh",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/7VILG6qRKo"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1852",
+   "name": "Boom - Cà Phê & Trà Sữa - Sữa Tươi Trân Châu Đường Đen - Lê Lai",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/3VmCVCXKKE"
+   ],
+   "tags": [
+    "cà phê",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1853",
+   "name": "Trà Sữa Tiên Hưởng Gotcha - Bùi Thị Xuân",
+   "area": "Quận 1",
+   "city": "Quận 1",
+   "cityId": "ho-chi-minh-quan-1",
+   "links": [
+    "https://spf.shopee.vn/8AY23W60TN"
+   ],
+   "tags": [
+    "trà sữa"
    ],
    "hidden": false
   }
