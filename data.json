@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-28T20:31:14.000Z",
+ "updated": "2026-11-29T04:30:29.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -341,6 +341,13 @@
    "lat": 21.018,
    "lng": 105.765,
    "sf": "ha-noi"
+  },
+  {
+   "id": "ho-chi-minh-thu-duc",
+   "name": "Thủ Đức",
+   "lat": 10.85,
+   "lng": 106.77,
+   "sf": "ho-chi-minh"
   }
  ],
  "dishes": {
@@ -39780,6 +39787,668 @@
    ],
    "tags": [
     "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1640",
+   "name": "Lò Bánh Mì Bảo Châu - Heo Quay & Xôi Mặn - Hoàng Diệu 2",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/4B1sieyxjH"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1641",
+   "name": "Bánh Cuốn Nóng An Nhiên - Bánh Cuốn Nóng Siêu Ngon - 154B Hoàng Diệu 2",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/8pniHnf9qt"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1642",
+   "name": "Bánh Mì Thịt Nướng Dòn Dòn, Bánh Mì Chả Cá & Sữa Bắp - Lakeview",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/8AY1Uu0MJG"
+   ],
+   "tags": [
+    "bánh mì",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1643",
+   "name": "Mai Trang - Bánh Mỳ Kebab Thổ Nhĩ Kỳ - Đường 359",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/2BGoMmr23c"
+   ],
+   "tags": [
+    "bánh mì",
+    "kebab"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1644",
+   "name": "Sơn Nga Phở Gà - Chợ Bình Khánh",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/5LDq8o664O"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1645",
+   "name": "Bún Riêu Cua Đồng - Bánh Canh Cá Lóc 65 - Đường Số 12",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/20xO91OADq"
+   ],
+   "tags": [
+    "bún riêu",
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1646",
+   "name": "Quán Bún O Nhung - Bún Bò Huế & Bún Riêu Cua - 7 Trần Hưng Đạo",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/AAJ5sf0DEB"
+   ],
+   "tags": [
+    "bún riêu",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1647",
+   "name": "Bánh Canh Ghẹ 455 - Bánh Canh - Lê Văn Việt",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/1LhhLvwWwQ"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1648",
+   "name": "Bánh Canh Hẹ - Bún Nem Nướng Dì 7",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/7AfUL567pD"
+   ],
+   "tags": [
+    "bánh canh",
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1649",
+   "name": "Bình Định Quán - Cháo Lòng & Bánh Hỏi",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/8KrRhdKZNq"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1650",
+   "name": "Cơm Tấm Long Xuyên Bà Ngoại - Tô Vĩnh Diện",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/6VPnWzRnNP"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1651",
+   "name": "CƠM TẤM SƯỜN NƯỚNG 379 - BÚN THỊT NƯỚNG",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/1BOHBUM8aV"
+   ],
+   "tags": [
+    "cơm tấm",
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1652",
+   "name": "Há Cảo Liên Ký",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/3LSljFp8pa"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1653",
+   "name": "Cơm Đức Ký 2 - Cơm Chiên & Mì Xào Giòn - Tỉnh Lộ 43",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/60TWuIJxgI"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1654",
+   "name": "Bún Đậu Quang Phúc - Cơm Chiên & Mì Xào - Lã Xuân Oai",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/2gD4wCeMrI"
+   ],
+   "tags": [
+    "mì xào",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1655",
+   "name": "Nem Nướng Nha Trang Hùng Việt CN 5A - Hoàng Diệu 2",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/9fMpHJhtB4"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1656",
+   "name": "Doner Kebab & Coffee - Hoàng Diệu 2",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/AUvwJwplv2"
+   ],
+   "tags": [
+    "kebab"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1657",
+   "name": "Gà Ta Tam Kỳ Anh Hai - Cơm Gà & Miến Gà",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/7VIKhOAvLw"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1658",
+   "name": "Cơm Gà Nha Trang 79 - Đường 51",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/gS0ZMQuKQ"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1659",
+   "name": "Bún Chả Hà Nội 1E - Tân Lập 2",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/9pgFTeFuWu"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1660",
+   "name": "ADT Food - Bún Chả Hà Nội - Đường 270A",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/8KrRiWb7om"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1661",
+   "name": "Cô Đẩu - Bún Đậu Mắm Tôm - Nguyễn Duy Trinh",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/1gKXkebnUX"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1662",
+   "name": "Chị Đại - Bún Đậu & Cơm Văn Phòng",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/3g5c8WtW11"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1663",
+   "name": "151 Hà Nội Quán - Phở Cuốn, Bánh Tôm & Lẩu Gà Lá É",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/1qdxzRfht1"
+   ],
+   "tags": [
+    "phở cuốn",
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1664",
+   "name": "Quán Lòng Hương Vị Bắc - Vành Đai Tây",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/5qA6izVR7A"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1665",
+   "name": "JeJu - Mì Cay 7 Cấp Độ, Trà Sữa & Cơm Trộn",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/7VIKhdctU0"
+   ],
+   "tags": [
+    "mì cay",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1666",
+   "name": "Gà Ủ Muối - Đường Số 2",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/AKcW6W0Oci"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1667",
+   "name": "Lẩu Gà Lá É Phú Yên Anh Ngộ - Đào Trinh Nhất",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/9fMpK3VerI"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1668",
+   "name": "Tré Trộn Ngọc Loan, Chân Gà Sốt Thái & Trứng Non Sốt Thái - Thân Văn Nhiếp",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/1CJld7nk3"
+   ],
+   "tags": [
+    "chân gà",
+    "trứng non"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1669",
+   "name": "Tré Trộn Cô Út - Tré Trộn & Chân Gà Sốt Thái - 18 Đường Số 20",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/60TWvHqW71"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1670",
+   "name": "Ha Chic - Gà Rán & Kimbap - Đường 385",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/7fbkvW8dmf"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1671",
+   "name": "Gà Rán & Burger Lotteria - Newcity",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/114r08bVOS"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1672",
+   "name": "Bánh Tráng Ngon Ngon Chương Dương - Bánh Tráng - Chương Dương",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/20xOBhjval"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1673",
+   "name": "Bánh Tráng Trộn Cô Tuyền - 91 Tây Hoà",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/3g5cBXRxgK"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1674",
+   "name": "Xiên Que 379 - Cá Viên Chiên Nước Mắm",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/8fUI7I5Q0s"
+   ],
+   "tags": [
+    "xiên que"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1675",
+   "name": "Chè Thái Gò Dưa",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/AAJ5u4rCUu"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1676",
+   "name": "Sữa Chua Trân Châu Hạ Long - Tân Lập 2",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/7VIKkc4zy5"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1677",
+   "name": "Tiệm Trà - Cà Phê TOTO 24/24",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/70M465UDoH"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1678",
+   "name": "Hapi Coffee & Trà Sữa",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/AUvwJr8Q3k"
+   ],
+   "tags": [
+    "cà phê",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1679",
+   "name": "Xing Fu Tang Vietnam - Trà Sữa Đài Loan - Thảo Điền",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/9078VqSep7"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1680",
+   "name": "Chaang Tea - Trà Sữa & Trà Trái Cây - Kha Vạn Cân",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/AKcW7FgquI"
+   ],
+   "tags": [
+    "trà sữa",
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1681",
+   "name": "Gấu Trắng Tea - Trà Trái Cây & Trà Sữa, Ăn Vặt - Hoàng Diệu 2",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/3LSlmhRFsU"
+   ],
+   "tags": [
+    "trà trái cây",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1682",
+   "name": "Tiệm Trà Cô Hằng - Trà Sữa, Trà Trái Cây & Coffee - 65 Nam Cao",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/2LaEasPIPI"
+   ],
+   "tags": [
+    "trà trái cây",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1683",
+   "name": "Fresh Juice - Nước Trái Cây & Dừa Đác Thơm - Khổng Tử",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/9KjywhEPcV"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1684",
+   "name": "Chà Chà Chà - Matcha, Cacao & Coffee",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/8fUI8gBNOG"
+   ],
+   "tags": [
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1685",
+   "name": "Plume House - Matcha, Trà Sữa & Cà Phê - Xuân Thủy",
+   "area": "Tp. Thủ Đức",
+   "city": "Thủ Đức",
+   "cityId": "ho-chi-minh-thu-duc",
+   "links": [
+    "https://spf.shopee.vn/2VtenSmO1Z"
+   ],
+   "tags": [
+    "matcha",
+    "cà phê",
+    "trà sữa"
    ],
    "hidden": false
   }
