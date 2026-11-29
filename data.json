@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T04:30:29.000Z",
+ "updated": "2026-11-29T04:31:26.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -347,6 +347,13 @@
    "name": "Thủ Đức",
    "lat": 10.85,
    "lng": 106.77,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-go-vap",
+   "name": "Gò Vấp",
+   "lat": 10.838,
+   "lng": 106.665,
    "sf": "ho-chi-minh"
   }
  ],
@@ -40449,6 +40456,547 @@
     "matcha",
     "cà phê",
     "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1686",
+   "name": "Xôi Xoài Thái Lan - Đường Số 7",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/2gD4y8jeYI"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1687",
+   "name": "Bánh Chè Miền Tây - Xôi & Bánh",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/20xOD98XcZ"
+   ],
+   "tags": [
+    "xôi",
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1688",
+   "name": "Nhà Mì 5C - Mì Sủi Cảo - Nguyễn Văn Khối",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/6Amx87iKKQ"
+   ],
+   "tags": [
+    "sủi cảo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1689",
+   "name": "Minh Trang - Bánh Mì & Bánh Bao",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/5LDq9IC7uq"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1690",
+   "name": "Phở 266",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/1CJmEVlVR"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1691",
+   "name": "BÚN RIÊU CUA - CÔ HIỀN - Nguyễn Duy Cung",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/LpAD6Vgpt"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1692",
+   "name": "Bánh Canh Cua Kim Ngân",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/7pvB6VAKeW"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1693",
+   "name": "A Trọc - Bánh Canh Bột Gạo - Phạm Văn Chiêu",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/7pvB6u4dIe"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1694",
+   "name": "Cháo Lòng SẠCH - Đường Số 8",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/20xOA2m4fY"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1695",
+   "name": "Minh 607 - Cơm Tấm Đêm",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/8AY1Ty5mCW"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1696",
+   "name": "Cơm Tấm Đêm Minh 607 - Nguyễn Văn Lượng",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/3g5c8V84Y4"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1697",
+   "name": "Bún Bò Suna",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/4Vej7YKSJM"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1698",
+   "name": "Bún Bò Tràng Tiền - Dương Quảng Hàm",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/1W17YDRqUf"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1699",
+   "name": "Nem Nướng Góc Nhà - Đặc Sản Nha Trang",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/6VPnW25yt9"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1700",
+   "name": "Nem Nướng Thanh Hùng",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/1CJmdZl91"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1701",
+   "name": "Cơm Gà Phú Yên Phúc Châu - Nguyễn Văn Khối",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/3VmBwIk1DF"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1702",
+   "name": "Triệu ký - Cơm Gà Xối Mỡ - Phạm Văn Chiêu",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/70M47jSY1g"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1703",
+   "name": "Bún Chả Hà Nội 545 - Lê Quang Định",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/8KrRiZsPEd"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1704",
+   "name": "Xuân Tới - Bún Chả Hà Nội - Lê Thị Hồng",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/8VArvn8g9y"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1705",
+   "name": "Bún Thịt Nướng Quyên",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/4Vej7yjHvt"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1706",
+   "name": "Nam Thơ Quán - Cơm Tấm & Bún Thịt Nướng - Nguyễn Văn Lượng",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/7fbkuQajCO"
+   ],
+   "tags": [
+    "bún thịt nướng",
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1707",
+   "name": "Anh Ba Béo - Bánh Ướt Lòng Gà & Ăn Vặt - Lê Đức Thọ",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/6Amx6yfS9P"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1708",
+   "name": "Bánh Ướt Lòng Gà Kim Trang - Lê Đức Thọ",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/9078VJxnDU"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1709",
+   "name": "Hot Food - Mì Cay & Cháo Ếch - 80/113/27 Dương Quảng Hàm",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/7AfUIZcget"
+   ],
+   "tags": [
+    "mì cay",
+    "ếch"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1710",
+   "name": "Anna Bich - Gà Hấp Mía & Gà Ủ Muối",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/2LaEZ2VkUN"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1711",
+   "name": "Lẩu Gà Lá É Gà Vàng - Nguyễn Văn Lượng",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/7KyuX12TaC"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1712",
+   "name": "Lẩu Gà Lá É 139 - Phan Huy Ích",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/AKcW7JWMt8"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1713",
+   "name": "GHIỀN BÁNH TRÁNG - LÊ ĐỨC THỌ",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/9V3P5CCB5W"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1714",
+   "name": "Bánh Tráng Chấm & Tráng Trộn - Ăn Vặt Gò Vấp",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/1BOHAjo83P"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1715",
+   "name": "Chè Huế, Chè Thái & Sinh Tố",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/7pvB9kuWY6"
+   ],
+   "tags": [
+    "chè",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1716",
+   "name": "YOGREEK - Sữa Chua Hy Lạp Homemade",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/30pvP7EuMu"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1717",
+   "name": "Chị Phương - Trái Cây, Sinh Tố & Ăn Vặt",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/7pvB7iRGR1"
+   ],
+   "tags": [
+    "hoa quả",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1718",
+   "name": "Dhi - Trà Sữa & Cà Phê - Phan Văn Trị",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/9fMpGvZurL"
+   ],
+   "tags": [
+    "cà phê",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1719",
+   "name": "Lục Cafe - Trà Trái Cây & Cà Phê Bọt Biển - Lê Quang Định",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/1qdy02qTIp"
+   ],
+   "tags": [
+    "cà phê",
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1720",
+   "name": "Trà Sữa Maycha - Nguyễn Văn Nghi",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/W8aN7LWiL"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1721",
+   "name": "Trà Sữa Nhà Làm Mai Anh - Nguyễn Oanh",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/9zzfi26CZi"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1722",
+   "name": "Leng Keng - Trà Sữa & Trà Trái Cây - Ship 24H",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/1CJoN4RFe"
+   ],
+   "tags": [
+    "trà trái cây",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1723",
+   "name": "DALAT - Trà Chanh Tươi - 246 Thống Nhất",
+   "area": "Q. Gò Vấp",
+   "city": "Gò Vấp",
+   "cityId": "ho-chi-minh-go-vap",
+   "links": [
+    "https://spf.shopee.vn/50azmb46AI"
+   ],
+   "tags": [
+    "trà chanh"
    ],
    "hidden": false
   }
