@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T04:31:26.000Z",
+ "updated": "2026-11-29T04:31:29.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -354,6 +354,13 @@
    "name": "Gò Vấp",
    "lat": 10.838,
    "lng": 106.665,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-tan-binh",
+   "name": "Tân Bình",
+   "lat": 10.802,
+   "lng": 106.653,
    "sf": "ho-chi-minh"
   }
  ],
@@ -40997,6 +41004,463 @@
    ],
    "tags": [
     "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1724",
+   "name": "Nếp Xưa - Bánh Đúc Nóng & Xôi",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/BVjzx8mZz"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1725",
+   "name": "Bánh Cuốn Đầu Năng - Lê Văn Sỹ",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/50aziGgZT2"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1726",
+   "name": "Bánh Cuốn Nóng 924 - Bánh Cuốn & Bánh Ướt - Âu Cơ",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/7fbkuD4zhZ"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1727",
+   "name": "Bún Riêu Yến",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/AKcW5hzHZR"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1728",
+   "name": "Bà Ti - Bún Riêu & Ốc Bươu Nhồi Thịt",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/qlQngl4KK"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1729",
+   "name": "Bánh Canh Hà Lan Buôn Mê 2",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/BVjyh5qgy"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1730",
+   "name": "Bánh Canh Gia Lai - Dân Trí",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/2gD4xKHf0T"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1731",
+   "name": "Cơm Sườn Ngon - Cơm Tấm Thố",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/40iSXOGZbC"
+   ],
+   "tags": [
+    "cơm tấm",
+    "cơm sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1732",
+   "name": "Bún Bò Vương - Phan Huy Ích",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/8AY1Twt3A1"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1733",
+   "name": "Benno Bento - Mì Ý, Bò Mỹ, Cơm Bò Hầm - Cộng Hòa",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/4VejAKLZw3"
+   ],
+   "tags": [
+    "cơm bò",
+    "bò hầm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1734",
+   "name": "Chè Thái Bông - Sinh Tố, Nước Ép & Mì Xào",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/9fMpKtJ6mt"
+   ],
+   "tags": [
+    "mì xào",
+    "chè",
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1735",
+   "name": "Cơm Gà Tam Kỳ Hồng Nga - Bàu Cát",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/gS0bzsQ8i"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1736",
+   "name": "Nón Quê Quán - Bún Đậu & Bún Chả Hà Nội",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/6Amx6noIPg"
+   ],
+   "tags": [
+    "bún chả",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1737",
+   "name": "Bún Chả Hà Nội Vân Anh 3 - Trương Công Định",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/8VArutmLhJ"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1738",
+   "name": "Bún Đậu Mắm Tôm A Chảnh - Bàu Cát",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/80EbJJZoHY"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1739",
+   "name": "Mì Cay Seoul - Âu Cơ",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/5AuPx5mHjs"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1740",
+   "name": "Quán Lẩu 79 - Hẻm 766A Lạc Long Quân",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/2qWV8FY65N"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1741",
+   "name": "Vạn Quán 1 - Lẩu Gà Lá É - Đồng Xoài",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/8AY1VyDul7"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1742",
+   "name": "CHÂN GÀ SỐT THÁI - NGỌC LOAN",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/LpAAbW9iy"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1743",
+   "name": "Mì Trộn Indomie, Gà Rán & Ăn Vặt Hí Hửng",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/3g5c8liiFu"
+   ],
+   "tags": [
+    "indomie",
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1744",
+   "name": "Cô Hoa - Bánh Tráng Trộn, Cuốn & Chấm - Phạm Văn Hai",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/9zzfiVLqfW"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1745",
+   "name": "FA - Bánh Tráng Trứng Muối Mỡ Hành",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/AUvwJeJRge"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1746",
+   "name": "Bếp Nhà Xíu - Bánh Flan, Nước Ép & Ăn Vặt - 686 CMT8",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/1LhhPV0kht"
+   ],
+   "tags": [
+    "bánh flan",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1747",
+   "name": "Chè MsHoa - Chè Ít Ngọt - Trần Thị Trọng",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/4fy9MlIbdR"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1748",
+   "name": "Quán Chè 7 Hiền - Bánh Tráng Trộn & Flan - Tái Thiết",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/9pgFWbbkda"
+   ],
+   "tags": [
+    "chè",
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1749",
+   "name": "Cheese Coffee - Cộng Hòa",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/1qdy0Gc5ND"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1750",
+   "name": "Gong Cha - Trà & Cà Phê - Nguyễn Thái Bình",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/5qA6m7ACLQ"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1751",
+   "name": "OLA Ngon Nha - Trà & Trà Sữa - Cách Mạng Tháng Tám",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/8KrRgSjerp"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1752",
+   "name": "Phố - Trà Sữa & Ăn Vặt Nhà Làm",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/30pvKi2CSS"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1753",
+   "name": "Dừa Xiêm Bến Tre, Nước Ép & Rau Má Đậu Xanh - Huỳnh Văn Nghệ",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/30pvOjkOZ7"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1754",
+   "name": "Goodblend - Whey Smoothie & More - Bàu Cát",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/2gD4zy8P2e"
+   ],
+   "tags": [
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1755",
+   "name": "Sinh Tố Tao Đàn - Út Tịch",
+   "area": "Q. Tân Bình",
+   "city": "Tân Bình",
+   "cityId": "ho-chi-minh-tan-binh",
+   "links": [
+    "https://spf.shopee.vn/30pvOfqp7B"
+   ],
+   "tags": [
+    "sinh tố"
    ],
    "hidden": false
   }
