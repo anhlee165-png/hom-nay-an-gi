@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:55:53.000Z",
+ "updated": "2026-11-29T17:55:56.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -473,6 +473,13 @@
    "name": "Cẩm Lệ",
    "lat": 16.015,
    "lng": 108.2,
+   "sf": "da-nang"
+  },
+  {
+   "id": "da-nang-thanh-khe",
+   "name": "Thanh Khê",
+   "lat": 16.065,
+   "lng": 108.185,
    "sf": "da-nang"
   }
  ],
@@ -44694,6 +44701,92 @@
    ],
    "tags": [
     "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1975",
+   "name": "Cháo Lòng Gia Truyền",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/2BGpkaGExf"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1976",
+   "name": "Nhớ - Bún Đậu Mắm Tôm",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/9fMqfW0qcT"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1977",
+   "name": "Bún Thịt Nướng Đường Ray - Lê Độ",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/50b17ab6Sf"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1978",
+   "name": "Ăn Vặt Moon - Cá Viên Chiên Mắm, Chân Gà Sốt Thái & Bánh Tráng Trộn",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/50b16ymsWg"
+   ],
+   "tags": [
+    "chân gà",
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1979",
+   "name": "TyKen - Trà Bí Đao Hạt Chia, Trà Đào & Vải - Trần Cao Vân",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/9fMqfyAzBM"
+   ],
+   "tags": [
+    "trà bí đao"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1980",
+   "name": "Quán Nhậu Thành Tâm - Trần Xuân Lê",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/80Ecgw8LGi"
+   ],
+   "tags": [
+    "đồ nhậu"
    ],
    "hidden": false
   }
