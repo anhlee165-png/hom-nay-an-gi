@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:38:50.000Z",
+ "updated": "2026-11-29T17:38:53.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -368,6 +368,13 @@
    "name": "Bình Thạnh",
    "lat": 10.805,
    "lng": 106.71,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-binh-tan",
+   "name": "Bình Tân",
+   "lat": 10.765,
+   "lng": 106.604,
    "sf": "ho-chi-minh"
   }
  ],
@@ -41878,6 +41885,355 @@
    ],
    "tags": [
     "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1785",
+   "name": "Bánh Mì Hòa Hưng - Đường Số 6",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/30pvuYXaVN"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1786",
+   "name": "Hệ Thống Bánh Mì Bình Định Gia Phát - Tỉnh Lộ 10",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/W8axaXrR1"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1787",
+   "name": "Bún Bò & Phở Bò Cô Tư - Bún Bò - Đường Số 1",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/114rU511Tk"
+   ],
+   "tags": [
+    "phở",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1788",
+   "name": "Phở Gánh - Phở Bò, Phở Gà & Miến Gà - Phan Anh",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/20xOgdS78j"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1789",
+   "name": "Bún Riêu Đà Lạt - 222A Tên Lửa",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/3B9M3wDwu7"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1790",
+   "name": "Bún Bò, Hủ Tiếu & Bún Riêu LIỂU TRẦN - 119 Đường Số 29",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/BVkWGM9Eg"
+   ],
+   "tags": [
+    "bún riêu",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1791",
+   "name": "Cháo Lòng Miền Tây - 258 Tên Lửa",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/2LaF8jEJpy"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1792",
+   "name": "6 Hoa - Súp Cua, Há Cảo & Gà Ác Tiềm",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/LpAgUYv2H"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1793",
+   "name": "Bún Đậu & Bún Chả Chị Hai - 289 Đường Số 7",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/W8awKOwiu"
+   ],
+   "tags": [
+    "bún chả",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1794",
+   "name": "Bún Đậu 3 Chị Em - Lê Văn Quới",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/6fjEE7EzeU"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1795",
+   "name": "Lẩu Cá & Lẩu Thái 252 - Tân Hòa Đông",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/9fMptX9iZs"
+   ],
+   "tags": [
+    "lẩu",
+    "lẩu cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1796",
+   "name": "Đồ Ăn Vặt & Trà Sữa ZaBo - Mì Trộn Indomie Và SiuKay - 160/1/33 Đường Số 11",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/5fqh4X2Soq"
+   ],
+   "tags": [
+    "indomie",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1797",
+   "name": "3 Râu - Gà Rán, Pizza & Trà Sữa - Nguyễn Thị Tú",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/BVkUJQtJY"
+   ],
+   "tags": [
+    "gà rán",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1798",
+   "name": "Bánh Tráng Trộn Kim Yến",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/6VPo3wjtxK"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1799",
+   "name": "HEBI Drink & Food - Matcha Latte, Trà Sữa & Bánh Tráng - Bình Tân",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/7fblTr6idY"
+   ],
+   "tags": [
+    "bánh tráng",
+    "trà sữa",
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1800",
+   "name": "Trang - Chè Tự Chọn",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/80EbqTg8NQ"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1801",
+   "name": "FAMITEA - Trà Sữa, Chè & Trà Trái Cây - Lê Văn Quới",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/9zzgET9364"
+   ],
+   "tags": [
+    "chè",
+    "trà sữa",
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1802",
+   "name": "Gấu Nâu Quán - Matcha Latte, Trà & Cà Phê - 79/71/3 Đường Số 4",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/gS180dEz0"
+   ],
+   "tags": [
+    "cà phê",
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1803",
+   "name": "GUTA CAFE - Đường Số 2",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/114rWxcYyo"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1804",
+   "name": "Trà Sữa Mixue - 799 Hương Lộ 2",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/6fjEFE4NO8"
+   ],
+   "tags": [
+    "trà sữa",
+    "mixue"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1805",
+   "name": "Đầu Bò Milk Tea - Tỉnh Lộ 10",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/50b0Gsst5j"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1806",
+   "name": "A Bíu - Milo Dầm, Trà Trái Cây & Cá Viên Chiên",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/7fblSuhPJS"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1807",
+   "name": "Cây Khế - Nước Ép & Mì Trộn - Đường 17B",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/1W188iJi6q"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1808",
+   "name": "Tỉnh Coffee - Trà, Cafe & Matcha - Tỉnh Lộ 10",
+   "area": "Q. Bình Tân",
+   "city": "Bình Tân",
+   "cityId": "ho-chi-minh-binh-tan",
+   "links": [
+    "https://spf.shopee.vn/6q2eTvXBnF"
+   ],
+   "tags": [
+    "matcha"
    ],
    "hidden": false
   }
