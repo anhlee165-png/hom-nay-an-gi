@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:38:53.000Z",
+ "updated": "2026-11-29T17:38:56.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -375,6 +375,13 @@
    "name": "Bình Tân",
    "lat": 10.765,
    "lng": 106.604,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-tan-phu",
+   "name": "Tân Phú",
+   "lat": 10.79,
+   "lng": 106.628,
    "sf": "ho-chi-minh"
   }
  ],
@@ -42234,6 +42241,320 @@
    ],
    "tags": [
     "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1809",
+   "name": "Xôi Thảo - Đường Số 27",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/2VtfInT4EP"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1810",
+   "name": "Xôi HN - Bánh Mì & Bánh Bao Chuẩn Vị Bắc",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/80EbtQkJ5i"
+   ],
+   "tags": [
+    "bánh mì",
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1811",
+   "name": "Phở Duy Anh - Tô Hiệu",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/9zzgDbLAWM"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1812",
+   "name": "Thanh Nhã - Phở Bò, Bò Kho & Bún Bò - Âu Cơ",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/1qdyW6AmVn"
+   ],
+   "tags": [
+    "phở",
+    "bún bò",
+    "bò kho"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1813",
+   "name": "Thanh Nga - Cơm Tấm & Bún Thịt Nướng",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/9KjzP3Ccvo"
+   ],
+   "tags": [
+    "cơm tấm",
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1814",
+   "name": "Cô Sáu - Cơm Tấm & Bún Thịt Nướng",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/7fblRwwyyN"
+   ],
+   "tags": [
+    "cơm tấm",
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1815",
+   "name": "Bánh Xèo & Bánh Khọt Miền Tây Cô Út - Ỷ Lan",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/8fUIdX2wFS"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1816",
+   "name": "Cơm Gà Gia Lâm - Kênh Tân Hóa",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/4LLJRaGOP0"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1817",
+   "name": "Cơm Gà Phú Quý - Lê Lộ",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/4VejeNCRHo"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1818",
+   "name": "Em Út - Bún Chả Hà Nội & Cơm Gà",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/3g5chG0je3"
+   ],
+   "tags": [
+    "bún chả",
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1819",
+   "name": "MỲ CAY NGON - Mỳ Cay - 11 Tân Quý",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/BVkZ55u5b"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1820",
+   "name": "Lẩu Nướng 79 - Lẩu Nướng & Bún Cay Thái - Lê Trọng Tấn",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/1qdyXQUw4T"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1821",
+   "name": "Lẩu Gà Lá É - 236 Trương Vĩnh Ký",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/3LSmKLtu0O"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1822",
+   "name": "Ghiền - Chân Gà Sốt Thái - Nguyễn Sơn",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/6L6Ns20xrV"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1823",
+   "name": "Mê Chân Gà Xào Cay",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/1LhhxJFFoN"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1824",
+   "name": "Gà Rán & Burger McDonald’s Au Co",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/6fjEEh92p3"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1825",
+   "name": "Ăn Vặt Sâu Lười - Ăn Vặt & Bánh tráng - Shop Online",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/8fUIfDAUdt"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1826",
+   "name": "Bánh Tráng Kẹo Mạch Nha - Đặc Sản Quãng Ngãi - 51/6 Tân Hương",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/1LhhwLa3Nu"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1827",
+   "name": "Chè Thái Phương - Khuông Việt",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/2qWVkFWjgv"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1828",
+   "name": "Hải Đăng - Chè Trái Cây",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/1qdyZ02lDI"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1829",
+   "name": "Yummy - Tàu Hũ Singapore - Bờ Bao Tân Thắng",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/2gD5Y3d4EQ"
+   ],
+   "tags": [
+    "tàu hũ"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1830",
+   "name": "Bunny - Tea & Coffee",
+   "area": "Q. Tân Phú",
+   "city": "Tân Phú",
+   "cityId": "ho-chi-minh-tan-phu",
+   "links": [
+    "https://spf.shopee.vn/3B9M9AfBWT"
+   ],
+   "tags": [
+    "cà phê"
    ],
    "hidden": false
   }
