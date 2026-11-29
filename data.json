@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:39:07.000Z",
+ "updated": "2026-11-29T17:39:10.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -410,6 +410,13 @@
    "name": "Quận 4",
    "lat": 10.759,
    "lng": 106.704,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-quan-5",
+   "name": "Quận 5",
+   "lat": 10.755,
+   "lng": 106.667,
    "sf": "ho-chi-minh"
   }
  ],
@@ -43165,6 +43172,161 @@
    ],
    "tags": [
     "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1872",
+   "name": "Mì Trộn Indomie - Bánh Cuốn Nóng 155A",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/4B1tIHqmO7"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1873",
+   "name": "Bánh Cuốn HongKong - Phùng Hưng",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/20xOl19OgF"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1874",
+   "name": "Bánh Canh Cua 14 - Trần Bình Trọng",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/W8at3ZnP0"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1875",
+   "name": "Hà Thành Quán - Bún Đậu Mắm Tôm - Nguyễn Biểu",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/5fqh7i6Y8Z"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1876",
+   "name": "Hachi - Mì Cay 7 Cấp Độ Hàn Quốc - An Dương Vương",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/7fblRQaZbe"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1877",
+   "name": "Gà Rán Popeyes - An Dương Vương",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/6Amxd2Kf48"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1878",
+   "name": "Gà Rán Texas Chicken - Nguyễn Văn Cừ",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/LpAgmjJcq"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1879",
+   "name": "Chè Bưởi - Nguyễn Trãi",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/2qWVkOC3Gj"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1880",
+   "name": "Cheese Coffee - Hồng Bàng",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/2VtfGv5fPk"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1881",
+   "name": "Chewy Chewy - Cafe & Bánh - Hồng Bàng",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/3VmCVlFke7"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1882",
+   "name": "Trà Sữa WAO WAO - Trà Sữa Trân Châu Phô Mai - 28/23 Trần Bình Trọng",
+   "area": "Quận 5",
+   "city": "Quận 5",
+   "cityId": "ho-chi-minh-quan-5",
+   "links": [
+    "https://spf.shopee.vn/6L6NuFkkT4"
+   ],
+   "tags": [
+    "trà sữa"
    ],
    "hidden": false
   }
