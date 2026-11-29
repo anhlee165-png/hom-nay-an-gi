@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:39:18.000Z",
+ "updated": "2026-11-29T17:39:21.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -438,6 +438,13 @@
    "name": "Quận 8",
    "lat": 10.74,
    "lng": 106.665,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-quan-10",
+   "name": "Quận 10",
+   "lat": 10.773,
+   "lng": 106.668,
    "sf": "ho-chi-minh"
   }
  ],
@@ -44086,6 +44093,91 @@
    ],
    "tags": [
     "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1935",
+   "name": "Bún Riêu B'Lao - Đặc Sản Bảo Lộc - 34 Ngô Gia Tự",
+   "area": "Quận 10",
+   "city": "Quận 10",
+   "cityId": "ho-chi-minh-quan-10",
+   "links": [
+    "https://spf.shopee.vn/AKcWbbNQRa"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1936",
+   "name": "Ăn Vặt Đêm - Bún Mọc Cẩm",
+   "area": "Quận 10",
+   "city": "Quận 10",
+   "cityId": "ho-chi-minh-quan-10",
+   "links": [
+    "https://spf.shopee.vn/qlRIr5WpD"
+   ],
+   "tags": [
+    "bún mọc"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1937",
+   "name": "Minh Hân - Cháo Cá Lóc & Bún Cá Châu Đốc - Hồ Thị Kỷ",
+   "area": "Quận 10",
+   "city": "Quận 10",
+   "cityId": "ho-chi-minh-quan-10",
+   "links": [
+    "https://spf.shopee.vn/9AQZDIueev"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1938",
+   "name": "THĂNG LONG 1 - BÚN ĐẬU MẮM TÔM & BÚN CHẢ HÀ NỘI",
+   "area": "Quận 10",
+   "city": "Quận 10",
+   "cityId": "ho-chi-minh-quan-10",
+   "links": [
+    "https://spf.shopee.vn/7AfUrloxxD"
+   ],
+   "tags": [
+    "bún chả",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1939",
+   "name": "Bánh Tráng Nhà Bo - Bánh Tráng Trộn & Bánh Tráng Nướng - Quận 10",
+   "area": "Quận 10",
+   "city": "Quận 10",
+   "cityId": "ho-chi-minh-quan-10",
+   "links": [
+    "https://spf.shopee.vn/4qHa8P48Sr"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1940",
+   "name": "A'dor Cafe",
+   "area": "Quận 10",
+   "city": "Quận 10",
+   "cityId": "ho-chi-minh-quan-10",
+   "links": [
+    "https://spf.shopee.vn/2VtfK7mwjZ"
+   ],
+   "tags": [
+    "cà phê"
    ],
    "hidden": false
   }
