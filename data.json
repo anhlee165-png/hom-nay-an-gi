@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:39:02.000Z",
+ "updated": "2026-11-29T17:39:04.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -396,6 +396,13 @@
    "name": "Quận 1",
    "lat": 10.776,
    "lng": 106.7,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-quan-3",
+   "name": "Quận 3",
+   "lat": 10.783,
+   "lng": 106.686,
    "sf": "ho-chi-minh"
   }
  ],
@@ -42896,6 +42903,148 @@
    ],
    "tags": [
     "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1854",
+   "name": "Xôi Gà Tân Định 315 - Trần Quốc Toản",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/3g5cjfNalR"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1855",
+   "name": "Anh Khôi - Phở Bò & Bún Bò",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/2LaF46p7r6"
+   ],
+   "tags": [
+    "phở",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1856",
+   "name": "Phở Kim - Cách Mạng Tháng 8",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/4B1tKYlrb3"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1857",
+   "name": "Bánh Canh Càng Cúm - Trần Quang Diệu",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/5qA7Eg3Ic9"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1858",
+   "name": "Bánh Canh Cua 194 - Võ Văn Tần",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/4Vejj9HmVT"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1859",
+   "name": "Nem Nướng Bà Duyên - Đặc Sản Cuốn Miền Trung - Võ Văn Tần",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/6L6NpPsi0I"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1860",
+   "name": "Bún Chả 29 - Nguyễn Đình Chiểu",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/3qP2rRvozh"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1861",
+   "name": "Trái Cây Cắt Sẵn Vietberry - 106 Bàn Cờ",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/3B9M5PBHt3"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1862",
+   "name": "AZ TEA - Trà Trái Cây - Nguyễn Thị Diệu",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/30pvxCbwUe"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1863",
+   "name": "Nước Ép Sinh Tố 33 - Lý Chính Thắng",
+   "area": "Quận 3",
+   "city": "Quận 3",
+   "cityId": "ho-chi-minh-quan-3",
+   "links": [
+    "https://spf.shopee.vn/20xOl9TCAc"
+   ],
+   "tags": [
+    "nước ép",
+    "sinh tố"
    ],
    "hidden": false
   }
