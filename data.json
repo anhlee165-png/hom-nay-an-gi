@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:55:48.000Z",
+ "updated": "2026-11-29T17:55:51.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -459,6 +459,13 @@
    "name": "Ngũ Hành Sơn",
    "lat": 16.02,
    "lng": 108.25,
+   "sf": "da-nang"
+  },
+  {
+   "id": "da-nang-lien-chieu",
+   "name": "Liên Chiểu",
+   "lat": 16.08,
+   "lng": 108.15,
    "sf": "da-nang"
   }
  ],
@@ -44422,6 +44429,152 @@
    "tags": [
     "lòng",
     "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1957",
+   "name": "Cô Nhí - Bánh Hỏi, Bún Thịt Nướng & Xôi Thịt Nướng",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/4fyAj0O9vO"
+   ],
+   "tags": [
+    "xôi",
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1958",
+   "name": "CƠM TẤM - QUỲNH ANH",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/3B9MwSbgDO"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1959",
+   "name": "Bánh xèo 199 - Âu cơ",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/3LSn8PyEO8"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1960",
+   "name": "Cơm Gà Gia Vĩnh - Âu Cơ",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/gS1xjXnAo"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1961",
+   "name": "123 Phở Nhé - Phở Cuốn & Bún Chả Hà Nội",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/7pvCU63so6"
+   ],
+   "tags": [
+    "bún chả",
+    "phở",
+    "phở cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1962",
+   "name": "Bún Đậu Mắm Tôm Nấm - Đối Diện CT2 Chung Cư Ori",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/2BGpkfn0PR"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1963",
+   "name": "Bún Lòng Xào Nghệ - Cô Chinh",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/4VekWi2BVe"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1964",
+   "name": "Chú Cuội - Chân Gà, Trà Sữa, Ăn Vặt - Tôn Đức Thắng",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/9fMqfbGdJR"
+   ],
+   "tags": [
+    "chân gà",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1965",
+   "name": "Bánh Tráng Kẹp, Chân Gà Sốt Thái & Ăn Vặt - Ông Mập",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/AUvxfAuRZT"
+   ],
+   "tags": [
+    "chân gà",
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1966",
+   "name": "Hati Tea - Trà Trái Cây & Trà Sữa - Âu Cơ",
+   "area": "Q. Liên Chiểu",
+   "city": "Liên Chiểu",
+   "cityId": "da-nang-lien-chieu",
+   "links": [
+    "https://spf.shopee.vn/9079t5ACHA"
+   ],
+   "tags": [
+    "trà sữa",
+    "trà trái cây"
    ],
    "hidden": false
   }
