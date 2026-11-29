@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:55:45.000Z",
+ "updated": "2026-11-29T17:55:48.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -451,6 +451,13 @@
    "id": "da-nang-son-tra",
    "name": "Sơn Trà",
    "lat": 16.1,
+   "lng": 108.25,
+   "sf": "da-nang"
+  },
+  {
+   "id": "da-nang-ngu-hanh-son",
+   "name": "Ngũ Hành Sơn",
+   "lat": 16.02,
    "lng": 108.25,
    "sf": "da-nang"
   }
@@ -44343,6 +44350,78 @@
    ],
    "tags": [
     "đồ nhậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1952",
+   "name": "Bánh Mỳ Bà Tứ",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/4LLKJgnBNH"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1953",
+   "name": "Bún Bò Huế & Bánh Canh - Dì Ngọc",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/40iTv4Dfl3"
+   ],
+   "tags": [
+    "bánh canh",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1954",
+   "name": "Cơm Gà Sài Gòn V. Hải - Châu Thị Vĩnh Tế",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/5qA86mOoa1"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1955",
+   "name": "Bún Đậu Mắm Tôm Phất Lộc 6 - Đường Số 5 (Khu Đô Thị Hòa Quý)",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/2qWWXYfouh"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1956",
+   "name": "Bếp Huế Cô Thơm - Bánh Tráng Thịt Heo, Bún Mắm & Bún Lòng Xào Nghệ",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/5AuRJswfJ9"
+   ],
+   "tags": [
+    "lòng",
+    "bánh tráng"
    ],
    "hidden": false
   }
