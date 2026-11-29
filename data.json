@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:38:56.000Z",
+ "updated": "2026-11-29T17:38:59.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -382,6 +382,13 @@
    "name": "Tân Phú",
    "lat": 10.79,
    "lng": 106.628,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-phu-nhuan",
+   "name": "Phú Nhuận",
+   "lat": 10.799,
+   "lng": 106.68,
    "sf": "ho-chi-minh"
   }
  ],
@@ -42555,6 +42562,148 @@
    ],
    "tags": [
     "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1831",
+   "name": "Bánh Mì Thịt Nướng - Kiot Ăn Nhanh",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/LpAjAOzWK"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1832",
+   "name": "Bún Mọc Sườn Sụn by I'BI Kitchen - Nguyễn Kiệm",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/AKcWfdwD9l"
+   ],
+   "tags": [
+    "bún mọc"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1833",
+   "name": "Cơm Tấm 39 - Nguyễn Đình Chiểu",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/3LSmHOEC7o"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1834",
+   "name": "Bento Delichi (by Cooky) - Cơm Gà Mắm Tỏi, Xối Mỡ - Thích Quảng Đức",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/7pvBc3WzQG"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1835",
+   "name": "SaSin - Mì Cay 7 Cấp Độ Hàn Quốc - Hoa Phượng",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/114rX8pNJE"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1836",
+   "name": "Mì Cay GOKU - Cơm Bento - Phú Nhuận",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/2LaF8rVzCS"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1837",
+   "name": "Cô Ba Chân Gà - Huỳnh Văn Bánh",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/60TXUVSrLz"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1838",
+   "name": "Ken Cafe - Trần Hữu Trang",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/9KjzSGCBzr"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1839",
+   "name": "Trà Sữa Nón - Trà Sữa & Trà Chanh - Phan Tây Hồ",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/60TXSyNRYL"
+   ],
+   "tags": [
+    "trà sữa",
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1840",
+   "name": "Tiệm Trà Long Phụng - Trà Sữa & Trà Trái Cây - Cô Giang",
+   "area": "Q. Phú Nhuận",
+   "city": "Phú Nhuận",
+   "cityId": "ho-chi-minh-phu-nhuan",
+   "links": [
+    "https://spf.shopee.vn/7pvBfFEbWH"
+   ],
+   "tags": [
+    "trà sữa",
+    "trà trái cây"
    ],
    "hidden": false
   }
