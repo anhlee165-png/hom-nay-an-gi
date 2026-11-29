@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:39:10.000Z",
+ "updated": "2026-11-29T17:39:13.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -417,6 +417,13 @@
    "name": "Quận 5",
    "lat": 10.755,
    "lng": 106.667,
+   "sf": "ho-chi-minh"
+  },
+  {
+   "id": "ho-chi-minh-quan-6",
+   "name": "Quận 6",
+   "lat": 10.747,
+   "lng": 106.635,
    "sf": "ho-chi-minh"
   }
  ],
@@ -43327,6 +43334,192 @@
    ],
    "tags": [
     "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1883",
+   "name": "Xôi Ghẹ Xanh 72 - Chính Gốc A Nghĩa",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/1BOHgeWd3i"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1884",
+   "name": "Quán Xôi Lá Chuối & Bánh Mì - Minh Phụng",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/LpAld7K1d"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1885",
+   "name": "Bánh Cuốn Nóng Anh Thư - 213 Bình Tiên",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/3B9M9BvPvv"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1886",
+   "name": "Bánh Mì Heo Quay Phú Quý - Hậu Giang",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/qlRIRAjnI"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1887",
+   "name": "Cơm Tấm Hoàng Gia",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/9V3PcuzCws"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1888",
+   "name": "Cơm Tấm Tuyết - Hậu Giang",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/5fqh7MBiyy"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1889",
+   "name": "O Thanh - Bún Bò - 75 Đường Số 10",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/90793Xh1zW"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1890",
+   "name": "Bún Cá Lam Sơn - Kinh Dương Vương",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/9V3PbN80ub"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1891",
+   "name": "Quán Ăn Tâm Ký - Cơm Gà & Hủ Tiếu Xào - Bà Lài",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/1BOHgUNOtn"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1892",
+   "name": "Bún Ngon - Bún Thịt Nướng & Bánh Hỏi Thịt Nướng - Tân Hoà Đông",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/6fjEEED3mG"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1893",
+   "name": "Trung Nguyên E Coffee - Cà Phê Muối, Nước Ép & Sinh Tố - Chợ Lớn",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/4B1tJfqTuv"
+   ],
+   "tags": [
+    "cà phê",
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1894",
+   "name": "Trà Sữa - Trà Trái Cây Bíu Bíu",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/7VILHlVnfy"
+   ],
+   "tags": [
+    "trà sữa",
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1895",
+   "name": "Big Hero - Sinh Tố & Kem",
+   "area": "Quận 6",
+   "city": "Quận 6",
+   "cityId": "ho-chi-minh-quan-6",
+   "links": [
+    "https://spf.shopee.vn/1CKLoykRW"
+   ],
+   "tags": [
+    "sinh tố"
    ],
    "hidden": false
   }
