@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T17:03:10.000Z",
+ "updated": "2026-11-30T17:03:33.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -487,6 +487,13 @@
    "name": "Lê Chân",
    "lat": 20.844,
    "lng": 106.677,
+   "sf": "hai-phong"
+  },
+  {
+   "id": "hai-phong-ngo-quyen",
+   "name": "Ngô Quyền",
+   "lat": 20.856,
+   "lng": 106.698,
    "sf": "hai-phong"
   }
  ],
@@ -48482,6 +48489,853 @@
    ],
    "tags": [
     "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2238",
+   "name": "Xôi Xéooo Thiên Lôi - Xôi - 870 Thiên Lôi",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/5LDrxF4tjI"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2239",
+   "name": "Hương - Bánh Mì & Xôi Mặn Sài Gòn - 161 Lê Lợi",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/1W19OKpSPV"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2240",
+   "name": "Bánh Cuốn & Xôi Trộn Nguyễn Gia",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/AUvy8Ii4JS"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2241",
+   "name": "Bánh Cuốn Quyên - 99 Văn Cao",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/4VekzMsiz9"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2242",
+   "name": "Bánh Mì, Mì Trộn & Ăn Vặt - Nhộng Béo",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/7VIMXKKtp1"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2243",
+   "name": "Cô Huế - Bánh Mì Thịt Nướng & Nước Ép, Sinh Tố - 8 Nam Pháp 1",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/2BGqBdQ4NY"
+   ],
+   "tags": [
+    "bánh mì",
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2244",
+   "name": "Quán Ngon - Bún Tôm Sườn Mọc & Phở Gà Ta - 1A Võ Thị Sáu",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/2gD6mzlMEa"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2245",
+   "name": "Phở Việt - Văn Cao",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/3LSnbVPdNB"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2246",
+   "name": "Súp Cua & Bánh Canh Ngã Năm",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/gS2XD21OU"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2247",
+   "name": "Cháo Lòng Cô Lan - Lạch Tray",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/9V3R16KMFk"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2248",
+   "name": "Cơm Tấm Khánh An - Vạn Mỹ",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/6Amz3gR69Y"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2249",
+   "name": "Cháo Trai Sườn Cô Oanh - 17 Hai Bà Trưng",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/2BGqHSpYh6"
+   ],
+   "tags": [
+    "cháo trai"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2250",
+   "name": "Bún Bò Huế Thiên Quyên - Quán Nam",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/1CLceRLxw"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2251",
+   "name": "Bún Cá Cay Cậu Đoành - 268 Đà Nẵng",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/8fUJvniTDx"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2252",
+   "name": "Bún Cá Cay Miền Duyên Hải",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/6L6PAClsOO"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2253",
+   "name": "Hồng - Cơm Sườn - 24 Lương Khánh Thiện",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/907ALRkyhB"
+   ],
+   "tags": [
+    "cơm sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2254",
+   "name": "Cơm Sườn Bẹ Nướng Cô Nở - 33 Vũ Trọng Khánh",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/4fyBFuVaHB"
+   ],
+   "tags": [
+    "cơm sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2255",
+   "name": "Quán Ăn Cô Hạnh - Phở Xào , Mì Xào & Miến Xào",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/30pxEC7JW1"
+   ],
+   "tags": [
+    "mì xào",
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2256",
+   "name": "Cô Hòa - Phở Cuốn, Cơm Rang & Mì Xào Online",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/3g5e46nQqm"
+   ],
+   "tags": [
+    "mì xào",
+    "cơm rang",
+    "phở cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2257",
+   "name": "Nem Nướng Nha Trang Em Út Cơ Sở 2 - 27E Lê Lợi",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/6L6PEhoWvJ"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2258",
+   "name": "Tuệ Tâm - Nem Nướng Nha Trang - Lạch Tray",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/3qP4HYJMSB"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2259",
+   "name": "Thu Bánh Xèo - Ngã Ba Chợ Cố Đạo",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/8KrTeLXZli"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2260",
+   "name": "Tiệm OMMA - Cơm Gà Xốt - Đà Nẵng HP",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/60TYqUfyWx"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2261",
+   "name": "Singchicken - Cơm Gà Singapore - Văn Cao",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/AKcY3NMcdb"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2262",
+   "name": "Quỳnh - Xôi Thập Cẩm, Cơm Rang Thập Cẩm & Bánh Mì",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/9fMr8V0uKQ"
+   ],
+   "tags": [
+    "cơm rang",
+    "xôi",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2263",
+   "name": "Phở Bò & Cơm Rang - 127 Lê Lợi",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/8KrTZmbtrP"
+   ],
+   "tags": [
+    "cơm rang",
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2264",
+   "name": "Mẩy - Bánh Đa Cua, Nem Lụi & Bún Chả Thịt Nướng",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/LpC443Mxs"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2265",
+   "name": "Khoa Phèo - Bún Chả Quạt",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/4B1ufP72IY"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2266",
+   "name": "Bún Đậu Đồng Tâm - Lạch Tray",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/8VAtmDfjX6"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2267",
+   "name": "Bún Đậu Mẹt Văn Phòng - Lê Hồng Phong",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/60TYo1nx4A"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2268",
+   "name": "Cô Kha - Bánh Bèo & Phở Cuốn",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/4B1ujOTu2s"
+   ],
+   "tags": [
+    "phở cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2269",
+   "name": "Mỳ Cay 2 Chế - Tokbuki & Đồ Ăn Vặt - 60 Nguyễn Hữu Tuệ",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/3LSnir5K7b"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2270",
+   "name": "Tiệm Gà Ủ Muối - 180 An Đà",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/1gKZc0cYSN"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2271",
+   "name": "Gà Ủ Muối - Việt Béo",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/6Amz00Hf2k"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2272",
+   "name": "Chân Gà Mẹ Sữa - Đà Nẵng - Shop Online",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/5VXIBFKDKs"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2273",
+   "name": "Nộm Chân Gà - Chợ Cố Đạo",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/60TYrHQNKx"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2274",
+   "name": "Tiệm Trà Sữa - Ăn Vặt, Cá Viên Chiên & Mỳ Trộn Indomie",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/4Vel55LJf4"
+   ],
+   "tags": [
+    "indomie",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2275",
+   "name": "Mr. Khoai - Khoai Lang Lắc, Nem Chua Rán & Đùi Gà Chiên",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/80EdHqkcKY"
+   ],
+   "tags": [
+    "nem chua rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2276",
+   "name": "Gà Rán Chicken Plus - 41 Lê Lợi",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/1BOJ8HjuVt"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2277",
+   "name": "DABANG CHICKEN - GÀ RÁN HÀN QUỐC",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/9fMrIO7VcU"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2278",
+   "name": "Bánh Tráng Bà Hiền - Trần Phú",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/907ASift0t"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2279",
+   "name": "Phượng Béo - Bánh Tráng Trộn",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/4qHbVNi25H"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2280",
+   "name": "Quán Cong - Sủi Dìn, Chè Vừng & Bánh Gối",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/2VtgcVB4ny"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2281",
+   "name": "Chè Cung Đình Huế - 422 Lạch Tray",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/4Vel58hCdS"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2282",
+   "name": "Sữa Chua Toản Béo",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/9Kk0rgrSEP"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2283",
+   "name": "Sữa Chua Trân Châu Hạ Long - Trần Phú",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/5LDs6Rlho3"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2284",
+   "name": "Hoa Quả Khay - Phương Thảo",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/70M614CH2o"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2285",
+   "name": "Chiếc Xe Cà Phê - Matcha Nhật & Cacao - Lương Khánh Thiện",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/4B1ua9MgFH"
+   ],
+   "tags": [
+    "cà phê",
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2286",
+   "name": "Starbucks Coffee - Trần Phú",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/8fUJwtOZ23"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2287",
+   "name": "Thu Yến - Bánh Mì & Trà sữa",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/3B9NPJRlvA"
+   ],
+   "tags": [
+    "trà sữa",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2288",
+   "name": "Trà Sữa Hải Phòng - Lê Lai",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/1gKZdPvJ9G"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2289",
+   "name": "Tiệm Nhà Mũm - Trà Trái Cây, Đồ Ăn Hàn Quốc & Bánh Mì Rau - 4/98 Nguyễn Hữu Tuệ",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/30pxEFT8E5"
+   ],
+   "tags": [
+    "trà trái cây",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2290",
+   "name": "Mẹ Vít Vít - Nem Rán, Đồ Ăn Vặt & Trà Trái Cây",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/8KrTbmw03A"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2291",
+   "name": "Nước Ép Hà Tươi - Nước Ép Mix & Ăn Vặt - Lạch Tray",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/8AY3PqWQsM"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2292",
+   "name": "Nước Ép & Sinh Tố Hoa Quả Tươi - Nấm Nấm",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/5qA8hNO5SG"
+   ],
+   "tags": [
+    "nước ép",
+    "hoa quả",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2293",
+   "name": "Tiệm Trà Chanh MiM",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/1BOJArkNgO"
+   ],
+   "tags": [
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2294",
+   "name": "Trà Bí Đao, Trà Sữa Gạo Rang & Cà Phê Sữa Dừa - GongChia - 213 Lạch Tray",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/50b1dZ6iIb"
+   ],
+   "tags": [
+    "trà bí đao",
+    "cà phê",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2295",
+   "name": "Bếp Nhà Junie - Ăn Vặt, Trà Sữa & Trà Bí Đao - 6/199 Lạch Tray",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/7AfWHlgYZ4"
+   ],
+   "tags": [
+    "trà bí đao",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2296",
+   "name": "Trà Sữa Mixue - 81 Máy Tơ",
+   "area": "Q. Ngô Quyền",
+   "city": "Ngô Quyền",
+   "cityId": "hai-phong-ngo-quyen",
+   "links": [
+    "https://spf.shopee.vn/70M60AYxo1"
+   ],
+   "tags": [
+    "mixue",
+    "trà sữa"
    ],
    "hidden": false
   }
