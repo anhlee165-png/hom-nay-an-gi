@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T00:21:21.000Z",
+ "updated": "2026-11-30T00:21:50.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -45261,6 +45261,412 @@
     "trà sữa",
     "nước ép",
     "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2014",
+   "name": "Xôi, Bánh Mì & Trà Sữa - 14 Doãn Uẩn",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/8VAtLkALjO"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2015",
+   "name": "Bún Thịt Nướng, Bánh Cuốn & Bò Kho - Tiệm Nhà - 61 Võ Như Hưng",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/LpBchXaLp"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "bún thịt nướng",
+    "bò kho"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2016",
+   "name": "Bánh Cuốn An - Bánh Cuốn Nóng Gia Truyền Hà Nội - Đỗ Bá",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/7AfVm1jqok"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2017",
+   "name": "Bánh Mì & Bánh Bao Ba Hưng Bakery - 276B Trần Đại Nghĩa",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/50b1BKwbZY"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2018",
+   "name": "Phở Thái Hà - 84 Lê Văn Hiến",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/50b1CfOnoJ"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2019",
+   "name": "Bánh Canh Ruộng Phương (Quán Gốc) - 87 Lê Văn Hưu",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/5VXHnw15Vs"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2020",
+   "name": "Cháo Lòng Thùy Linh - Cháo Lòng - 07 Lưu Quang Thuận",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/2gD6P8prh1"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2021",
+   "name": "Cơm Tấm Chú Ba",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/8KrT8CsFvk"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2022",
+   "name": "Cơm Tấm Ông Anh - Ngũ Hành Sơn",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/9zzh87M288"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2023",
+   "name": "Bún Bò - Chum",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/3qP3qwCeI4"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2024",
+   "name": "Duyên - Cơm Gà Xối Mỡ - Châu Thị Vĩnh Tế",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/BVlQqHLCy"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2025",
+   "name": "Hot Hot - Mì Cay 7 Cấp Độ - Phan Tứ",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/8AY2ybnnA8"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2026",
+   "name": "Mee Tea - Mỳ Cay & Trà Sữa Ngon Tuyệt Dzời",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/9fMqq6LuOO"
+   ],
+   "tags": [
+    "mì cay",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2027",
+   "name": "Lẩu Ly, Mỳ Trộn & Ăn Vặt - DudiFood",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/9Kk0O5BgYa"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2028",
+   "name": "Cô Chủ Nhỏ - Cháo Vịt - Phan Tứ",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/6AmyZ3xzXR"
+   ],
+   "tags": [
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2029",
+   "name": "Cháo Vịt Miên - 104 Châu Thị Vĩnh Tế",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/9pgGyNLLIC"
+   ],
+   "tags": [
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2030",
+   "name": "Gà Rán Five Star - P2-SH 11 Tòa CC FPT",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/5LDraxQSMS"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2031",
+   "name": "Hai Dung - Bánh Tráng Trộn & Gỏi Xoài",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/6q2fPRYeRO"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2032",
+   "name": "Coco Chè - Hồ Xuân Hương",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/4B1uH18zep"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2033",
+   "name": "Oatway - Trà Sữa & Sữa Chua Yến Mạch - Trần Khánh Dư",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/2gD6VUXIJc"
+   ],
+   "tags": [
+    "sữa chua",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2034",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - FPT Complex Đà Nẵng",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/3LSnF52EXj"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2035",
+   "name": "A Chấm Càfê N Tea - Cà Phê, Matcha & Nước Dừa - 01 An Thượng 18",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/2qWWfTJXVO"
+   ],
+   "tags": [
+    "cà phê",
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2036",
+   "name": "Bình Yên Là Nhà - Trà Sữa, Trà Trái Cây & Cafe Muối - 66 Châu Thị Vĩnh Tế",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/6L6Os7GjVF"
+   ],
+   "tags": [
+    "trà sữa",
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2037",
+   "name": "Moon - Cà Phê Muối, Trà Sữa & Trà Dâu - Hoàng Kế Viêm",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/5LDrgzCfIH"
+   ],
+   "tags": [
+    "trà sữa",
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2038",
+   "name": "Tiệm Nước 2 Cậu - Trà Trái Cây, Sinh Tố & Nước Ép - Trần Đại Nghĩa",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/8VAtQ7JoGo"
+   ],
+   "tags": [
+    "trà trái cây",
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2039",
+   "name": "KinKin - Nước Ép Trái Cây",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/LpBgKQDuN"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2040",
+   "name": "Oanh Oanh - Bánh Mì Heo Quay & Nước Ép Trái Cây - Bà Huyện Thanh Quan",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/2BGptClbU2"
+   ],
+   "tags": [
+    "nước ép",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2041",
+   "name": "Sinh Tố Nước Ép Mẹ Hà - Châu Thị Vĩnh Tế",
+   "area": "Q. Ngũ Hành Sơn",
+   "city": "Ngũ Hành Sơn",
+   "cityId": "da-nang-ngu-hanh-son",
+   "links": [
+    "https://spf.shopee.vn/7AfVrW4YTc"
+   ],
+   "tags": [
+    "sinh tố",
+    "nước ép"
    ],
    "hidden": false
   }
