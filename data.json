@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T17:04:29.000Z",
+ "updated": "2026-11-30T17:05:05.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -508,6 +508,13 @@
    "name": "Hải An",
    "lat": 20.84,
    "lng": 106.72,
+   "sf": "hai-phong"
+  },
+  {
+   "id": "hai-phong-kien-an",
+   "name": "Kiến An",
+   "lat": 20.808,
+   "lng": 106.626,
    "sf": "hai-phong"
   }
  ],
@@ -50294,6 +50301,393 @@
    "cityId": "hai-phong-hai-an",
    "links": [
     "https://spf.shopee.vn/8fUJxoXR9h"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2363",
+   "name": "No Nê - Bánh Mì, Xôi Xéo Lá Dứa & Trà Trái Cây Khổng Lồ",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/30pxDslQbZ"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì",
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2364",
+   "name": "Huyền Lê - Bún Thịt Nướng & Bánh Mì Thịt Nướng",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/8pnk7pxVCf"
+   ],
+   "tags": [
+    "bánh mì",
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2365",
+   "name": "Bánh Mì 316 - Phan Đăng Lưu",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/gS2PYrArl"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2366",
+   "name": "Phở Bò Vũ Thành - Trần Thành Ngọ",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/6VPpLkZUwN"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2367",
+   "name": "Thanh Tùng - Phở Bò & Cơm Rang",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/7VIMcrfHjF"
+   ],
+   "tags": [
+    "phở",
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2368",
+   "name": "Bánh Canh Cá Lóc Huế - 34 Phan Đăng Lưu",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/2BGqBUGIeC"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2369",
+   "name": "Cháo Lòng Tiết Mỡ - 77 Phan Đăng Lưu",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/4qHbS3a1JN"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2370",
+   "name": "Cơm Tấm Thịt Nướng - 154 Trường Chinh",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/5VXIFgdoVl"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2371",
+   "name": "Bún Bò Trộn Nam Bộ - Bún Bò Trộn Nam Bộ - 124 Phan Đăng Lưu",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/1CLhh1d7g"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2372",
+   "name": "Tràng Tiền - Bún Bò Gốc Huế - 120 Phan Đăng Lưu",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/3LSnhuBctE"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2373",
+   "name": "Cậu Đoành - Bún Cá Cay - Phan Đăng Lưu",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/40iUMoeIbe"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2374",
+   "name": "Duy Linh Quán - Cơm Rang, Phở Xào & Mỳ Xào",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/60TYqa3Wr7"
+   ],
+   "tags": [
+    "mì xào",
+    "phở",
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2375",
+   "name": "Nơm Quán - Nem Nướng Nha Trang",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/1BOJ4QfOjj"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2376",
+   "name": "Nem Nướng Nha Trang Cô Gia CS2 - 196 PĐL - Kiến An",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/7fbmrdjfQo"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2377",
+   "name": "Chè Cung Đình Huế & Bánh Xèo - 286 Phan Đăng Lưu",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/5LDs4Lhi3X"
+   ],
+   "tags": [
+    "bánh xèo",
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2378",
+   "name": "IKO FOOD - Cơm Gà Karaage & Cơm Thịt Chiên Xù Tonkatsu - 15A Nguyễn Công Mỹ",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/qlSgurlTr"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2379",
+   "name": "Bún Chả Quạt Cổng Quận - 111 Trần Thành Ngọ",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/5qA8YQnbRI"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2380",
+   "name": "Alo Quán - Bún Đậu Mẹt - 6/11 Đất Đỏ Kiến An",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/9zzhWASDO6"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2381",
+   "name": "Mì Cay Redsun - Phan Đăng Lưu",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/qlSdwMZBx"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2382",
+   "name": "Chân Gà Sốt Thái Yến Nhi - 947 Trường Chinh",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/4Vel3x6ctx"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2383",
+   "name": "MiNa Food - Mì Trộn Indomie & Xiên",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/9V3R1vCxJu"
+   ],
+   "tags": [
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2384",
+   "name": "Chang Corner - Chè & Trà",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/4fyBEyhSoE"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2385",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - Trần Thành Ngọ HP",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/7VIMX9hpq4"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2386",
+   "name": "F5 Milano Coffee - Cựu Viên",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/5qA8ct8rS0"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2387",
+   "name": "Trà Sữa Hải Phòng - Trà Sữa & Đồ Ăn Nhanh - Hương Sơn",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/7pvCvzNMsY"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2388",
+   "name": "Thành Đạt Bakery - Trà Sữa & Bánh Mì",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/AUvy7uIuRB"
+   ],
+   "tags": [
+    "trà sữa",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2389",
+   "name": "Thư Nước Ép - 38 Phan Đăng Lưu",
+   "area": "Q. Kiến An",
+   "city": "Kiến An",
+   "cityId": "hai-phong-kien-an",
+   "links": [
+    "https://spf.shopee.vn/9AQaatPjTf"
    ],
    "tags": [
     "nước ép"
