@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T17:05:08.000Z",
+ "updated": "2026-11-30T17:05:12.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -522,6 +522,13 @@
    "name": "An Dương",
    "lat": 20.865,
    "lng": 106.61,
+   "sf": "hai-phong"
+  },
+  {
+   "id": "hai-phong-thuy-nguyen",
+   "name": "Thủy Nguyên",
+   "lat": 20.917,
+   "lng": 106.674,
    "sf": "hai-phong"
   }
  ],
@@ -50884,6 +50891,79 @@
    ],
    "tags": [
     "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2403",
+   "name": "Phở Phạm - Gia Truyền Phố Cổ - 50 Đà Nẵng",
+   "area": "Thủy Nguyên",
+   "city": "Thủy Nguyên",
+   "cityId": "hai-phong-thuy-nguyen",
+   "links": [
+    "https://spf.shopee.vn/2BGqC5QrI8"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2404",
+   "name": "Gà rán và Mì Ý - Jollibee EC Thủy Nguyên - Hải Phòng",
+   "area": "Thủy Nguyên",
+   "city": "Thủy Nguyên",
+   "cityId": "hai-phong-thuy-nguyen",
+   "links": [
+    "https://spf.shopee.vn/6q2fpXxRhK"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2405",
+   "name": "Gà Rán KFC - LAN CHI MART THỦY NGUYÊN",
+   "area": "Thủy Nguyên",
+   "city": "Thủy Nguyên",
+   "cityId": "hai-phong-thuy-nguyen",
+   "links": [
+    "https://spf.shopee.vn/6L6PEfgfyL"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2406",
+   "name": "The Sun Coffee - Trà Sữa, Sinh Tố & Nước Ép - Xóm Quán Thủy",
+   "area": "Thủy Nguyên",
+   "city": "Thủy Nguyên",
+   "cityId": "hai-phong-thuy-nguyen",
+   "links": [
+    "https://spf.shopee.vn/2qWX27Xz73"
+   ],
+   "tags": [
+    "cà phê",
+    "trà sữa",
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2407",
+   "name": "Trà Chanh Bụi Phố - Phố Mới Thuỷ Sơn",
+   "area": "Thủy Nguyên",
+   "city": "Thủy Nguyên",
+   "cityId": "hai-phong-thuy-nguyen",
+   "links": [
+    "https://spf.shopee.vn/2Vtgbr6Gd7"
+   ],
+   "tags": [
+    "trà chanh"
    ],
    "hidden": false
   }
