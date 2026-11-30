@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-29T17:55:56.000Z",
+ "updated": "2026-11-30T00:21:21.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -44787,6 +44787,480 @@
    ],
    "tags": [
     "đồ nhậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1981",
+   "name": "Thọ Trường 1 - Bánh Cuốn Thịt Nướng & Bún Thịt Nướng",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/3B9N0xeOzi"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1982",
+   "name": "Cô Phương - Bánh Cuốn Nóng Gia Truyền Hà Nội",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/7KyvzA1wC0"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1983",
+   "name": "Phở Việt - Ngô Quyền",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/1BOIdMbP41"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1984",
+   "name": "Phở Lan Phương - 88 Nguyễn Công Trứ",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/20xPgEKs5q"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1985",
+   "name": "Bún Riêu Cua Đồng - 39 Đỗ Anh Hàn",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/gS24WDJwH"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1986",
+   "name": "Cô Hòa - Bánh Canh & Bún Chả Cá",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/6AmyZAdlsj"
+   ],
+   "tags": [
+    "bánh canh",
+    "bún chả",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1987",
+   "name": "Bánh Canh Bà Đợi - Bún Mắm, Súp Cua & Gỏi Cuốn",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/1BOIeKqh9C"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1988",
+   "name": "Cơm Tấm Sài Gòn Thu Tâm - 210 Nguyễn Công Trứ",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/9V3QaRAWhu"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1989",
+   "name": "Cơm Tấm Dì Ba - 38 Lê Văn Thứ",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/2gD6UQJOYT"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1990",
+   "name": "Thanh Phương - Mì Quảng & Bún Bò - 97 Hà Kì Ngộ",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/6q2fQUR5rJ"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1991",
+   "name": "Cơm Chiên & Mì Xào - Súp Anh Tý - 62 Trương Định",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/8VAtMkgZON"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1992",
+   "name": "Bánh Xèo, Nem Lụi & Bún Thịt Nướng - Dũng Bắc",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/30pwonO44S"
+   ],
+   "tags": [
+    "bánh xèo",
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1993",
+   "name": "Bánh Xèo Cô Lý",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/5qA8DzySIP"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1994",
+   "name": "Cơm Gà Tú Nguyên - Khúc Hạo",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/7fbmMyCLEq"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1995",
+   "name": "Cơm Gà WOW Cơm Gà - 33 Cao Bá Quát",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/60TYRGd1Nq"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1996",
+   "name": "Xịn - Bún Đậu Mắm Tôm & Bún Chả Hà Nội",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/8AY2yiXcyg"
+   ],
+   "tags": [
+    "bún chả",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1997",
+   "name": "Quán Hùng - Bún Chả Hà Nội & Bún Đậu Mắm Tôm",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/6fjFExqCLg"
+   ],
+   "tags": [
+    "bún đậu",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1998",
+   "name": "Bún Lòng Xào Nghệ - 220 Phạm Cự Lượng",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/6L6OlhyUyG"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p1999",
+   "name": "Bếp Ngon Anh Thiện - Lòng Xào Nghệ, Lòng Xào Bún & Đồ Ăn Vặt",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/5AuRNvt1wv"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2000",
+   "name": "Mì Cay Hàn Quốc & Trà Sữa KaLi - 57 Nại Thịnh 5",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/9V3QYDPqh2"
+   ],
+   "tags": [
+    "mì cay",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2001",
+   "name": "Ăn Vặt Bảo Ngọc - Mỳ Cay & Nem Chua Rán - Dương Văn Nga",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/AKcXZMciob"
+   ],
+   "tags": [
+    "mì cay",
+    "nem chua rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2002",
+   "name": "Nhà AK - Lẩu & Chiên Mắm Tự Chọn - Ngã Ba Võ Nghĩa",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/50b1EM03VK"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2003",
+   "name": "Hương Vy - Gỏi Đu Đủ Thái & Chân Gà Sốt Thái",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/7AfVnYTCQi"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2004",
+   "name": "Cô Sáu Cháo Vịt Gỏi Vịt - Phó Đức Chính",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/7Kyvxk64I4"
+   ],
+   "tags": [
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2005",
+   "name": "Cháo Vịt Thu Bồn 2 - Vịt Quay Lá Móc Mật - 32A Lê Hữu Trác",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/2gD6SCiLFg"
+   ],
+   "tags": [
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2006",
+   "name": "CM Chicken - Gà Rán Hàn Quốc - Hồ Nghinh",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/3B9N57t2r5"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2007",
+   "name": "Bánh Tráng Nhà Béo - Bánh Tráng Phơi Sương Tắc Siêu Cay",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/1qdzUvUu24"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2008",
+   "name": "Chè Cung Đình Huế - Khúc Hạo",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/5AuRS82G8W"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2009",
+   "name": "ALi - Trà Sữa - Cà Phê & Ăn Vặt - Bùi Dương Lịch",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/2qWWgIrNtQ"
+   ],
+   "tags": [
+    "cà phê",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2010",
+   "name": "360 Coffee & Milk Tea",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/4LLKTwBhwb"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2011",
+   "name": "Hanie Milktea",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/9pgGzpsHad"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2012",
+   "name": "Bánh Chuối Chiên & Trà Trái Cây Tươi - Ăn Vặt Bà Thuỷ - 661 Trần Nhân Tông",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/9V3QZTygHC"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2013",
+   "name": "La Cafe -Sinh Tố, Nước Ép, Trà Sữa & Trà Trái Cây",
+   "area": "Q. Sơn Trà",
+   "city": "Sơn Trà",
+   "cityId": "da-nang-son-tra",
+   "links": [
+    "https://spf.shopee.vn/70M5gOOvI1"
+   ],
+   "tags": [
+    "trà trái cây",
+    "trà sữa",
+    "nước ép",
+    "sinh tố"
    ],
    "hidden": false
   }
