@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T00:22:19.000Z",
+ "updated": "2026-11-30T00:22:49.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -46167,6 +46167,559 @@
    ],
    "tags": [
     "đồ nhậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2077",
+   "name": "Xôi Xéo T1 - Ông Ích Đường",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/LpBbPZ2Bx"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2078",
+   "name": "Tây Sơn Cuốn - Bánh Cuốn Bình Định (CS 2)",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/AUvxiDJh9k"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2079",
+   "name": "Khải Đăng - Bánh Cuốn Tây Sơn Bình Định Cơ Sở 2",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/AUvxjFx599"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2080",
+   "name": "Bếp Cô Hằng - Bánh Mì Chảo - 12 Tô Vĩnh Diện",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/30pwoKrRkO"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2081",
+   "name": "Bánh Mì Que Ba Duy - Đinh Gia Trinh",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/1qdzSOJ7CB"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2082",
+   "name": "Phở Gia Truyền Nam Định & Cơm Chiên",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/3VmDQ3eHaL"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2083",
+   "name": "Phở Nam Định - Lê Trọng Tấn",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/3VmDQXFaFv"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2084",
+   "name": "Tâm Đức - Bún Riêu Cua Sài Gòn & Bún Bò Huế",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/9079xGxZ3o"
+   ],
+   "tags": [
+    "bún riêu",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2085",
+   "name": "Bún Chả Cá & Bún Riêu - Nhật Vân",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/7VIMF10MPY"
+   ],
+   "tags": [
+    "bún riêu",
+    "bún chả",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2086",
+   "name": "Bánh Canh Cá (Cháo Chờ Nam Ô) - Bà Lưỡng",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/LpBcWsnpI"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2087",
+   "name": "Bánh Canh O Linh Xứ Huế - 27 Ông Ích Đường",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/9V3QXmIKcm"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2088",
+   "name": "Quán Phượng - Xương Má Hàm & Cháo Lòng - 577 Trường Chinh",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/8VAtLqotM5"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2089",
+   "name": "Cơm Tấm Tam Kỳ - 57 Nguyễn Sắc Kim",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/9Kk0LkLiuk"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2090",
+   "name": "Cơm Tấm Miền Tây - Phan Đăng Lưu",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/80EcmTVxW1"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2091",
+   "name": "Bún Chả Cá Lý Sơn Phương Linh - Bún Chả Cá & Bún Cá Ngừ - Lê Quảng Chí",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/9fMqkOpGlv"
+   ],
+   "tags": [
+    "bún cá",
+    "bún chả",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2092",
+   "name": "Nga - Bún Chả Cá & Bún Cá Ngừ - Lê Trọng Tấn",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/20xPdZUKJF"
+   ],
+   "tags": [
+    "bún cá",
+    "bún chả",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2093",
+   "name": "Cô Duyên - Cơm Sườn Nướng, Cơm Gà Xối Mỡ & Trà Chanh Thái Xanh - Nguyễn Quý Đức",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/114sQWOyAc"
+   ],
+   "tags": [
+    "cơm sườn",
+    "cơm gà",
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2094",
+   "name": "Cơm Gà Xối Mỡ & Cơm Bò - Bình Hòa 3",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/AUvxkbOwck"
+   ],
+   "tags": [
+    "cơm bò",
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2095",
+   "name": "Cơm Gà Xối Mỡ Phát Huy - 245 Phạm Hùng",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/6L6OkTcOzk"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2096",
+   "name": "Cơm Gà Bát Vị - Nguyễn Đình Tứ",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/30pwsYmo1R"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2097",
+   "name": "Bún Đậu Mắm Tôm Nhà Thỏ - Bún Đậu Mắm Tôm - 180 Văn Tiến Dũng",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/50b1AtpdbM"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2098",
+   "name": "Cô Chủ Nhỏ - Bún Thịt Nướng & Bò Né Sài Gòn - Đối diện 65 Trần Lê",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/8fUJZGfhc8"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2099",
+   "name": "Bún Lòng Xào Nghệ & Lòng Dồi - Thu Hường",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/8AY2xZvq6r"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2100",
+   "name": "QUÁN BẢO TRÂM - CHÈ DỪA DẦM, BÚN LÒNG XÀO NGHỆ & MÍT TRỘN DA HEO",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/5qA8Eubhmf"
+   ],
+   "tags": [
+    "lòng",
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2101",
+   "name": "Gà Ủ Muối Hoa Tiêu Loại 1 NHÀ LÀM - Tôn Đản",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/9Kk0NCWwLY"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2102",
+   "name": "Vịt Đại Lãnh - Cháo Vịt & Tiết Canh",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/1CLGE1xX4"
+   ],
+   "tags": [
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2103",
+   "name": "Bếp Yến Ngọc - Ram Cuốn Cải & Nem Chua Rán HN - Tôn Đản",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/40iU1tfoyh"
+   ],
+   "tags": [
+    "nem chua rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2104",
+   "name": "Bánh Tráng Thịt Heo & Mỳ Quảng Đại Lộc - 139 Nguyễn Phước Lan",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/1qdzQc3Bry"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2105",
+   "name": "G5 HOUSE - Trà Sữa, Bánh Tráng Trộn & Ăn Vặt",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/114sRh7NGi"
+   ],
+   "tags": [
+    "bánh tráng",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2106",
+   "name": "Thảo Vy - Chè Thái & Nước Ép",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/8KrTCqMc6e"
+   ],
+   "tags": [
+    "chè",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2107",
+   "name": "Chè Thái Na Na - Hoà Xuân",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/9zzhD782Xh"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2108",
+   "name": "Gold Fruits - Thế Giới Trái Cây Tươi, Nước Ép & Sinh tố",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/1qdzUGyFdw"
+   ],
+   "tags": [
+    "hoa quả",
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2109",
+   "name": "Cà Phê Trầm - 35 Lương Định Của",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/50b1FiezJJ"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2110",
+   "name": "Nhiên Cafe - Trà Sữa & Bánh Cá",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/40iU4K63TH"
+   ],
+   "tags": [
+    "cà phê",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2111",
+   "name": "Tiệm Trà Sữa Cat - Trà Trái Cây & Ăn Vặt",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/6L6OqRaoTa"
+   ],
+   "tags": [
+    "trà trái cây",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2112",
+   "name": "Kim Lộc - Bánh Cuốn Nóng, Xôi & Nước Ép Nguyên Chất - 126 Lê Đại Hành",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/30pwo5oyuC"
+   ],
+   "tags": [
+    "nước ép",
+    "xôi",
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2113",
+   "name": "Sinh Tố & Nước Ép - Trusty Juice",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/9pgH2nh8LK"
+   ],
+   "tags": [
+    "sinh tố",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2114",
+   "name": "Chy Matcha - Mì Ý",
+   "area": "Q. Cẩm Lệ",
+   "city": "Cẩm Lệ",
+   "cityId": "da-nang-cam-le",
+   "links": [
+    "https://spf.shopee.vn/1LhiqjedBh"
+   ],
+   "tags": [
+    "matcha"
    ],
    "hidden": false
   }
