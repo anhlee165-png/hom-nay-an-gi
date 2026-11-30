@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T17:03:33.000Z",
+ "updated": "2026-11-30T17:04:26.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -494,6 +494,13 @@
    "name": "Ngô Quyền",
    "lat": 20.856,
    "lng": 106.698,
+   "sf": "hai-phong"
+  },
+  {
+   "id": "hai-phong-hong-bang",
+   "name": "Hồng Bàng",
+   "lat": 20.864,
+   "lng": 106.67,
    "sf": "hai-phong"
   }
  ],
@@ -49336,6 +49343,452 @@
    "tags": [
     "mixue",
     "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2297",
+   "name": "Xôi Thịt Lãn Ông - 22 Lãn Ông",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/3LSnaNAwcL"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2298",
+   "name": "Xôi Vò Cô Duyên - Phan Bội Châu",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/2BGqD84reo"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2299",
+   "name": "Tiệm Bánh Mì & Ăn Vặt \"SAY\" - 14 Phạm Phú Thứ",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/gS2OzBHih"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2300",
+   "name": "Bánh Mì Thịt Xiên Nướng 47 - Hàm Nghi",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/7fbmk3rPqM"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2301",
+   "name": "Cơm Tấm Tuấn Mập - Bạch Đằng",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/1BOJ5BYeJJ"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2302",
+   "name": "Cơm Tấm Ngọc Phú",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/gS2URbGUq"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2303",
+   "name": "Bún Cá Cay Cậu Đoành - 83E Bạch Đằng",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/9AQaWWTkLX"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2304",
+   "name": "Tasty - Nem Nướng Nhà Kèn",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/3B9NTcr4u9"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2305",
+   "name": "Bánh Xèo Củ Dừa Non, Bánh Pía & Dừa Sáp Nhà Bom",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/9pgHU2npph"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2306",
+   "name": "Bánh Mì Tam Giác Doner KeBab",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/9zzhdKkZgP"
+   ],
+   "tags": [
+    "kebab",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2307",
+   "name": "Quán Ăn Sài Gòn - Cơm Tấm & Cơm Gà Xối Mỡ",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/6L6PHTtuon"
+   ],
+   "tags": [
+    "cơm gà",
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2308",
+   "name": "Cơm Rang Chợ Đổ - Lý Thường Kiệt",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/80EdDifGwa"
+   ],
+   "tags": [
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2309",
+   "name": "Cơm Tấm Sài Gòn & Cơm Rang Thập Cẩm - 40 Phan Bội Châu",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/7VIMhCoSB3"
+   ],
+   "tags": [
+    "cơm rang",
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2310",
+   "name": "Bún Chả Cô Bình - 5A Trần Hưng Đạo",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/5qA8ibsIN6"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2311",
+   "name": "Tin Tin - Bún Đậu Mẹt - Kỳ Đồng",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/6Amz2s8Ny6"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2312",
+   "name": "Phúc Trang - Cháo, Bún & Lòng Thập Cẩm",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/4LLKv97bBK"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2313",
+   "name": "Nem Thính, Tai & Chân Gà Sốt Thái Thuần Nguyễn",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/4Vel1CzbnO"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2314",
+   "name": "Tú Gà - Chân Gà Rang Muối - Quang Trung",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/4B1uja7BKO"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2315",
+   "name": "Huyền - Bánh Mì Cay, Chè Thái & Sữa Đậu Nành",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/30pxDSveiX"
+   ],
+   "tags": [
+    "chè",
+    "bánh mì",
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2316",
+   "name": "Chè Duyên - Lãn Ông",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/3LSncFYYCm"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2317",
+   "name": "Quỳnh Kem - Kem Xôi, Bánh Bột Lọc & Viên Chiên",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/8KrTc6moxH"
+   ],
+   "tags": [
+    "kem xôi",
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2318",
+   "name": "Mooyo - Sữa Chua Hy Lạp & Trà Mứt Hoa Quả",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/7VIMf8xGFP"
+   ],
+   "tags": [
+    "sữa chua",
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2319",
+   "name": "Sữa Chua Bằng Lăng",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/60TYvEkTY6"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2320",
+   "name": "Hoa Quả Dầm Hoa Béo - Sở Dầu",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/3B9NPTpEMe"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2321",
+   "name": "Linh Béo - Hoa Quả Dầm,Nước Ép & Sinh Tố",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/W8cG3SYBt"
+   ],
+   "tags": [
+    "hoa quả",
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2322",
+   "name": "Phê La - Trà & Cà Phê Đặc Sản - Vincom Plaza Imperia Hải Phòng",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/LpC0tqQLt"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2323",
+   "name": "Skyline Coffee - 637 Hùng Vương",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/AUvy9Kw1HK"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2324",
+   "name": "Trà Sữa Cooler City - Icecream & Tea – Tôn Đức Thắng",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/1gKZhKbF9Y"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2325",
+   "name": "BING CHUN - Kem, Trà Sữa & Trà Hoa Quả - Phạm Phú Thứ",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/6VPpT17J9Q"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2326",
+   "name": "Bánh Mỳ Chảo, Nước Ép & Trà Trái Cây - 70 Phan Bội Châu",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/AKcXwXzyOS"
+   ],
+   "tags": [
+    "trà trái cây",
+    "bánh mì",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2327",
+   "name": "Ngọc Hà - Rau Má Mix, Sinh Tố & Nước Ép",
+   "area": "Q. Hồng Bàng",
+   "city": "Hồng Bàng",
+   "cityId": "hai-phong-hong-bang",
+   "links": [
+    "https://spf.shopee.vn/3qP4IEayTC"
+   ],
+   "tags": [
+    "nước ép",
+    "sinh tố"
    ],
    "hidden": false
   }
