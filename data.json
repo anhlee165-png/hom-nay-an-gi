@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T17:05:05.000Z",
+ "updated": "2026-11-30T17:05:08.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -515,6 +515,13 @@
    "name": "Kiến An",
    "lat": 20.808,
    "lng": 106.626,
+   "sf": "hai-phong"
+  },
+  {
+   "id": "hai-phong-an-duong",
+   "name": "An Dương",
+   "lat": 20.865,
+   "lng": 106.61,
    "sf": "hai-phong"
   }
  ],
@@ -50691,6 +50698,192 @@
    ],
    "tags": [
     "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2390",
+   "name": "Bánh Cuốn & Xôi Chim - Nhật Lệ",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/80EdBI5cXL"
+   ],
+   "tags": [
+    "xôi",
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2391",
+   "name": "Tầm Vị - Bánh Canh & Hủ Tiếu - Hoàng Huy An Đồng",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/1gKZaq2XKu"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2392",
+   "name": "Cơm Tấm Bún Đậu - Chân Cầu Rế",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/80EdErBQJM"
+   ],
+   "tags": [
+    "cơm tấm",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2393",
+   "name": "Bún Cá Cay Hùng Nhàn 85 - 15 Máng Nước",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/1CLc8558h"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2394",
+   "name": "Bún Chả Hà Thành CS2 - 172 Đường 208",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/4B1uewrT0V"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2395",
+   "name": "Bếp Mẹ Chip - Kim Chi Củ Quả, Kim Chi Cải Thảo & Chân Gà Sốt Thái - Chung Cư Hoàng Huy",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/70M67VsF3g"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2396",
+   "name": "Chè Cung Đình Huế - Mr.Cao Lê",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/qlSeB7hxU"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2397",
+   "name": "Tào Phớ Caramen & Chè 4 Mùa - Tôn Đức Thắng",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/6VPpP02dpc"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2398",
+   "name": "Bà Vui - Sữa Chua Trân Châu - Tôn Đức Thắng",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/9V3R2lHjKG"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2399",
+   "name": "Faro Cafe - 203 Cái Tắt",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/9Kk0mtIt1C"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2400",
+   "name": "18 Coffee - Cà Phê, Nước Ép & Sinh Tố - 75B Đường 208",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/1gKZf1h6ZN"
+   ],
+   "tags": [
+    "cà phê",
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2401",
+   "name": "Thành Đạt Bakery - Trà Sữa, Mỳ Ý & Bánh Souffle - 154 Máng Nước",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/2gD6o8IbmT"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2402",
+   "name": "Miu Trà Sữa - Trà Sữa - 385 Đường Máng",
+   "area": "An Dương",
+   "city": "An Dương",
+   "cityId": "hai-phong-an-duong",
+   "links": [
+    "https://spf.shopee.vn/80EdB5NNqc"
+   ],
+   "tags": [
+    "trà sữa"
    ],
    "hidden": false
   }
