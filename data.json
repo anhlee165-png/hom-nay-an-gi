@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T00:22:49.000Z",
+ "updated": "2026-11-30T00:23:29.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -46720,6 +46720,720 @@
    ],
    "tags": [
     "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2115",
+   "name": "Nhà Sữa - Bánh Mì Sài Gòn & Xôi",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/1W194itwFn"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2116",
+   "name": "Quán Hồng - Cháo Gạo Lứt & Xôi Cá Mặn",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/7pvCcpNtWo"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2117",
+   "name": "Bánh Cuốn Nóng & Bún Chả Hà Nội - Hiếu Hồng",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/7Kyw0HzALT"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2118",
+   "name": "Bánh Mì Nướng Muối Ớt & Ăn Vặt - Bà Trum",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/AKcXWtdtNS"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2119",
+   "name": "Bánh Mì Trung Lương",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/3g5dfVMKx6"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2120",
+   "name": "Phở Hà Thành - Phan Thanh",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/114sSFL079"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2121",
+   "name": "Quán Bảo Trân - Phở & Mì Xíu - Trường Chinh",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/6q2fPdPgAa"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2122",
+   "name": "Bà Toải - Bún Riêu & Bún Chả Cá",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/3LSnFl3PtJ"
+   ],
+   "tags": [
+    "bún riêu",
+    "bún chả",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2123",
+   "name": "Chị Vui - Bánh Canh Cá - Lý Thái Tổ",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/1BOIdEQXeS"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2124",
+   "name": "Bánh Canh Lý Sơn - Đặc Sản Lý Sơn",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/5qA8BttqBr"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2125",
+   "name": "Đường Ray - Cháo Lòng - Trần Cao Vân",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/9V3QamncEE"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2126",
+   "name": "Bà Bé - Bún Bò - Huỳnh Ngọc Huệ",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/40iU0rrJ2J"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2127",
+   "name": "Bún Bò, Mỳ Quảng & Bún Mắm 97DSTK",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/9AQaBJWlUr"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2128",
+   "name": "Bún Cá Dầm Ny Ny",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/AAJ7OyREyO"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2129",
+   "name": "Cơm Sườn Nướng, Gà & Thập Cẩm - 236 Hải Phòng",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/30pwqdhBY4"
+   ],
+   "tags": [
+    "cơm sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2130",
+   "name": "Bánh Xèo Trang - Lê Đình Lý",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/9Kk0NMtZdx"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2131",
+   "name": "Bánh Xèo Cô Phụng - 174 Huỳnh Ngọc Huệ",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/1W1944jhLc"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2132",
+   "name": "Tiệm Gà Cô Py - Cơm Gà Rán & Mỳ Trộn Gà Rán",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/60TYMoJTvm"
+   ],
+   "tags": [
+    "cơm gà",
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2133",
+   "name": "Cơm Gà Bà Cám",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/3VmDRzDweW"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2134",
+   "name": "Bếp Bố Nhiên - Bún Chả Hà Nội & Bún Đậu Mắm Tôm",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/3qP3oU4Tin"
+   ],
+   "tags": [
+    "bún chả",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2135",
+   "name": "Bún Đậu Mắm Tôm - Nhà Híp",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/6AmyarfHkG"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2136",
+   "name": "Quán Xuân - Bún Thịt Nướng - Hải Phòng ( Chính hiệu từ 1984)",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/3g5ddA678c"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2137",
+   "name": "Quán Lòng Thả Ma Trường - 15 An Xuân",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/5AuRP9elEa"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2138",
+   "name": "Cháo Lòng Thái Thị Bôi - Ngô Gia Khảm",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/114sUBbhKs"
+   ],
+   "tags": [
+    "lòng",
+    "cháo lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2139",
+   "name": "Mì Cay & Ăn Vặt Corgi House",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/40iU0Fz5tI"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2140",
+   "name": "SaSin - Mì Cay 7 Cấp Độ Hàn Quốc - Nguyễn Văn Linh",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/5LDrbO2Lp8"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2141",
+   "name": "Cô Mễ Bánh Canh - Gà Ủ Muối",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/W8bsjVl3s"
+   ],
+   "tags": [
+    "gà ủ muối",
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2142",
+   "name": "Bếp Nhà Mình - Chân Gà",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/5LDrd4Lw7e"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2143",
+   "name": "Mì Trộn Indomie Thập Cẩm Chú Chim",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/5LDrYfryuO"
+   ],
+   "tags": [
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2144",
+   "name": "Nhà Bí - Mì Trộn Indomie, Ăn Vặt & Giải Khát - Trần Cao Vân",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/9zzhAHdXNJ"
+   ],
+   "tags": [
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2145",
+   "name": "Phố Cổ Hà Nội - Nem Chua Rán Số 1 - Huỳnh Ngọc Huệ",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/7AfVmfAmun"
+   ],
+   "tags": [
+    "nem chua rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2146",
+   "name": "Gà rán và Mì Ý - Jollibee - Lý Thái Tổ",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/1W190lpvOt"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2147",
+   "name": "Chích Bông Bán Chicken - Gà Rán & Tokbokki",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/1gKZERUZBy"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2148",
+   "name": "Bánh Tráng Chiên Hà Le - Lê Ngô Cát",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/9zzh8fhZ95"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2149",
+   "name": "Cô Nga - Bánh Tráng Kẹp - Hà khê",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/4B1uC9Z5N3"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2150",
+   "name": "Chè Liên Đà Nẵng - Chè Sầu Liên - 161 Điện Biên Phủ",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/8VAtOxmxkm"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2151",
+   "name": "Chè Thái, Chè Đậu & Sinh Tố - Chè Ông Cúc - 918 Trần Cao Vân",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/AKcXbwmgAk"
+   ],
+   "tags": [
+    "chè",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2152",
+   "name": "Quán Tàu Hũ Cô Phượng - 37/4 Phan Thanh",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/7pvCdPvt3b"
+   ],
+   "tags": [
+    "tàu hũ"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2153",
+   "name": "Tàu Hũ Tươi CoVang",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/LpBjtGlRg"
+   ],
+   "tags": [
+    "tàu hũ"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2154",
+   "name": "Tâm - Heo Quay & Cà Phê - 24 Nguyễn Tri Phương, Đà Nẵng",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/1gKZGnuYl6"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2155",
+   "name": "Nờ Cafe & Tea - Cà phê muối- Lê Thị Xuyến",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/4Vekej9Rlg"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2156",
+   "name": "BoBo Tea - Trà Sữa & Ăn Vặt",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/70M5bY3b7I"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2157",
+   "name": "Trà Sữa Mixue - Số 189 Trần Cao Vân",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/6q2fQPb5V2"
+   ],
+   "tags": [
+    "trà sữa",
+    "mixue"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2158",
+   "name": "Trà Trái Cây Tươi & Nước Mía Buzz - Phan Thanh",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/5qA8HI42om"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2159",
+   "name": "Chuối Chiên Bon Bon - Sinh Tố, Nước Ép & Nước Mía",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/5AuRRhYGqh"
+   ],
+   "tags": [
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2160",
+   "name": "Nước Ép Detox An Nhiên",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/5LDrfLefVp"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2161",
+   "name": "Quán Thoa - Chè, Sinh Tố & Nước Mía - Hà Huy Tập",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/4qHb4cpbyH"
+   ],
+   "tags": [
+    "sinh tố",
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2162",
+   "name": "Tiệm MẬT - Nước Ép, Sinh Tố & Rau Má - 86 Huỳnh Ngọc Huệ",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/5LDrgAOT0n"
+   ],
+   "tags": [
+    "sinh tố",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2163",
+   "name": "Trà Bí Đao Chia Chia Lê Nguyễn - 876 Trần Cao Vân",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/1qdzWEKBKC"
+   ],
+   "tags": [
+    "trà bí đao"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2164",
+   "name": "Quán Nhậu Bé Ty - Xương Má Hàm & Các Món Nhậu Bình Dân",
+   "area": "Q. Thanh Khê",
+   "city": "Thanh Khê",
+   "cityId": "da-nang-thanh-khe",
+   "links": [
+    "https://spf.shopee.vn/1BOIhH5AeX"
+   ],
+   "tags": [
+    "đồ nhậu"
    ],
    "hidden": false
   }
