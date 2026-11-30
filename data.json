@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T00:23:29.000Z",
+ "updated": "2026-11-30T17:03:10.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -481,6 +481,13 @@
    "lat": 16.065,
    "lng": 108.185,
    "sf": "da-nang"
+  },
+  {
+   "id": "hai-phong-le-chan",
+   "name": "Lê Chân",
+   "lat": 20.844,
+   "lng": 106.677,
+   "sf": "hai-phong"
   }
  ],
  "dishes": {
@@ -47432,6 +47439,1049 @@
    ],
    "tags": [
     "đồ nhậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2165",
+   "name": "Xôi Chim - Hàng Kênh",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/LpC02BCpk"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2166",
+   "name": "Xôi Mặn Cột Đèn - Đình Đông",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3qP4Ac8Gp6"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2167",
+   "name": "Nam Long - Bánh Cuốn - Lán Bè",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/1CLbvwjKQ"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2168",
+   "name": "Bánh Cuốn Tráng Tay Sườn Ninh - Lâm Thành",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/4qHbMwVwVf"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2169",
+   "name": "Bánh Mì Sài Gòn - 147 Hồ Sen",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/BVlngzehd"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2170",
+   "name": "Bánh Mì Sài Gòn Chị Quyên",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/30pxBDOmLx"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2171",
+   "name": "Phở Lý Quốc Sư - HAS11 Vinhomes Marina",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/6q2flaV1kq"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2172",
+   "name": "Văn Hạ - Phở Bò & Cơm Rang",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/6VPpNEPcvd"
+   ],
+   "tags": [
+    "phở",
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2173",
+   "name": "Bún Riêu Cua Hà Thành - 62 Hoàng Minh Thảo",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/20xPzaEbVO"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2174",
+   "name": "Bánh Canh Cá Lóc O Huyền - 135A Trần Nguyên Hãn",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/W8cDTZ5ko"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2175",
+   "name": "Tiệm 139 - Hủ Tiếu, Bánh Canh & Hoành Thánh - Hồ Sen",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/7fbmkmN4OW"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2176",
+   "name": "Cháo Lòng Tính Vũ - Cháo Lòng - 30 Đặng Kim Nở",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/1CLbobqAj"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2177",
+   "name": "Kim Thoa - Cháo Lòng & Tiết Canh - Trại Lẻ",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/8VAtk0Qg8x"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2178",
+   "name": "Cơm Tấm & Cháo Bông Vàng - Đình Đông",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/8AY3N5UYsc"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2179",
+   "name": "Cơm Tấm Hưng Phú",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/8fUK15hgzg"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2180",
+   "name": "BaoBei Dimsum - Chợ Con",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/1qdzwqnRUU"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2181",
+   "name": "Cháo Sườn & Cháo Trai - Cô Hợp",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/5VXI9aUkQ7"
+   ],
+   "tags": [
+    "cháo sườn",
+    "cháo trai"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2182",
+   "name": "Cháo Sườn - Chợ Cột Đèn",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/1CLcrGKMD"
+   ],
+   "tags": [
+    "cháo sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2183",
+   "name": "Cháo Trai - Hai Bà Trưng",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/W8cLuUPLZ"
+   ],
+   "tags": [
+    "cháo trai"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2184",
+   "name": "Bún Bò Huế Cố Đô - Đặc Sản Huế - 234 Hồ Sen",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3LSnZYYukO"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2185",
+   "name": "Bún Bò Huế Xưa - 268 Hoàng Minh Thảo",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/114so9uqXq"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2186",
+   "name": "Bún Cá Cay Cậu Đoành - Cơ Sở Chính 151 Hồ Sen",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/8pnk8ItHUI"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2187",
+   "name": "Bún Cá Phạm Gia - 511 Thiên Lôi",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/8pnk9Gva2M"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2188",
+   "name": "Mama’s Kitchen - Cơm Sườn Bẹ Nướng & Đồ Ăn Vặt - 47 Chợ Hàng Cũ",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/5VXIERf59Z"
+   ],
+   "tags": [
+    "cơm sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2189",
+   "name": "Cơm Sườn Thảo Linh - Thiên Lôi",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/9zzhduwZIO"
+   ],
+   "tags": [
+    "cơm sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2190",
+   "name": "Phở Nhớ - Phở Bò, Cơm Rang & Mỳ Xào",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/7AfWFh12io"
+   ],
+   "tags": [
+    "mì xào",
+    "phở",
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2191",
+   "name": "Cơm Rang & Mì Xào - Trần Nguyên Hãn",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3B9NUOJFh1"
+   ],
+   "tags": [
+    "mì xào",
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2192",
+   "name": "Cô Bắp - Nem Nướng Nha Trang - Lán Bè",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3LSnfdFRV2"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2193",
+   "name": "Nem Nướng Nha Trang - 188 Thiên Lôi",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3B9NTuEwMQ"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2194",
+   "name": "Bánh Xèo Cô Thuý - 317 Miếu Hai Xã",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/1gKZhRHdr8"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2195",
+   "name": "Mỳ Gà Tần Cột Đèn - My Gà Tần - Dư Hàng",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3g5e6vvw6W"
+   ],
+   "tags": [
+    "mì gà tần"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2196",
+   "name": "Thuý Bánh Mì Doner Kebab - Cát Cụt",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/qlScIgjW2"
+   ],
+   "tags": [
+    "kebab",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2197",
+   "name": "Cơm Gà Xôi Mỡ Cô Út - Nguyễn Bình",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/LpC4ud0iK"
+   ],
+   "tags": [
+    "cơm gà",
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2198",
+   "name": "Cơm Gà Xối Mỡ - Nguyễn Bình",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/2BGqHBs5wB"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2199",
+   "name": "Cơm Rang - Hiền Xù",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/W8cKObibC"
+   ],
+   "tags": [
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2200",
+   "name": "Cơm Rang - Miếu Hai Xã",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/AKcY2bp18U"
+   ],
+   "tags": [
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2201",
+   "name": "Bún Chả Quạt - Thu Béo",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/50b1eNDbNN"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2202",
+   "name": "Bún Chả Dũng Thuỷ",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/114stm9qP9"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2203",
+   "name": "Bún Đậu Mắm Tôm Chị Xồ - 48 Nguyễn Bình",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/7VIMdVKrhN"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2204",
+   "name": "Bún Đậu Em Gấu",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/50b1f2R0sB"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2205",
+   "name": "Đạt Cường - Mỳ Vằn Thắn",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3g5dz8IHEF"
+   ],
+   "tags": [
+    "mì vằn thắn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2206",
+   "name": "Ăn Vặt & Mỳ Cay Hàn Quốc - Nguyễn Công Trứ",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/8VAtkYIAYM"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2207",
+   "name": "Mỳ Cay Binbo - Ăn Vặt - Nguyễn Công Trứ",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/qlSeTmlUy"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2208",
+   "name": "Gà Ủ Muối Thảo Mộc - Vĩnh Tiến",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/AAJ7nQ4lK5"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2209",
+   "name": "Bánh Đa Vách - Lẩu Vách & Lẩu Thái",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/9AQaY9RNQE"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2210",
+   "name": "Key Nguyen - Gỏi Cá Mai & Lẩu Halidao - Shop Online",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/7fbmok79jH"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2211",
+   "name": "Mộc - Đồ Ăn Hàn Quốc & Chân Gà Sốt Thái",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/gS2UpR1KQ"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2212",
+   "name": "Chân Gà Sốt Thái Yến Nhi - 167 Tôn Đức Thắng",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/5qA8f55xso"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2213",
+   "name": "Trà Bí Đao Tanchee & Mỳ Trộn Indomie - 15A/919 Thiên Lôi",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/BVlpq2iLw"
+   ],
+   "tags": [
+    "indomie",
+    "trà bí đao"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2214",
+   "name": "Tiệm Nhà Bống - Bánh Bao Hoàng Lam, Gà Rán & Ăn Vặt",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/5AuRnWKzP6"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2215",
+   "name": "Linh Béo - Bánh Mì Que, Pate Cột Đèn & Đùi Gà Rán",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/9fMrAkfpO4"
+   ],
+   "tags": [
+    "gà rán",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2216",
+   "name": "Tiệm Ăn Vặt Bé Bo - Bánh Tráng Trộn, Viên Chiên Thập Cẩm & Mỳ Trộn",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/20xQ0QxjRr"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2217",
+   "name": "Bánh Tráng Trộn Cố Đạo - Trần Nguyên Hãn",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3g5e23PFbi"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2218",
+   "name": "Đồ Nướng Xiên Que Trung Hoa - 458 Hoàng Minh Thào",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/2gD6wst7xr"
+   ],
+   "tags": [
+    "xiên que"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2219",
+   "name": "Tiệm Cầu Vòng - Chè Khúc Bạch & Khoai Dẻo - Shop Online",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/4Vel0GttCu"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2220",
+   "name": "Tiệm Chè Vui - Ăn Vặt - Chợ An Dương",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/4LLKo4qs5K"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2221",
+   "name": "Mê Bami - Bánh Mì, Mỳ Trộn & Tàu Hũ",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/AKcXw427iG"
+   ],
+   "tags": [
+    "tàu hũ",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2222",
+   "name": "Tàu Hũ Trân Châu Đường Đen Chơn Từ Diệu - Miếu Hai Xã - Shop Online",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/40iURq6aoe"
+   ],
+   "tags": [
+    "tàu hũ"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2223",
+   "name": "Gỏi Cuốn, Hoa Quả Dầm & Sinh Tố Giải Khát - 689 Thiên Lôi",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/9zzhe6RwQH"
+   ],
+   "tags": [
+    "hoa quả",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2224",
+   "name": "Bánh Mì Sài Gòn - Trà & Cà Phê - 174 Thiên Lôi",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/30pxBrINno"
+   ],
+   "tags": [
+    "cà phê",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2225",
+   "name": "4PM Cà Phê Muối - Nguyễn Đức Cảnh",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/1gKZbTzeAL"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2226",
+   "name": "Gamba - Bánh Mì Sài Gòn & Trà Sữa Đậm Vị - Cuối Ngõ 440 Chợ Hàng Mới",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3qP4BJhla1"
+   ],
+   "tags": [
+    "trà sữa",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2227",
+   "name": "Bếp Nhà Thuỷ - Tokbokki Gà Xốt & Milk Tea",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/8pnkAQlkE1"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2228",
+   "name": "Hoa Trà - Trà Trái Cây Tươi & Bánh Mì Muối Ớt",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/6AmyzWGeIj"
+   ],
+   "tags": [
+    "trà trái cây",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2229",
+   "name": "Tiệm Trà Trái Cây Anh Gầy Không Siro - 216 Hồ Sen",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/1BOJ2r5eFO"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2230",
+   "name": "JDragon - Sinh Tố Nước Ép - Vĩnh Tiến",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/7KywPSp264"
+   ],
+   "tags": [
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2231",
+   "name": "Nước Ép Trái Cây Ngọc Anh - Nước Ép & Trà Tắc",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3LSneCXnMa"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2232",
+   "name": "Min Mon - Nước Ép, Sinh Tố & Trà Sữa",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/114sscLKTz"
+   ],
+   "tags": [
+    "sinh tố",
+    "trà sữa",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2233",
+   "name": "Ga Cá Mập - Trà Sữa Đậm Vị, Trà Hoa Quả & Sinh Tố",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3LSnjeNtGR"
+   ],
+   "tags": [
+    "sinh tố",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2234",
+   "name": "Tiệm Bánh Mỳ Pate Que - Trà Chanh, Trà Cúc & Đồ Ăn Vặt - 83 Quán Nam",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/3qP4HFZpre"
+   ],
+   "tags": [
+    "trà chanh",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2235",
+   "name": "Trà Bí Đao Gong Chia - 29 Dư Hàng",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/7AfWJeTfSU"
+   ],
+   "tags": [
+    "trà bí đao"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2236",
+   "name": "Tiệm Nhà - Matcha & More - Shop Online",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/4VekynBnto"
+   ],
+   "tags": [
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2237",
+   "name": "Matcha DDEE - Đình Đông",
+   "area": "Q. Lê Chân",
+   "city": "Lê Chân",
+   "cityId": "hai-phong-le-chan",
+   "links": [
+    "https://spf.shopee.vn/1CLh0EKET"
+   ],
+   "tags": [
+    "matcha"
    ],
    "hidden": false
   }
