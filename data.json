@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T17:04:26.000Z",
+ "updated": "2026-11-30T17:04:29.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -501,6 +501,13 @@
    "name": "Hồng Bàng",
    "lat": 20.864,
    "lng": 106.67,
+   "sf": "hai-phong"
+  },
+  {
+   "id": "hai-phong-hai-an",
+   "name": "Hải An",
+   "lat": 20.84,
+   "lng": 106.72,
    "sf": "hai-phong"
   }
  ],
@@ -49789,6 +49796,507 @@
    "tags": [
     "nước ép",
     "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2328",
+   "name": "Bánh Cuốn Tráng Tay - 243 Cát Bi",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/907AKXM609"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2329",
+   "name": "Bánh Cuốn Tráng Tay - 2 Trung Lực",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/2BGqCcetAT"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2330",
+   "name": "Bánh Mì Tuấn Khang - Hamburger & Bánh Mì",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/3g5dyEVtNF"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2331",
+   "name": "Bánh Mỳ Khánh Linh - Bánh Mỳ Tam Giác & Bánh Mỳ Thịt Nướng",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/40iUNBryAA"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2332",
+   "name": "Quang Sáng - Cơm Rang & Phở Bò",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/30pxBsqcuz"
+   ],
+   "tags": [
+    "phở",
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2333",
+   "name": "Linh Tống - Bún Sườn Chua & Phở Chiên - 455A Ngô Gia Tự",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/114sqM5lfY"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2334",
+   "name": "Cháo Lòng Chú Hùng",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/1qdznYdVre"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2335",
+   "name": "Cơm Tấm Phát Lộc",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/2qWX4TRwUY"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2336",
+   "name": "Cơm Tấm Thịnh Hưng - 28 Chợ Lũng",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/9pgHPWnZvR"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2337",
+   "name": "Tiệm Miến Xào, Mỳ Xào Hải Sản & Cháo Sườn - 42/188 Trung Lực",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/5VXIIRbhGs"
+   ],
+   "tags": [
+    "cháo sườn",
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2338",
+   "name": "Bún Bò Huế Cô Út - 685 Ngô Gia Tự",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/8KrTWiijgC"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2339",
+   "name": "Bún Cá Cay Cậu Đoành - Cát Bi",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/4fyBIShWBh"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2340",
+   "name": "Cơm Sườn & Bún Chả - Cơm Sườn & Bún Chả - Trung Lực",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/LpC6RnrET"
+   ],
+   "tags": [
+    "cơm sườn",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2341",
+   "name": "Nam Định Quán - Phở Bò, Cơm Rang & Mỳ Xào",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/5LDs761ijb"
+   ],
+   "tags": [
+    "mì xào",
+    "phở",
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2342",
+   "name": "Tuệ Tâm - Nem Nướng Nha Trang",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/1qdzsTVFfF"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2343",
+   "name": "Nhung Yến - Nem Nướng Nha Trang - Đằng Hải",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/80EdEES4Sk"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2344",
+   "name": "Cơm Chiên Yến Hồng - Cơm Gà Xối Mỡ & Cơm Rang Thập Cẩm",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/907AKjqeVl"
+   ],
+   "tags": [
+    "cơm gà",
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2345",
+   "name": "Bếp Mẹ Tom - Cơm Tấm Chuẩn Vị Sài Gòn & Cơm Gà",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/3qP4K3sIcD"
+   ],
+   "tags": [
+    "cơm gà",
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2346",
+   "name": "Vân Nam - Phở Bò & Cơm Rang",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/3qP4DvzmeG"
+   ],
+   "tags": [
+    "cơm rang",
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2347",
+   "name": "Thanh Mai - Cơm Rang Giòn - Trung Lực",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/1qdzssuYaj"
+   ],
+   "tags": [
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2348",
+   "name": "Bún Đậu Hoàng Trinh - 116A Đằng Hải",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/AUvyCxAvFc"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2349",
+   "name": "Bún Đậu Mẹt Cát Bi - 223 Cát Bi",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/3g5e4kb7kN"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2350",
+   "name": "Gà Ủ Muối Hoa Tiêu - Quỳnh Anh",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/2qWX4lsq0n"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2351",
+   "name": "Chigaruxu - Chân Gà Sả Ớt - Shop Online",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/3g5e1f8gVf"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2352",
+   "name": "Chân Gà Nướng Giòn - 711 Thiên Lôi",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/70M66h6j0I"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2353",
+   "name": "HanChan Food - Tiệm Đồ Ăn Hàn Quốc & Gà Rán Mix Sốt - 218 Trung Hành",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/1qdzvRRazz"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2354",
+   "name": "Gà Rán FKT - Cá Nhân - 82 Ngô Gia Tự",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/3VmDwBRdZT"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2355",
+   "name": "Bánh Mì Mờ Ê - Bánh Mì Muối Ớt & Bánh Tráng - 451 Đà Nẵng",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/5qA8Zg0Dln"
+   ],
+   "tags": [
+    "bánh tráng",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2356",
+   "name": "Chè Chảnh - Chè Sầu, Cacao Kem Trứng & Trà Bí Đao - 124 An Khê",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/6Amz16vDga"
+   ],
+   "tags": [
+    "chè",
+    "trà bí đao"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2357",
+   "name": "Bee Quán - Hoa Quả Lắc Muối Ớt & Hoa Quả Gọt Sẵn - 324 Đằng Hải",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/2VtgkB95M0"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2358",
+   "name": "MỌNG Coffee and Tea - 516 Ngô Gia Tự",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/30pxEevjjk"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2359",
+   "name": "Milano Coffee - Lô 11 Lê Hồng Phong",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/7VIMbTMg6W"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2360",
+   "name": "Trà Sữa Thỏ Nâu - Bùi Thị Tự Nhiên",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/9pgHMKKK6c"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2361",
+   "name": "Trà Sữa Mingcha",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/9V3Qz2emgF"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2362",
+   "name": "Mèo Béo Tea - Nước Ép & Tea - Ngô Gia Tự",
+   "area": "Q. Hải An",
+   "city": "Hải An",
+   "cityId": "hai-phong-hai-an",
+   "links": [
+    "https://spf.shopee.vn/8fUJxoXR9h"
+   ],
+   "tags": [
+    "nước ép"
    ],
    "hidden": false
   }
