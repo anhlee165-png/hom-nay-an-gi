@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://homnayangi.xyz/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority></url>
+  <url><loc>https://homnayangi.xyz/can-tho-binh-thuy/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://homnayangi.xyz/can-tho-ninh-kieu/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://homnayangi.xyz/hai-phong-an-duong/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
   <url><loc>https://homnayangi.xyz/hai-phong-kien-an/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
@@ -523,4 +524,11 @@
   <url><loc>https://homnayangi.xyz/can-tho-ninh-kieu/an-vat/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://homnayangi.xyz/can-tho-ninh-kieu/uong-gi/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://homnayangi.xyz/can-tho-ninh-kieu/nhau-gi/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://homnayangi.xyz/can-tho-binh-thuy/sang-nay-an-gi/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://homnayangi.xyz/can-tho-binh-thuy/trua-nay-an-gi/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://homnayangi.xyz/can-tho-binh-thuy/toi-nay-an-gi/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://homnayangi.xyz/can-tho-binh-thuy/an-dem/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://homnayangi.xyz/can-tho-binh-thuy/an-vat/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://homnayangi.xyz/can-tho-binh-thuy/uong-gi/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
+  <url><loc>https://homnayangi.xyz/can-tho-binh-thuy/nhau-gi/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
 </urlset>

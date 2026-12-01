@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:45:53.000Z",
+ "updated": "2026-12-01T03:46:47.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -536,6 +536,13 @@
    "name": "Ninh Kiều",
    "lat": 10.03,
    "lng": 105.77,
+   "sf": "can-tho"
+  },
+  {
+   "id": "can-tho-binh-thuy",
+   "name": "Bình Thủy",
+   "lat": 10.07,
+   "lng": 105.74,
    "sf": "can-tho"
   }
  ],
@@ -52101,6 +52108,334 @@
    "tags": [
     "đồ nhậu",
     "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2487",
+   "name": "Phở Ngọc Như - Bún Bò Huế - Trần Quang Diệu",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/2BGrJwSJQ3"
+   ],
+   "tags": [
+    "phở",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2488",
+   "name": "Quán Ăn Chị Lai 24h - Cơm Tấm, Bún Mắm & Cơm Gà Xối Mỡ",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/3LSoh5AHRQ"
+   ],
+   "tags": [
+    "cơm tấm",
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2489",
+   "name": "Cơm Tấm Sinh Viên & Hủ Tiếu - Lưu Đào",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/3B9OWnYBYQ"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2490",
+   "name": "Bún Bò Huế Hương Giang",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/6VPqUEe6R8"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2491",
+   "name": "Cô Ba - Bún Bò Huế & Bún Thịt Xào - Nguyễn Thông",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/50b2ihWRA4"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2492",
+   "name": "Tiệm Ăn Vặt Huy - Mì Xào Bò, Bò Kho & Cá Viên Chiên - Trần Quang Diệu",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/2LaHWOyCau"
+   ],
+   "tags": [
+    "mì xào",
+    "bò kho"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2493",
+   "name": "Thanh Ngân - Cơm Gà Xối Mỡ - Lê Hồng Phong",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/907BRk0SBd"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2494",
+   "name": "Cơm Gà Xối Mỡ Thu Hà - Nguyễn Văn Linh",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/2LaHbLW5fG"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2495",
+   "name": "Hương Việt - Bún Đậu Mắm Tôm - 275 Đồng Văn Cống",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/6q2gup2thW"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2496",
+   "name": "Bún Đậu Thúi Ơi",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/9fMsLEllSt"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2497",
+   "name": "Duyên Lòng Heo Nóng - Cách Mạng Tháng Tám",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/6VPqcY2196"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2498",
+   "name": "MÌ CAY TRỘN TÊ TÊ - CẦN THƠ",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/LpDG3NzCX"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2499",
+   "name": "Diệu Diệu - Ăn Văt, Kim Bắp & Gà Ủ Muối",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/1qe0tW9AgD"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2500",
+   "name": "Lẩu Cá Cơm Mẻ - 99 Hẹn Số 1 Cần Thơ - 127/62 Thái Thị Nhạn",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/80EeQ7tIxR"
+   ],
+   "tags": [
+    "lẩu",
+    "lẩu cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2501",
+   "name": "Tiệm Ăn Vặt Cô Hà - Gỏi Cuốn, Chân Gà Sốt Thái & Bún Nước Tương",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/8KrUj8vx4C"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2502",
+   "name": "Bếp Mama - Ăn Vặt & Bánh Tráng",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/1BOK95Z2rF"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2503",
+   "name": "TÀU HŨ SINGAPORE 7 MÀU - QUÊ NHÀ CẦN THƠ",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/20xRI1Aihc"
+   ],
+   "tags": [
+    "tàu hũ"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2504",
+   "name": "VENUS - Ăn Vặt, Trái Cây & Đồ Uống",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/3qP5JeNL6W"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2505",
+   "name": "Tre Việt Coffee - Điểm Tâm Sáng, Cơm Trưa Văn Phòng & Tiệc Tại Gia",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/9Kk1v4hobz"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2506",
+   "name": "Cà Phê Trà Sữa Mây 2 -Lê Hồng Phong",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/60TZxAtO3V"
+   ],
+   "tags": [
+    "cà phê",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2507",
+   "name": "Trà Sữa Cool - Bùi Hữu Nghĩa",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/3LSohvXCfz"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2508",
+   "name": "Trà Sữa Chin - 39 Nguyễn Chí Thanh",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/BVmyausrA"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2509",
+   "name": "8F - Nước Ép & Sinh Tố Trái Cây Tươi - Đồng Văn Cống",
+   "area": "Q. Bình Thủy",
+   "city": "Bình Thủy",
+   "cityId": "can-tho-binh-thuy",
+   "links": [
+    "https://spf.shopee.vn/AUvzPtMUD6"
+   ],
+   "tags": [
+    "nước ép",
+    "sinh tố"
    ],
    "hidden": false
   }
