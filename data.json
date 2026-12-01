@@ -705,6 +705,24 @@
     "price": 30,
     "cat": "nuoc",
     "hidden": false
+   },
+   {
+    "name": "Hủ tiếu Nam Vang",
+    "price": 40,
+    "cat": "nuoc",
+    "hidden": false
+   },
+   {
+    "name": "Bún bò Huế",
+    "price": 40,
+    "cat": "nuoc",
+    "hidden": false
+   },
+   {
+    "name": "Bánh mì ốp la",
+    "price": 40,
+    "cat": "banh",
+    "hidden": false
    }
   ],
   "trua": [
@@ -1025,6 +1043,24 @@
     "price": 35,
     "cat": "com",
     "hidden": false
+   },
+   {
+    "name": "Mì Quảng",
+    "price": 40,
+    "cat": "nuoc",
+    "hidden": false
+   },
+   {
+    "name": "Bún cá",
+    "price": 40,
+    "cat": "nuoc",
+    "hidden": false
+   },
+   {
+    "name": "Cơm chiên trứng",
+    "price": 40,
+    "cat": "com",
+    "hidden": false
    }
   ],
   "toi": [
@@ -1327,6 +1363,36 @@
     "price": 80,
     "cat": "com",
     "hidden": false
+   },
+   {
+    "name": "Chả giò",
+    "price": 40,
+    "cat": "vat",
+    "hidden": false
+   },
+   {
+    "name": "Rau muống xào tỏi",
+    "price": 40,
+    "cat": "com",
+    "hidden": false
+   },
+   {
+    "name": "Tôm rim",
+    "price": 40,
+    "cat": "com",
+    "hidden": false
+   },
+   {
+    "name": "Canh bí đỏ",
+    "price": 40,
+    "cat": "com",
+    "hidden": false
+   },
+   {
+    "name": "Đậu hũ sốt cà chua",
+    "price": 40,
+    "cat": "com",
+    "hidden": false
    }
   ],
   "khuya": [
@@ -1593,6 +1659,42 @@
    {
     "name": "Khoai tây bơ tỏi",
     "price": 30,
+    "cat": "vat",
+    "hidden": false
+   },
+   {
+    "name": "Bánh khọt",
+    "price": 40,
+    "cat": "banh",
+    "hidden": false
+   },
+   {
+    "name": "Bánh bèo",
+    "price": 40,
+    "cat": "banh",
+    "hidden": false
+   },
+   {
+    "name": "Gỏi cuốn",
+    "price": 40,
+    "cat": "banh",
+    "hidden": false
+   },
+   {
+    "name": "Chè chuối nướng",
+    "price": 40,
+    "cat": "vat",
+    "hidden": false
+   },
+   {
+    "name": "Chè bắp",
+    "price": 40,
+    "cat": "vat",
+    "hidden": false
+   },
+   {
+    "name": "Xôi xoài",
+    "price": 40,
     "cat": "vat",
     "hidden": false
    }
@@ -2114,7 +2216,8 @@
     "https://spf.shopee.vn/AKbLChF2dE"
    ],
    "tags": [
-    "bún bò nam bộ"
+    "bún bò nam bộ",
+    "bún bò"
    ],
    "hidden": false,
    "cover": "https://mms.img.susercontent.com/vn-11134513-7ra0g-m8ipy9njwolj0d@resize_ss640x400!@crop_w640_h400_cT",
@@ -3032,7 +3135,8 @@
     "cháo sườn",
     "cháo vịt",
     "bánh mì pate",
-    "bánh mì thịt"
+    "bánh mì thịt",
+    "bánh mì"
    ],
    "hidden": false,
    "cover": "https://mms.img.susercontent.com/vn-11134513-7ras8-m1gltf90pcnn73@resize_ss640x400!@crop_w640_h400_cT",
@@ -4934,7 +5038,8 @@
    "tags": [
     "chè",
     "kem xôi",
-    "tàu hũ"
+    "tàu hũ",
+    "xôi"
    ],
    "hidden": false,
    "cover": "https://mms.img.susercontent.com/vn-11134513-7r98o-lv1jk9lusa2ha8@resize_ss640x400!@crop_w640_h400_cT",
@@ -17821,7 +17926,8 @@
    "tags": [
     "dimsum",
     "nem nướng",
-    "bún đậu"
+    "bún đậu",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -18053,7 +18159,8 @@
     "https://spf.shopee.vn/2BGjLHNw0X"
    ],
    "tags": [
-    "phở cuốn"
+    "phở cuốn",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -18312,7 +18419,8 @@
     "https://spf.shopee.vn/9AQThed3GZ"
    ],
    "tags": [
-    "bánh xèo"
+    "bánh xèo",
+    "bánh bèo"
    ],
    "hidden": false
   },
@@ -18484,7 +18592,8 @@
     "https://spf.shopee.vn/9V3K7SGYJs"
    ],
    "tags": [
-    "sủi cảo"
+    "sủi cảo",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -19045,7 +19154,8 @@
     "https://spf.shopee.vn/5VXBNDQ729"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -19059,7 +19169,8 @@
     "https://spf.shopee.vn/3Vm6zaIUSw"
    ],
    "tags": [
-    "cơm rang"
+    "cơm rang",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -19143,7 +19254,8 @@
     "https://spf.shopee.vn/4fy4NxZcJT"
    ],
    "tags": [
-    "mì vằn thắn"
+    "mì vằn thắn",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -19982,7 +20094,8 @@
    ],
    "tags": [
     "gác bếp",
-    "bánh xèo"
+    "bánh xèo",
+    "bánh bèo"
    ],
    "hidden": false
   },
@@ -20236,7 +20349,8 @@
     "bánh canh",
     "cháo gà",
     "mì xào",
-    "lòng"
+    "lòng",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -20336,7 +20450,8 @@
     "https://spf.shopee.vn/1qdt8V1UN5"
    ],
    "tags": [
-    "bún bò"
+    "bún bò",
+    "mì quảng"
    ],
    "hidden": false
   },
@@ -21525,7 +21640,8 @@
     "https://spf.shopee.vn/AAJ1CAb4gC"
    ],
    "tags": [
-    "mì vằn thắn"
+    "mì vằn thắn",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -22237,7 +22353,8 @@
    ],
    "tags": [
     "cơm rang",
-    "cơm gà"
+    "cơm gà",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -24482,7 +24599,8 @@
    ],
    "tags": [
     "bánh xèo",
-    "bánh mì"
+    "bánh mì",
+    "bánh khọt"
    ],
    "hidden": false
   },
@@ -25387,7 +25505,8 @@
    ],
    "tags": [
     "cơm bò",
-    "cơm rang"
+    "cơm rang",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -25415,7 +25534,8 @@
     "https://spf.shopee.vn/9pgBgqIYV8"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -25444,7 +25564,8 @@
    ],
    "tags": [
     "bánh xèo",
-    "bánh bột lọc"
+    "bánh bột lọc",
+    "bánh bèo"
    ],
    "hidden": false
   },
@@ -25502,7 +25623,8 @@
     "https://spf.shopee.vn/6AmtIKScWD"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -25530,7 +25652,8 @@
     "https://spf.shopee.vn/2qWRLxEwnc"
    ],
    "tags": [
-    "cơm rang"
+    "cơm rang",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -25601,7 +25724,8 @@
     "https://spf.shopee.vn/AAJ25zcBvG"
    ],
    "tags": [
-    "bún thịt nướng"
+    "bún thịt nướng",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -26585,7 +26709,8 @@
    ],
    "tags": [
     "phở cuốn",
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -27187,7 +27312,8 @@
     "https://spf.shopee.vn/2qWRUCOjcc"
    ],
    "tags": [
-    "bánh xèo"
+    "bánh xèo",
+    "bánh khọt"
    ],
    "hidden": false
   },
@@ -28755,7 +28881,8 @@
     "https://spf.shopee.vn/70M0Z3QDag"
    ],
    "tags": [
-    "bánh canh"
+    "bánh canh",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -29425,7 +29552,8 @@
     "cháo lòng",
     "cháo gà",
     "lòng",
-    "bún bò"
+    "bún bò",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -30485,7 +30613,8 @@
    ],
    "tags": [
     "bánh canh",
-    "mì vằn thắn"
+    "mì vằn thắn",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -30633,7 +30762,8 @@
     "https://spf.shopee.vn/9zzcUqFMoS"
    ],
    "tags": [
-    "mì vằn thắn"
+    "mì vằn thắn",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -31134,7 +31264,8 @@
     "mì trứng",
     "mì xào",
     "mì cay",
-    "cơm rang"
+    "cơm rang",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -31166,7 +31297,8 @@
    "tags": [
     "bún riêu",
     "phở",
-    "bún bò"
+    "bún bò",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -31438,7 +31570,8 @@
     "https://spf.shopee.vn/W8XIojq1w"
    ],
    "tags": [
-    "bún bò"
+    "bún bò",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -32855,7 +32988,8 @@
    "tags": [
     "bánh canh",
     "cơm sườn",
-    "cơm tấm"
+    "cơm tấm",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -33097,7 +33231,8 @@
     "https://spf.shopee.vn/4LLG63VSdl"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -33195,7 +33330,8 @@
     "https://spf.shopee.vn/1CGxYbK0g"
    ],
    "tags": [
-    "chân gà"
+    "chân gà",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -33397,7 +33533,9 @@
     "https://spf.shopee.vn/1BOEOopiDa"
    ],
    "tags": [
-    "xôi"
+    "xôi",
+    "mì quảng",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -33456,7 +33594,8 @@
    ],
    "tags": [
     "phở",
-    "bún mọc"
+    "bún mọc",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -33571,7 +33710,8 @@
    ],
    "tags": [
     "bún mọc",
-    "bún bò"
+    "bún bò",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -33699,7 +33839,8 @@
     "https://spf.shopee.vn/8pnfVhRFT7"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -33713,7 +33854,8 @@
     "https://spf.shopee.vn/2BGlbIw0ZY"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -33798,7 +33940,8 @@
     "https://spf.shopee.vn/8pnfVV0Xe1"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -34000,7 +34143,8 @@
     "https://spf.shopee.vn/9fMmWx84pe"
    ],
    "tags": [
-    "lẩu"
+    "lẩu",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -34808,7 +34952,8 @@
     "https://spf.shopee.vn/2LaBvZcQ0R"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -34822,7 +34967,8 @@
     "https://spf.shopee.vn/5AuNKecj8B"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -34878,7 +35024,8 @@
     "https://spf.shopee.vn/3qOzi9fPhg"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -35508,7 +35655,8 @@
     "https://spf.shopee.vn/20xLcl5I3v"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -36153,7 +36301,8 @@
     "https://spf.shopee.vn/AKcTdh3Pe4"
    ],
    "tags": [
-    "mì vằn thắn"
+    "mì vằn thắn",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -36281,7 +36430,8 @@
    ],
    "tags": [
     "bánh tráng",
-    "trà sữa"
+    "trà sữa",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -37178,7 +37328,8 @@
     "https://spf.shopee.vn/4fy7ACu8NB"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -37451,7 +37602,8 @@
     "https://spf.shopee.vn/9zzdT6OKNN"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -37620,7 +37772,8 @@
     "https://spf.shopee.vn/6q2bih566l"
    ],
    "tags": [
-    "bánh mì"
+    "bánh mì",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -37777,7 +37930,8 @@
     "https://spf.shopee.vn/70M1w8wt6B"
    ],
    "tags": [
-    "bánh xèo"
+    "bánh xèo",
+    "bánh khọt"
    ],
    "hidden": false
   },
@@ -37805,7 +37959,8 @@
     "https://spf.shopee.vn/1BOEwY8ZVM"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -38005,7 +38160,8 @@
     "https://spf.shopee.vn/30ptOljxx4"
    ],
    "tags": [
-    "phở cuốn"
+    "phở cuốn",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -38721,7 +38877,8 @@
     "https://spf.shopee.vn/8KrRMTeBJn"
    ],
    "tags": [
-    "bún đậu"
+    "bún đậu",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -39093,7 +39250,8 @@
    ],
    "tags": [
     "mì xào",
-    "ếch"
+    "ếch",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -39167,7 +39325,8 @@
    ],
    "tags": [
     "cơm gà",
-    "phở"
+    "phở",
+    "xôi"
    ],
    "hidden": false
   },
@@ -39252,7 +39411,8 @@
     "https://spf.shopee.vn/4LLIbmT9fI"
    ],
    "tags": [
-    "phở cuốn"
+    "phở cuốn",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -39480,7 +39640,8 @@
     "https://spf.shopee.vn/8pnhyvCD0M"
    ],
    "tags": [
-    "nước ép"
+    "nước ép",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -39762,7 +39923,8 @@
     "https://spf.shopee.vn/7fbkX2f0A7"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -39776,7 +39938,8 @@
     "https://spf.shopee.vn/114qeNKVKK"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -40285,7 +40448,8 @@
     "https://spf.shopee.vn/60TWuIJxgI"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -40300,7 +40464,8 @@
    ],
    "tags": [
     "mì xào",
-    "bún đậu"
+    "bún đậu",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -40983,7 +41148,8 @@
     "https://spf.shopee.vn/70M47jSY1g"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -42238,7 +42404,8 @@
    ],
    "tags": [
     "bún riêu",
-    "bún bò"
+    "bún bò",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -42604,7 +42771,8 @@
     "https://spf.shopee.vn/8fUIdX2wFS"
    ],
    "tags": [
-    "bánh xèo"
+    "bánh xèo",
+    "bánh khọt"
    ],
    "hidden": false
   },
@@ -42675,7 +42843,8 @@
     "https://spf.shopee.vn/1qdyXQUw4T"
    ],
    "tags": [
-    "lẩu"
+    "lẩu",
+    "bún cá"
    ],
    "hidden": false
   },
@@ -42872,7 +43041,8 @@
     "https://spf.shopee.vn/7pvBc3WzQG"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -42973,7 +43143,8 @@
    ],
    "tags": [
     "bánh mì",
-    "bò kho"
+    "bò kho",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -43683,7 +43854,8 @@
    ],
    "tags": [
     "cơm gà",
-    "hủ tiếu xào"
+    "hủ tiếu xào",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -43940,7 +44112,8 @@
     "https://spf.shopee.vn/60TXTQxhlG"
    ],
    "tags": [
-    "bánh xèo"
+    "bánh xèo",
+    "bánh khọt"
    ],
    "hidden": false
   },
@@ -43983,7 +44156,8 @@
     "https://spf.shopee.vn/5qA7JzFjFl"
    ],
    "tags": [
-    "bún thịt nướng"
+    "bún thịt nướng",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -45054,7 +45228,8 @@
     "https://spf.shopee.vn/1BOIeKqh9C"
    ],
    "tags": [
-    "bánh canh"
+    "bánh canh",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -45096,7 +45271,8 @@
     "https://spf.shopee.vn/6q2fQUR5rJ"
    ],
    "tags": [
-    "bún bò"
+    "bún bò",
+    "mì quảng"
    ],
    "hidden": false
   },
@@ -45110,7 +45286,8 @@
     "https://spf.shopee.vn/8VAtMkgZON"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -45588,7 +45765,8 @@
     "https://spf.shopee.vn/BVlQqHLCy"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -46133,7 +46311,9 @@
    ],
    "tags": [
     "gà rán",
-    "chè"
+    "chè",
+    "cơm chiên",
+    "xôi"
    ],
    "hidden": false
   },
@@ -46420,7 +46600,8 @@
     "https://spf.shopee.vn/3VmDQ3eHaL"
    ],
    "tags": [
-    "phở"
+    "phở",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -46584,7 +46765,8 @@
    "tags": [
     "cơm sườn",
     "cơm gà",
-    "trà chanh"
+    "trà chanh",
+    "xôi"
    ],
    "hidden": false
   },
@@ -46599,7 +46781,8 @@
    ],
    "tags": [
     "cơm bò",
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -46613,7 +46796,8 @@
     "https://spf.shopee.vn/6L6OkTcOzk"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -47758,7 +47942,8 @@
     "https://spf.shopee.vn/7fbmkmN4OW"
    ],
    "tags": [
-    "bánh canh"
+    "bánh canh",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -48089,7 +48274,8 @@
     "https://spf.shopee.vn/2BGqHBs5wB"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -48444,7 +48630,8 @@
    ],
    "tags": [
     "hoa quả",
-    "sinh tố"
+    "sinh tố",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -49093,7 +49280,8 @@
     "https://spf.shopee.vn/4B1ujOTu2s"
    ],
    "tags": [
-    "phở cuốn"
+    "phở cuốn",
+    "bánh bèo"
    ],
    "hidden": false
   },
@@ -49652,7 +49840,8 @@
    ],
    "tags": [
     "cơm gà",
-    "cơm tấm"
+    "cơm tấm",
+    "xôi"
    ],
    "hidden": false
   },
@@ -50188,7 +50377,9 @@
    ],
    "tags": [
     "cơm gà",
-    "cơm rang"
+    "cơm rang",
+    "cơm chiên",
+    "xôi"
    ],
    "hidden": false
   },
@@ -50860,7 +51051,8 @@
     "https://spf.shopee.vn/1gKZaq2XKu"
    ],
    "tags": [
-    "bánh canh"
+    "bánh canh",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -51134,7 +51326,8 @@
    ],
    "tags": [
     "bánh cuốn",
-    "nem nướng"
+    "nem nướng",
+    "chả giò"
    ],
    "hidden": false
   },
@@ -51233,7 +51426,8 @@
     "https://spf.shopee.vn/1qe0w049xa"
    ],
    "tags": [
-    "bún riêu"
+    "bún riêu",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -51407,7 +51601,8 @@
    ],
    "tags": [
     "bún bò",
-    "mì cay"
+    "mì cay",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -52251,7 +52446,8 @@
    ],
    "tags": [
     "cơm tấm",
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -52265,7 +52461,8 @@
     "https://spf.shopee.vn/3B9OWnYBYQ"
    ],
    "tags": [
-    "cơm tấm"
+    "cơm tấm",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -52322,7 +52519,8 @@
     "https://spf.shopee.vn/907BRk0SBd"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -52336,7 +52534,8 @@
     "https://spf.shopee.vn/2LaHbLW5fG"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -52435,7 +52634,8 @@
     "https://spf.shopee.vn/8KrUj8vx4C"
    ],
    "tags": [
-    "chân gà"
+    "chân gà",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -53238,7 +53438,8 @@
     "https://spf.shopee.vn/8AY4gsMmv4"
    ],
    "tags": [
-    "phở"
+    "phở",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -53368,7 +53569,8 @@
     "https://spf.shopee.vn/9zzisEcy3S"
    ],
    "tags": [
-    "bún mọc"
+    "bún mọc",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -53611,7 +53813,8 @@
     "https://spf.shopee.vn/7fbo64z7MM"
    ],
    "tags": [
-    "bánh xèo"
+    "bánh xèo",
+    "gỏi cuốn"
    ],
    "hidden": false
   },
@@ -54765,7 +54968,8 @@
     "https://spf.shopee.vn/5VXJoYCaCv"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -54779,7 +54983,8 @@
     "https://spf.shopee.vn/2BGrqsw62Z"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -55828,7 +56033,8 @@
     "https://spf.shopee.vn/4LLMVaAgcX"
    ],
    "tags": [
-    "sủi cảo"
+    "sủi cảo",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -55842,7 +56048,8 @@
     "https://spf.shopee.vn/3qP66bZT14"
    ],
    "tags": [
-    "sủi cảo"
+    "sủi cảo",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -55914,7 +56121,8 @@
    ],
    "tags": [
     "bún riêu",
-    "nem nướng"
+    "nem nướng",
+    "mì quảng"
    ],
    "hidden": false
   },
@@ -56101,7 +56309,8 @@
     "https://spf.shopee.vn/3qP5vN3Tho"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -56116,7 +56325,8 @@
    ],
    "tags": [
     "mì xào",
-    "phở"
+    "phở",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -56172,7 +56382,8 @@
     "https://spf.shopee.vn/40iW6ihmmt"
    ],
    "tags": [
-    "cơm gà"
+    "cơm gà",
+    "xôi"
    ],
    "hidden": false
   },
@@ -56272,7 +56483,8 @@
     "https://spf.shopee.vn/4qHdIJFiB4"
    ],
    "tags": [
-    "bún thịt nướng"
+    "bún thịt nướng",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -56816,7 +57028,8 @@
    "tags": [
     "phở",
     "bún mọc",
-    "bò kho"
+    "bò kho",
+    "hủ tiếu"
    ],
    "hidden": false
   },
@@ -56830,7 +57043,8 @@
     "https://spf.shopee.vn/2gD8dvFJ8N"
    ],
    "tags": [
-    "bún riêu"
+    "bún riêu",
+    "mì quảng"
    ],
    "hidden": false
   },
@@ -57001,7 +57215,8 @@
     "https://spf.shopee.vn/W8dy25Aq8"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -57015,7 +57230,8 @@
     "https://spf.shopee.vn/2BGrxmzoYG"
    ],
    "tags": [
-    "mì xào"
+    "mì xào",
+    "cơm chiên"
    ],
    "hidden": false
   },
@@ -57071,7 +57287,9 @@
     "https://spf.shopee.vn/1W1BHrPw9L"
    ],
    "tags": [
-    "bún thịt nướng"
+    "bún thịt nướng",
+    "mì quảng",
+    "hủ tiếu"
    ],
    "hidden": false
   },
