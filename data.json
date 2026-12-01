@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:48:44.000Z",
+ "updated": "2026-12-01T03:48:47.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -55451,6 +55451,209 @@
    ],
    "tags": [
     "đồ nhậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2719",
+   "name": "Bánh Canh Nhà & Bánh Mì Chấm - 86A Trần Phú",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/2Vti7PCcAj"
+   ],
+   "tags": [
+    "bánh mì",
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2720",
+   "name": "Mê Bánh Mì - Cà Phê & Ăn Vặt - Trường Chinh",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/5LDtUfw5Wj"
+   ],
+   "tags": [
+    "bánh mì",
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2721",
+   "name": "Cơm Gà Chiên Mắm THỤY KHA 5",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/3B9Owuaqu3"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2722",
+   "name": "SACHI SACHI - Tiệm Mì Cay, Trà Sữa & Ăn Vặt",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/2qWYcczr45"
+   ],
+   "tags": [
+    "mì cay",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2723",
+   "name": "Mì Cay Madame Kim - Khu K1",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/7Kyy18nU3i"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2724",
+   "name": "Gà Rán & Burger Lotteria - Phan Rang Co.Op",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/60TaMUfcPB"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2725",
+   "name": "Gà Rán KFC - Thống Nhất - Phan Rang",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/7AfXlLf7vs"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2726",
+   "name": "Ăn Vặt & Bánh Tráng Trộn NHƯ Ý",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/5LDtZFEJQA"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2727",
+   "name": "Manga coffee - Cafe, Trà sữa, Bánh mì",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/30pyju5MMV"
+   ],
+   "tags": [
+    "cà phê",
+    "bánh mì",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2728",
+   "name": "Ba Gác CN3 Coffee & Tea",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/5qAA7DJeEb"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2729",
+   "name": "Rum Coffee & Milktea",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/6q2hJgTr0R"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2730",
+   "name": "Lamycoffee - Cà Phê, Trà Sữa - Quang Trung",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/gS3zYgLqa"
+   ],
+   "tags": [
+    "trà sữa",
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2731",
+   "name": "An Nhiên Tea - Trà Bí Đao - 588 Thống Nhất",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/9Kk2KLZj8a"
+   ],
+   "tags": [
+    "trà bí đao"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2732",
+   "name": "Nắng - Cà Phê, Matcha & Bánh - Chung Cư Hacom Galacity",
+   "area": "Tp. Phan Rang",
+   "city": "Phan Rang-Tháp Chàm",
+   "cityId": "phan-rang",
+   "links": [
+    "https://spf.shopee.vn/4fyCk7BifE"
+   ],
+   "tags": [
+    "matcha",
+    "cà phê"
    ],
    "hidden": false
   }
