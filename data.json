@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:46:53.000Z",
+ "updated": "2026-12-01T03:46:57.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -52973,6 +52973,62 @@
    "tags": [
     "matcha",
     "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2547",
+   "name": "Phở Việt",
+   "area": "Tp. Vị Thanh",
+   "city": "Vị Thanh",
+   "cityId": "vi-thanh",
+   "links": [
+    "https://spf.shopee.vn/qlTn3euR9"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2548",
+   "name": "Bún Cá Nha Trang Kiều Dung - Võ Văn Tần",
+   "area": "Tp. Vị Thanh",
+   "city": "Vị Thanh",
+   "cityId": "vi-thanh",
+   "links": [
+    "https://spf.shopee.vn/4Vem7X4Evb"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2549",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - Vincom Vị Thanh",
+   "area": "Tp. Vị Thanh",
+   "city": "Vị Thanh",
+   "cityId": "vi-thanh",
+   "links": [
+    "https://spf.shopee.vn/8VAuw3KrWS"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2550",
+   "name": "Trà Sữa SanThai - Nguyễn Công Trứ",
+   "area": "Tp. Vị Thanh",
+   "city": "Vị Thanh",
+   "cityId": "vi-thanh",
+   "links": [
+    "https://spf.shopee.vn/1BOK7cVvqE"
+   ],
+   "tags": [
+    "trà sữa"
    ],
    "hidden": false
   }
