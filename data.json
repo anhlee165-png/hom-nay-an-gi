@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:48:47.000Z",
+ "updated": "2026-12-01T07:19:44.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -55654,6 +55654,979 @@
    "tags": [
     "matcha",
     "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2733",
+   "name": "Bánh Mì, Xôi Nari",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/7AfXtFF3Zf"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2734",
+   "name": "Quán Bánh Mì & Xôi Cô Nguyệt - Phạm Hồng Thái",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/qlUMHHayk"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2735",
+   "name": "Bánh Cuốn Hoàng Tuấn - Ma Trang Sơn",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/gS47zWeJB"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2736",
+   "name": "Bánh Cuốn Niêm Lương - Bùi Thị Xuân",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/8VAvTm3M5i"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2737",
+   "name": "Mì Sủi Cảo Nui Hủ Tiếu Nhà Mình - Phạm Hồng Thái",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4LLMVaAgcX"
+   ],
+   "tags": [
+    "sủi cảo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2738",
+   "name": "Vương Ý - Mì Hủ Tiếu Sủi Cảo Hoành Thánh",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/3qP66bZT14"
+   ],
+   "tags": [
+    "sủi cảo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2739",
+   "name": "Tiệm Bánh Mì Xíu Mại Xôi Cô Hà - Bà Triệu",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/1gKbScWWhr"
+   ],
+   "tags": [
+    "bánh mì",
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2740",
+   "name": "Phở Bắc Tràng An - Triệu Việt Vương",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4fyCxkUgBY"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2741",
+   "name": "Phở Xào & Cháo Đêm",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/5qAAPG3GuW"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2742",
+   "name": "Bún Riêu Cua Đồng Cô Son",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/70M7heJi4h"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2743",
+   "name": "Nem Nướng Nhật Quỳnh - Mì Quảng, Bún Riêu & Nem Nướng",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/6An0hrJilW"
+   ],
+   "tags": [
+    "bún riêu",
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2744",
+   "name": "Bánh Canh Cá Lóc Chú La - Bùi Thị Xuân",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/70M7fwwP5F"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2745",
+   "name": "Bánh Canh Cá Lóc Cô Hạ - Bà Triệu",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/5AuTWQqovm"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2746",
+   "name": "Cháo Lòng Di Linh 2",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/9pgJEAMMrX"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2747",
+   "name": "Quán 58 - Cháo Vịt & Cháo Lòng - Hoàng Diệu",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/9fMt30OMcJ"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng",
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2748",
+   "name": "Cơm Tấm Thiện Nhân - Hùng Vương",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/1qe1VyMU9T"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2749",
+   "name": "Cơm Tấm - Bún Bò Hoa Linh - Nguyễn Thị Minh Khai",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/7Kyy4KHh0b"
+   ],
+   "tags": [
+    "cơm tấm",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2750",
+   "name": "Quán Cháo Sườn - Bánh Đúc Nóng - Bùi Thị Xuân",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/9AQcS2eg6O"
+   ],
+   "tags": [
+    "cháo sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2751",
+   "name": "Quán Bi Cháo Gà & Súp Cua - Nguyễn Thị Minh Khai",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4B1wRiwbnA"
+   ],
+   "tags": [
+    "cháo gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2752",
+   "name": "Bún Bò Trang - Mai Hắc Đế",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/gS48oYFj8"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2753",
+   "name": "Quán Bún Bò Gốc Huế O Ni - An Dương Vương",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/60TaUDOfNB"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2754",
+   "name": "Bún Cá Ngừ Cay, Cháo Lá Dứa & Trà Sữa - Bếp Bo Bum",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/1gKbNItpte"
+   ],
+   "tags": [
+    "bún cá",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2755",
+   "name": "Bún Cá Tầm - Bùi Thị Xuân",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/7KyyFpg3f6"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2756",
+   "name": "Bếp Nhà Nấm Nui - Miến, Mì Xào & Cơm Chiên",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/3qP5vN3Tho"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2757",
+   "name": "Bếp Nhà Tom - Cơm Chiên, Phở Xào & Mì Xào - Nguyễn Lương Bằng",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/1CNNSXAoc"
+   ],
+   "tags": [
+    "mì xào",
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2758",
+   "name": "Nem Nướng Bà Nghĩa - Khởi Nghĩa Bắc Sơn",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/9fMst0XeS1"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2759",
+   "name": "Quán Hạnh Tâm - Bún & Nem Nướng - Chợ Đà Lạt",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/70M7gzdmHE"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2760",
+   "name": "Bánh Xèo Hà Ánh Sáng - Phan Đình Phùng",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/6q2hfBOikE"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2761",
+   "name": "Lân Hà - Cơm Gà Xối Mỡ - Tản Đà",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/40iW6ihmmt"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2762",
+   "name": "Bếp An Sa - Cơm Gà Lá Dứa",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4LLMXIKnn2"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2763",
+   "name": "Bún Chả Phủ Lý - Cô Vy",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4qHd94MeNe"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2764",
+   "name": "A Béo - Bún Chả Hà Nội & Bún Đậu Mắm Tôm",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/1CNMHWl21"
+   ],
+   "tags": [
+    "bún chả",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2765",
+   "name": "Bún Đậu Mắm Tôm Phạm Chính - 07 Trần Khánh Dư",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/40iW8qzkof"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2766",
+   "name": "Bún Đậu Mắm Tôm & Bún Chả Hà Nội Hồ Gươm - Nguyễn Thị Nghĩa",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/40iW9fI7fM"
+   ],
+   "tags": [
+    "bún đậu",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2767",
+   "name": "Bún Thịt Nướng Kê Kê - Huyền Trân Công Chúa",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/1BOKjePdcY"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2768",
+   "name": "Hủ Tiếu & Bún Thịt Nướng - An Nam",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4qHdIJFiB4"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2769",
+   "name": "A Lạc - Chân Gà & Lòng Heo - Khu Hoà Bình",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/9V3SqA8Dag"
+   ],
+   "tags": [
+    "lòng",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2770",
+   "name": "Cháo Lòng Hoá",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/qlUX6Mu7O"
+   ],
+   "tags": [
+    "lòng",
+    "cháo lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2771",
+   "name": "Tiệm Mì Cay Samyang - Nguyễn Đình Chiểu",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/8KrVIkXbZT"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2772",
+   "name": "Mì Cay Yummy - Phan Đình Phùng",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4VemtUVzgK"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2773",
+   "name": "Chân Gà Xả Tắc Sốt Thái, Gà Ủ Muối Hoa Tiêu & Đồ Chiên - Cổ Loa",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/AAJ9UMKqEJ"
+   ],
+   "tags": [
+    "gà ủ muối",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2774",
+   "name": "Thị Trấn Ăn Vặt Nato - Lẩu Ly, Mẹt Chiên & Trà Chanh - Bạch Đằng",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/8fULnvQSNY"
+   ],
+   "tags": [
+    "lẩu",
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2775",
+   "name": "LẨU GÀ LÁ É - 81 HÙNG VƯƠNG",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/1qe1fjyqcd"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2776",
+   "name": "Chân Gà Sốt Thái Nhà Gạo - Phù Đổng Thiên Vương",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/2qWYpmMkiy"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2777",
+   "name": "Chân Gà Sả Tắc Đà Lạt - Shop Online",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/70M7hrwO3P"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2778",
+   "name": "Cháo Vịt, Gỏi Vịt & Bún Măng Vịt - Cổ Loa",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/AAJ9ZXEusD"
+   ],
+   "tags": [
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2779",
+   "name": "Gà rán và Mì Ý - Jollibee - Đinh Tiên Hoàng",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/LpDj83oi9"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2780",
+   "name": "Gà Rán Popeyes - Bùi Thị Xuân - Đà Lạt",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/5VXJtRZRhp"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2781",
+   "name": "Ăn Vặt Lynh - Bánh Tráng SG & Xôi Chiên",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/20xRmFWXck"
+   ],
+   "tags": [
+    "bánh tráng",
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2782",
+   "name": "Minh Bán Trà - Bánh Tráng & Tàu Hũ Flan",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4VemmKqxNg"
+   ],
+   "tags": [
+    "bánh tráng",
+    "tàu hũ"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2783",
+   "name": "Xiên Que Nướng & Trà - 98 Ối Giời ƠI",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/3VmFX0AzeW"
+   ],
+   "tags": [
+    "xiên que"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2784",
+   "name": "Chè Đá Thập Cẩm - 42 Nguyễn Đình Chiểu",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/1qe1bOwLco"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2785",
+   "name": "Trúc Lâm - Chè Thái & Nước Ép - Võ Trường Toản",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/20xRnvGzvF"
+   ],
+   "tags": [
+    "chè",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2786",
+   "name": "Tiệm Sữa Chua Sạch Sành Sanh - Đồng Tâm",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/2VtiPVyP4x"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2787",
+   "name": "Trái Cây Lắc Sốt Thái - Mẹ Đan",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/8AY56srElt"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2788",
+   "name": "Hà’s FruitMix - Trái Cây Tươi - Đà Lạt",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/7pvEje6dW1"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2789",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - A7 Sương Mai",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/3qP5u1TMmk"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2790",
+   "name": "CHẠM Đà Lạt - Kem Bơ, Sinh Tố Bơ Heathy & Cafe - Go DL",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/7VIOLPzF3v"
+   ],
+   "tags": [
+    "cà phê",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2791",
+   "name": "Thanh Trà - Trà Sữa - 154 Phan Đình Phùng",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/8AY54aEhJh"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2792",
+   "name": "Trà Sữa Gun Gun",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/BVnYrBAA9"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2793",
+   "name": "Tiệm Trà Trái Cây Như Ý",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/8AY5937VIb"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2794",
+   "name": "Mập Healthy - Nước Ép, Sinh Tố & Sữa Hạt Nguyên Chất",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/AKcZqfSF8V"
+   ],
+   "tags": [
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2795",
+   "name": "Sinh Tố Cafe - Quán 156",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/7AfY2l9db8"
+   ],
+   "tags": [
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2796",
+   "name": "Tiệm Trà Chanh NEON - Trần Lê",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/7VIOTU8FTg"
+   ],
+   "tags": [
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2797",
+   "name": "Ăn Vặt Bơ Matcha - Kimbap",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/W8dyBbUbE"
+   ],
+   "tags": [
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2798",
+   "name": "UJI - Coffee & Matcha - Lữ Gia",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/6q2hZ4RGOl"
+   ],
+   "tags": [
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2799",
+   "name": "Bia Lạnh - Nhậu Quán 88",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4VemsQffqx"
+   ],
+   "tags": [
+    "đồ nhậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2800",
+   "name": "Quán Nhậu A Tèo",
+   "area": "Tp. Đà Lạt",
+   "city": "Đà Lạt",
+   "cityId": "lam-dong",
+   "links": [
+    "https://spf.shopee.vn/4LLMgLzTE0"
+   ],
+   "tags": [
+    "đồ nhậu"
    ],
    "hidden": false
   }
