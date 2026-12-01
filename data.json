@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:47:43.000Z",
+ "updated": "2026-12-01T03:47:46.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -54182,6 +54182,34 @@
    ],
    "tags": [
     "đồ nhậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2631",
+   "name": "Chè Hoa Tím - 80/2 Võ Văn Tần",
+   "area": "Tp. Đồng Xoài",
+   "city": "Đồng Xoài",
+   "cityId": "dong-xoai",
+   "links": [
+    "https://spf.shopee.vn/5qAA0STY8o"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2632",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - 173 Lý Thường Kiệt, Đồng Xoài",
+   "area": "Tp. Đồng Xoài",
+   "city": "Đồng Xoài",
+   "cityId": "dong-xoai",
+   "links": [
+    "https://spf.shopee.vn/gS3optF8x"
+   ],
+   "tags": [
+    "cà phê"
    ],
    "hidden": false
   }
