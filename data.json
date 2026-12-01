@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:48:09.000Z",
+ "updated": "2026-12-01T03:48:44.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -54317,6 +54317,1140 @@
    ],
    "tags": [
     "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2640",
+   "name": "Xôi Và Cháo Thịt - Trang - Hẻm Hiền Nhi Đường 2 Tháng 4",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/6fjH4Jg8W2"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2641",
+   "name": "Xôi Từ - Xôi Xéo Hà Nội",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/6fjH4jaEvB"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2642",
+   "name": "Oanh - Bánh Cuốn Chợ Đồng Muối 2",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/1gKb73k0rC"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2643",
+   "name": "Bánh Cuốn Nóng 68 - Trần Nguyễn Hãn",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/7AfXfGmIEt"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2644",
+   "name": "Kebab Torki - Bánh Mì Thổ Nhĩ Kỳ",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/60TaH0oXmI"
+   ],
+   "tags": [
+    "bánh mì",
+    "kebab"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2645",
+   "name": "Quán Bánh Mì Que Đà Nẵng- Đường 2/4",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/1CN82bBsB"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2646",
+   "name": "Phở Bò Kho Số 1 - Nguyễn Bỉnh Khiêm",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/BVnKQhTOx"
+   ],
+   "tags": [
+    "phở",
+    "bò kho"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2647",
+   "name": "Phở Khôi - Đoàn Trần Nghiệp",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/1qe1JfscB1"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2648",
+   "name": "Quán Ăn Thu Hương - Bún Bò & Bún Riêu - Trương Hán Siêu",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/3qP5hT4NVL"
+   ],
+   "tags": [
+    "bún riêu",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2649",
+   "name": "Bún Riêu & Bún Bò Minh Anh",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/9zzj2uzro2"
+   ],
+   "tags": [
+    "bún riêu",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2650",
+   "name": "Bánh Canh Tôm Tít Thịt Cua",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/7VIO42kLxu"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2651",
+   "name": "Bánh Canh Cá Lóc Trịnh Cường - 31 Mê Linh",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/114uK7MJ20"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2652",
+   "name": "Cháo Lòng Tánh",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/qlU8FUWhZ"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2653",
+   "name": "Quán Cháo Lòng 559",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/5VXJhKTnc9"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2654",
+   "name": "Quỳnh Bún Chả Hà Nội - Bún Chả, Bún Sườn & Bún Mọc - Nguyễn Khánh Toàn",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/50b36ms6TS"
+   ],
+   "tags": [
+    "bún mọc",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2655",
+   "name": "Cơm Tấm Hương - Cơm - Phước Đồng",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/LpDWaEZnF"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2656",
+   "name": "Cơm Tấm Bà Tý",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/5LDtTunRCN"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2657",
+   "name": "Vanz Dimsum - Vĩnh Điềm Trung",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/7KyxvroPLf"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2658",
+   "name": "CHENG AN Dimsum - Nguyễn Thiện Thuật",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/LpDfskuuu"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2659",
+   "name": "Bún Bò Huế Ola",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/30pyhgYhqE"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2660",
+   "name": "Bún Bò 64 - Đặng Tất",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/6fjH4i244E"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2661",
+   "name": "Cô Nô Bún Cá & Bánh Canh Hẹ - Vân Đồn Nha Trang",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/AAJ9FJjbqq"
+   ],
+   "tags": [
+    "bún cá",
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2662",
+   "name": "Mập Food - Bánh Canh, Bún Cá & Bún Riêu - Quảng Đức",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/2BGrj4EvFA"
+   ],
+   "tags": [
+    "bún cá",
+    "bún riêu",
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2663",
+   "name": "Cơm Chiên & Mì Xào Của Duy Hoài - Đường 2 Tháng 4",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/5VXJoYCaCv"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2664",
+   "name": "Cơm Chiên & Mì Xào - Hảo Vị",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/2BGrqsw62Z"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2665",
+   "name": "Nem Nướng Lan Ngọc - Chợ Vĩnh Hải",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/9pgIqPmeM5"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2666",
+   "name": "Mộc Lan - Cơm Tấm, Nem Nướng & Bún Thịt Nướng - Lý Tự Trọng",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/AKcZUitY67"
+   ],
+   "tags": [
+    "nem nướng",
+    "cơm tấm",
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2667",
+   "name": "Bánh Xèo Cô Nở",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/1CN8WP8nr"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2668",
+   "name": "Bánh Căn & Bánh Xèo Yến - 46/27 Hùng Vương",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/AKcZXouMRc"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2669",
+   "name": "Mr. Ngon Kebab - Bánh Mì Thổ Nhĩ Kỳ - Song Hào",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/70M7TdA6K3"
+   ],
+   "tags": [
+    "kebab",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2670",
+   "name": "Torki Food - Bánh Mì Tam Giác Kebab & Hambuger",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/3qP5iTvMMJ"
+   ],
+   "tags": [
+    "kebab",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2671",
+   "name": "Gà Rán & Cơm Gà - PAPA",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/gS3wTMiBD"
+   ],
+   "tags": [
+    "cơm gà",
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2672",
+   "name": "Cơm Gà St.Louis",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/1LhkkcIfM0"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2673",
+   "name": "Bún Chả Madam Liên - 44C Vân Đồn",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/9Kk2Grpcc6"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2674",
+   "name": "Trần Hưng - Phở Bò & Bún Chả Hà Nội",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/2gD8Klh7sy"
+   ],
+   "tags": [
+    "bún chả",
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2675",
+   "name": "CHUNG BÉO - Bò Né, Bún Đậu & Mì Cay - 369 Điện Biên Phủ",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/6fjH5ZWpj1"
+   ],
+   "tags": [
+    "bún đậu",
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2676",
+   "name": "BÚN ĐẬU HƯƠNG BÉO - 420 Thích Quảng Đức",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/7VIO9g34VE"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2677",
+   "name": "Cơm Tấm, Bún Thịt Nướng & Giải Khát - Hương",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/9pgIqD1jR3"
+   ],
+   "tags": [
+    "bún thịt nướng",
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2678",
+   "name": "Bếp Nhà Quìn - Bánh Cuốn & Bún Thịt Nướng - Ngô Đức Kế",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/4LLMIG5MXP"
+   ],
+   "tags": [
+    "bún thịt nướng",
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2679",
+   "name": "Cháo Lòng 2 Nhất - Dương Hiến Quyền",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/4qHcyQGoiT"
+   ],
+   "tags": [
+    "lòng",
+    "cháo lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2680",
+   "name": "Tiệm Bánh Ướt Lòng Gà & Mì Trộn Sốt Thái - Võ Trứ",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/7VIO9aHSOg"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2681",
+   "name": "Bò Né 3 Ngon - Mì Cay Cơm Trộn - Vân Đồn",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/5qAA5YTUhE"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2682",
+   "name": "3 Ngon - Bò Né Mì Cay Ăn Vặt",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/8VAvHtESpQ"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2683",
+   "name": "Gà Ta Ủ Muối Cô Tiên - Gà Ủ Muối - 348 Ngô Đến",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/2gD8L4qqNU"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2684",
+   "name": "Huỳnh Thuỷ Gà Ủ Muối - Đường 2 Tháng 4, Nha Trang",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/2BGropuX4X"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2685",
+   "name": "Lẩu Ly Mr Big",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/AKcZY80i5W"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2686",
+   "name": "Quán Cô 5 Đồng Tháp - Bún Mắm, Bún Thái & Lẩu - Tháp Bà",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/BVnT3bRpW"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2687",
+   "name": "CaBi Food Chân Gà Sốt Thái - Đường 2/4",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/8KrV9YHg2a"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2688",
+   "name": "Chân Gà Cay Hội An - 31 Hoa Lư",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/AKcZZTxZoq"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2689",
+   "name": "Cơm - Cháo Vịt Chi",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/40iVypQ0MD"
+   ],
+   "tags": [
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2690",
+   "name": "Cháo Vịt Lành 4 - 342 Dã Tượng",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/2BGrqRt31D"
+   ],
+   "tags": [
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2691",
+   "name": "Gà rán & Burger McDonald’s TTTM A&B Tower Nha Trang",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/5VXJjgFACg"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2692",
+   "name": "Gà rán và Mì Ý - Jollibee - CoopMart Nha Trang",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/5fqjxPx0A7"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2693",
+   "name": "Đô Rê Mi Quán - Bánh Tráng & Cà Phê",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/7fboJmvdlx"
+   ],
+   "tags": [
+    "bánh tráng",
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2694",
+   "name": "Tiệm Bánh Tráng Trộn Nè - 32 Nguyễn Tri Phương",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/3B9P0EVjZm"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2695",
+   "name": "Ăn Vặt Xiên Que 3K - Nguyễn Xiển",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/5LDtdMTY2k"
+   ],
+   "tags": [
+    "xiên que"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2696",
+   "name": "Tiệm Chè Cô Hai",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/6An0bCTC0T"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2697",
+   "name": "Chè Ngon Hà Nội Chi Nhánh 3 - Kem Bơ, Trà Sữa & Bánh",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/6VPr0YzJW8"
+   ],
+   "tags": [
+    "chè",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2698",
+   "name": "Tàu Hũ Singapore Yummy - VCN Phước Long",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/20xRgxtw8x"
+   ],
+   "tags": [
+    "tàu hũ"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2699",
+   "name": "Masushop - Sữa Chua Nhà Làm - Shop Online",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/4qHcvl9Uvx"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2700",
+   "name": "LINH PHẠM - Cà Phê & Trái Cây Tươi - Số 2 Tố Hữu",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/7fboKe4tMc"
+   ],
+   "tags": [
+    "hoa quả",
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2701",
+   "name": "Bún Cá Kho Cay & Trái Cây Gọt Sẵn - Mia Food",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/4B1wDI22VE"
+   ],
+   "tags": [
+    "hoa quả",
+    "bún cá",
+    "cá kho"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2702",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - Lê Thành Phương",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/5LDtTsP5JQ"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2703",
+   "name": "Cà Phê Muối Chú Long - Nha Trang",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/30pyiFujCq"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2704",
+   "name": "TRÀ SỮA NỌNG - TRẦN QUANG DIỆU",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/1BOKXrztGp"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2705",
+   "name": "PAOPEE - Trà Sữa - 123 Yersin",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/8VAvHgAZXI"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2706",
+   "name": "Trà Trái Cây Đồng Giá Ly Khủng - Trần Nhật Duật",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/4VemUdh3NA"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2707",
+   "name": "Boss Yumi - Sinh Tố, Trà Trái Cây, Ăn Vặt - Phương Sài",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/AAJ9HRZFpv"
+   ],
+   "tags": [
+    "trà trái cây",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2708",
+   "name": "Nước Ép Đồng Giá 21K - Vân Đồn",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/8fULUFpnpE"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2709",
+   "name": "THANH NGUYÊN - Coffee, Fresh Juices & Tea Healthy",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/6fjH6uD7jX"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2710",
+   "name": "Cháo Thực Dưỡng Living - Bánh Căn & Sinh Tố",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/9V3STaNuul"
+   ],
+   "tags": [
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2711",
+   "name": "Quán 3K - Sinh Tố & Ăn Vặt",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/20xRYUgf3K"
+   ],
+   "tags": [
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2712",
+   "name": "Trà Chanh 200 - Ngô Gia Tự",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/2BGrmI19y2"
+   ],
+   "tags": [
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2713",
+   "name": "Trà Bí Đao Hạt Chia Chia - 547 Đường 2 Tháng 4",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/8fULWIF0TS"
+   ],
+   "tags": [
+    "trà bí đao"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2714",
+   "name": "Quán Cô Ba - Trà Bí Đao Hạt Chia - Hoàng Văn Thụ",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/4B1wDYe7iI"
+   ],
+   "tags": [
+    "trà bí đao"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2715",
+   "name": "Matcha Vibe - Ngô Gia Tự",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/6q2hKWIohV"
+   ],
+   "tags": [
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2716",
+   "name": "Minimal - Cà Phê Muối, Cà Phê Máy & Matcha Latte - 58 Đinh Tiên Hoàng",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/907Bv5MHrq"
+   ],
+   "tags": [
+    "matcha",
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2717",
+   "name": "Trà Sữa Mixue - Hòn Chồng",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/7pvEXTPZAe"
+   ],
+   "tags": [
+    "mixue",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2718",
+   "name": "Cháo, Súp & Tiềm - Các Món Nhậu Đêm",
+   "area": "Tp. Nha Trang",
+   "city": "Nha Trang",
+   "cityId": "khanh-hoa",
+   "links": [
+    "https://spf.shopee.vn/5qAA7J33wn"
+   ],
+   "tags": [
+    "đồ nhậu"
    ],
    "hidden": false
   }
