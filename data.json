@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:46:57.000Z",
+ "updated": "2026-12-01T03:47:43.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -53029,6 +53029,1159 @@
    ],
    "tags": [
     "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2551",
+   "name": "Xôi Gà Hải Quỳnh - Phạm Văn Thuận",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/1BOKKQw1FE"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2552",
+   "name": "Xôi Chiên & Nước Ép - Cổng 2 Sân Bay Biên Hoà",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/LpDLteThB"
+   ],
+   "tags": [
+    "xôi",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2553",
+   "name": "Bánh Ướt, Bánh Cuốn & Mì Xào Cô Lanh - Bùi Trọng Nghĩa",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/60Ta53Wsnx"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2554",
+   "name": "Bánh Cuốn & Bún Chả Hà Nội - 247/5 Phan Trung",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8pnlSjaiBu"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2555",
+   "name": "Lò Bánh Mì Hoàng Mỹ - Đinh Quang Ân",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/7VINrXhjUq"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2556",
+   "name": "Bánh Mì Bình Định Chí Thành - Chân Gà Sốt Thái - Bùi Văn Hòa",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/6An0H7uwCY"
+   ],
+   "tags": [
+    "bánh mì",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2557",
+   "name": "Cơm Chiên, Phở & Cá Viên Chiên Vy Phong - Phở - Chợ Điều",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8AY4gsMmv4"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2558",
+   "name": "Phở Vy Phong Gia Truyền Nam Định - 631/4 Long Bình",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/3qP5YpMuH9"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2559",
+   "name": "Quán Bún Bò, Bún Riêu, Canh Bún Thanh Thảo",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/AKcZELtYak"
+   ],
+   "tags": [
+    "bún riêu",
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2560",
+   "name": "Bún Thu Huyền - Bún Riêu & Canh Bún - Hẻm 1423/51/19 Đường Bùi Văn Hòa",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5fqjfxC2Ed"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2561",
+   "name": "Bánh Canh Cá Lóc Hà Thành - Phạm Văn Thuận",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5LDtGg3bZk"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2562",
+   "name": "Bánh Canh Ghẹ A Mỹ - Phạm Văn Thuận",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/3qP5VLQI1R"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2563",
+   "name": "Cháo Lòng Đồng Tiến - Phan Trung",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8AY4ek9uIi"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2564",
+   "name": "Cháo Đêm Đồng Khởi - Đĩa Lòng, Hột Vịt Lộn & Cháo Lòng",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/3qP5VwANhm"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2565",
+   "name": "Bún Mọc Cô My - Lẩu Xí Quách - Nguyễn Bảo Đức",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/2gD86leoSs"
+   ],
+   "tags": [
+    "bún mọc",
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2566",
+   "name": "A.Tư Hủ Tiếu Mì Trộn & Bún Mọc - Đường Trần Quốc Toản",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/9zzisEcy3S"
+   ],
+   "tags": [
+    "bún mọc"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2567",
+   "name": "Cơm Tấm Cô Linh - Hồ Văn Đại",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/6L6QSZ2qfb"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2568",
+   "name": "Cơm Tấm Bé Na - Cơm Tấm Sườn Bì Chả Trứng - Nguyễn Ái Quốc",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8VAv2a1Yof"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2569",
+   "name": "Four & Five - Ăn Vặt Dimsum - Phan Đình Phùng",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/1CMv1nyHB"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2570",
+   "name": "Ăn Vặt Thánh Tâm - Chợ Thánh Tâm (Dim Sum Há Cảo & Cá Viên Chiên Tự Chọn)",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/3LSoui3b9O"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2571",
+   "name": "A Thìn - Cháo Sườn Kho, Bao Tử Trứng & Bánh Mì Nướng - Võ Thị Sáu",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/2LaHjcK6Rq"
+   ],
+   "tags": [
+    "cháo sườn",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2572",
+   "name": "Cháo Gà Lan Anh - Hà Huy Giáp",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5LDtNf3W2i"
+   ],
+   "tags": [
+    "cháo gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2573",
+   "name": "Bún Bò Huế - Tô Mang Đi - 645 XL Hà Nội",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/3LSotQiiIL"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2574",
+   "name": "Bún Riêu & Bún Bò 1988 - Nguyễn Ái Quốc",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5LDtHNKXVC"
+   ],
+   "tags": [
+    "bún bò",
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2575",
+   "name": "Bún Cá Cay Hải Phòng Cô Ba Trà - Lý Văn Sâm",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/9fMsSrsgVz"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2576",
+   "name": "Bún Cá Phúc Ân - Bún Cá Rô Đồng, Bánh Đa Cá Rô Đồng & Bún Chả Hà Nội - Nguyễn Ái Quốc",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5LDtKKvR1X"
+   ],
+   "tags": [
+    "bún cá",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2577",
+   "name": "Thanh Thuỷ - Cơm Trưa & Cơm Sườn Bồn Nước",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5VXJWGHYaB"
+   ],
+   "tags": [
+    "cơm sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2578",
+   "name": "Bếp Như Ý - Mì Trộn, Mì Xào & Ăn Vặt - Biên Hoà",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/3VmF5R67DV"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2579",
+   "name": "An Quán - Bò Bít Tết, Nui & Mì Xào Bò - Quốc Lộ 1A",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/9V3SFoh6Qw"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2580",
+   "name": "Nem Nướng Nha Trang Hùng Việt & Bún Đậu Mắm Tôm - Khu Phố 4C",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/9pgIcu4wOe"
+   ],
+   "tags": [
+    "nem nướng",
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2581",
+   "name": "Nem Nướng Nha Trang Cổng 11 - Ăn Uống - Đường B5",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8fULFDkkAT"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2582",
+   "name": "Bánh Xèo & Mì Xào Bò Cô Xuân - Chợ Tam Hòa",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/7fbo5qihnv"
+   ],
+   "tags": [
+    "bánh xèo",
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2583",
+   "name": "Bánh Xèo & Gỏi Cuốn Cô Sáu - Huỳnh Văn Lũy",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/7fbo64z7MM"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2584",
+   "name": "Bánh Mì Kebab Táo Đỏ - Đồng Khởi",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/7KyxjNk97F"
+   ],
+   "tags": [
+    "kebab",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2585",
+   "name": "Cơm Gà Sốt Mắm Tỏi - The Champion",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5VXJSwuqEp"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2586",
+   "name": "Bún Chả & Cơm Gà - Bếp Bà Chín - Nguyễn Bá Học",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/9zzipJSHU8"
+   ],
+   "tags": [
+    "cơm gà",
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2587",
+   "name": "Bún Chả Hà Nội Truyền Thống Thu Hà - Trần Văn Xã",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/1CMurnXg9"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2588",
+   "name": "Bún Chả Hà Nội - Phan Trung",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/1CMvWtwQb"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2589",
+   "name": "Bún Đậu Mắm Tôm & Ăn Vặt - Bếp Nhà Cô Trâm",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/4qHcfhT3Q2"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2590",
+   "name": "Bún Đậu Mắm Tôm & Lẩu Một Người - Quán Số 1",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/50b2sgBNwH"
+   ],
+   "tags": [
+    "bún đậu",
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2591",
+   "name": "Cơm Tấm & Bún Thịt Nướng - Quán Bông Lúa 2",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8fULFTvsaA"
+   ],
+   "tags": [
+    "bún thịt nướng",
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2592",
+   "name": "Cơm Tấm 17 - Cơm Tấm & Bún Thịt Nướng - Đường Yết Kiêu",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/50b2tOW6qS"
+   ],
+   "tags": [
+    "bún thịt nướng",
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2593",
+   "name": "Tóp Mỡ Lòng Đào 3CE - Mì Trộn - Nguyễn Ái Quốc",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/3B9OhGWZMh"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2594",
+   "name": "Cháo Lòng - Tư Ròm - BigC Đồng Nai",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/1LhkZm4cPJ"
+   ],
+   "tags": [
+    "lòng",
+    "cháo lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2595",
+   "name": "Mỳ Cay Shin House - Biên Hoà",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5fqjfKAG72"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2596",
+   "name": "Meo Tea - Trà Sữa & Mỳ Cay - Bùi Văn Hoà",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/2BGrVF1I6p"
+   ],
+   "tags": [
+    "mì cay",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2597",
+   "name": "Gà Ủ Muối, Chân Gà & Ăn Vặt - 111/37 Nguyễn Phúc Chu",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/1BOKJ2sByy"
+   ],
+   "tags": [
+    "gà ủ muối",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2598",
+   "name": "Cháo Gỏi - Gà Vịt & Gà Ủ Muối Tam Kỳ",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8pnlRFhLsW"
+   ],
+   "tags": [
+    "gà ủ muối"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2599",
+   "name": "Lẩu Gà Lá É - Hà Thành",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8KrUqTXZoI"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2600",
+   "name": "Lẩu 1 Người & Cơm Gà - Quán Ăn 12H - Quốc Lộ 51",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/7fbo4M2oMM"
+   ],
+   "tags": [
+    "lẩu",
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2601",
+   "name": "Chân Gà Sốt Thái Gấu Food - Hương Phước",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/AKcZEPbAQa"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2602",
+   "name": "Ăn Vặt Anh Thư - Chân Gà Sốt Thái & Bánh Tráng - Đinh Quang Ân",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/3qP5XTyLQC"
+   ],
+   "tags": [
+    "chân gà",
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2603",
+   "name": "Sand Hammie Food - Ăn Vặt, Hamburger & Mì Trộn Indomie - Tân Phong",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5LDtHd4reG"
+   ],
+   "tags": [
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2604",
+   "name": "LaVee - Mì Trộn Indomie & Ăn Vặt - Đồng Khởi",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/6An0Kz3v1i"
+   ],
+   "tags": [
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2605",
+   "name": "Cháo Vịt Miền Tây & Gỏi Gà Ta - Nguyễn Ái Quốc",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/9Kk26kFTgw"
+   ],
+   "tags": [
+    "cháo vịt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2606",
+   "name": "Cơm Gà Giòn Giòn - Phạm Văn Thuận",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/6fjGrgkK2b"
+   ],
+   "tags": [
+    "gà rán",
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2607",
+   "name": "Cơm Gà Giòn Giòn - Nguyễn Khuyến",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/40iVgumhmx"
+   ],
+   "tags": [
+    "gà rán",
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2608",
+   "name": "Ăn Vặt & Bánh Tráng MON TÍT - Hoàng Tam Kỳ - Shop Online",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/2LaHi7uyyO"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2609",
+   "name": "Bánh Crepe Sầu Riêng & Bánh Tráng, Nước Ép - Anh Thương Nguyễn",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/4qHchNCPWn"
+   ],
+   "tags": [
+    "bánh tráng",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2610",
+   "name": "Ăn Vặt Nhà Boo - Xiên Que - Phan Trung",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/4fyCbTyQYE"
+   ],
+   "tags": [
+    "xiên que"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2611",
+   "name": "Bếp Nhà Bi Nấm - Chè & Bánh Dân Gian - Nguyễn Phúc Chu",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/4fyCTcRKiY"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2612",
+   "name": "Chè Hoa - Chợ Sặt Nhỏ",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/LpDNds7He"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2613",
+   "name": "Kem Xôi Xoài Dolce Whiskey - Đường D3",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/9pgInYsZ6t"
+   ],
+   "tags": [
+    "kem xôi",
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2614",
+   "name": "Chè Bưởi - Tàu Hũ Sầu Riêng Cô Trang",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/AAJ9C9Mcxb"
+   ],
+   "tags": [
+    "tàu hũ",
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2615",
+   "name": "Cá Viên Chiên & Trái Cây Cắt Sẵn - Cô Khuyến - Hố Nai",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/6fjGv6ciCD"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2616",
+   "name": "Trái Cây Dầm Biên Hòa - Khu Phố 5 Tân Phong",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/7fboCOQJ2E"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2617",
+   "name": "Pha Cà Phê - Nguyễn Phúc Chu",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/1gKauCRORl"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2618",
+   "name": "CF25 Coffee & Tea - Trương Định",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/907BdiQEdu"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2619",
+   "name": "Trà Sữa Trúc Thảo 1 - Đồng Khởi",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/6q2h3eMGy8"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2620",
+   "name": "Trà Sữa & Ăn Vặt Cu Bo - Phùng Hưng",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/AKcZEBu1Oy"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2621",
+   "name": "Tiệm Nhà Mơ - Trà Sữa & Trà Trái Cây - Bùi Trọng Nghĩa",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/2Vthvwrdx2"
+   ],
+   "tags": [
+    "trà trái cây",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2622",
+   "name": "Cô Tư Khoa - Cơm Cuộn Kim Bắp & Trà Trái Cây - Khu Phố 5",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/5fqjkH8c9X"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2623",
+   "name": "Bếp Nhà Ngân - Ăn Vặt, Mì Trộn & Nước Ép - Bờ Kè Đồng Khởi",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/9AQbqhPGs4"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2624",
+   "name": "Ăn Vặt Trị Trương - Cá Viên Chiên, Gà Rán & Nước Ép - 151/45 Đường 30/4",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/7pvEMkDVFg"
+   ],
+   "tags": [
+    "nước ép",
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2625",
+   "name": "K Coffee - Sinh Tố & Nước Ép - Đồng Khởi",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/9pgIkvETJp"
+   ],
+   "tags": [
+    "sinh tố",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2626",
+   "name": "Xuân Nhi Nước Ép & Sinh Tố - Hoàng Bá Bích",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/60TaBtfvfV"
+   ],
+   "tags": [
+    "sinh tố",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2627",
+   "name": "Ăn Vặt Nhà BinBi - Mì Trộn, Khoai Tây & Trà Chanh - Lê Quý Đôn",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/4B1w0wLlkx"
+   ],
+   "tags": [
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2628",
+   "name": "Cam Coffee - Matcha & Tea",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8pnlWno8PY"
+   ],
+   "tags": [
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2629",
+   "name": "Ỏn Ỏn - Sữa Bò, Cà Phê & Matcha - Dương Tử Giang",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/3VmFBcViuY"
+   ],
+   "tags": [
+    "matcha",
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2630",
+   "name": "Quán Hải Yến - Quán Nhậu Bình Dân",
+   "area": "Tp. Biên Hòa",
+   "city": "Long Thành",
+   "cityId": "dong-nai",
+   "links": [
+    "https://spf.shopee.vn/8fULOTPrG9"
+   ],
+   "tags": [
+    "đồ nhậu"
    ],
    "hidden": false
   }
