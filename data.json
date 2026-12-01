@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T07:19:44.000Z",
+ "updated": "2026-12-01T07:19:47.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -56627,6 +56627,781 @@
    ],
    "tags": [
     "đồ nhậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2801",
+   "name": "Tiệm Xôi Kim Tuyết - Bánh Mì & Bánh Bao - Trần Phú",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/40iW8DNt0D"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2802",
+   "name": "Tiệm Xôi Trộn BamBơ",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/qlUOo60fa"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2803",
+   "name": "Vui Bánh Mì",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2gD8WSwNkO"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2804",
+   "name": "Bánh Mì Bo Bo - 215 Nguyễn Hội",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/9pgJBD8IO3"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2805",
+   "name": "PHỞ GÀ DUY ANH - A94 Hùng Vương",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/7Kyy8hwZNx"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2806",
+   "name": "Quán Phở Bò 111 - Bò Kho, Hủ Tiếu Nam Vang & Bún Mọc - Phạm Ngọc Thạch",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2qWYiyhQDE"
+   ],
+   "tags": [
+    "phở",
+    "bún mọc",
+    "bò kho"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2807",
+   "name": "Bún Riêu - Mì Quảng - 181 Nguyễn Hội",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2gD8dvFJ8N"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2808",
+   "name": "Bánh Canh Ghẹ - Lê Quý Đôn",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/6fjHL4meqQ"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2809",
+   "name": "Nhà 86 - Bánh Canh Ghẹ",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/20xRoBBZ8k"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2810",
+   "name": "Quán H2 - Bánh Hỏi & Cháo Lòng",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/4fyCx0YtRi"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2811",
+   "name": "Bánh Hỏi & Cháo Lòng Cô Yến - Trần Phú",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/W8dzyRIng"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2812",
+   "name": "Cơm Tấm Long Xuyên & Cơm Trưa - Mậu Thân",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/8pnlrNQZY4"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2813",
+   "name": "Cơm Tấm Hương - Nguyễn Hội",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/qlULKJUyv"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2814",
+   "name": "Há Cảo - Bánh Bao Nhà Làm",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/20xRopCwDi"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2815",
+   "name": "Bông DimSum - Há Cảo Nhà Làm",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/1BOKv6WaLa"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2816",
+   "name": "Bún Bò Huế 86 - Nguyễn Thái Học",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/114udaAbAo"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2817",
+   "name": "Bún Bò Huế Mộng Giao - Đồ Ăn - 597/34 Trần Hưng Đạo",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/8fULmihPrU"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2818",
+   "name": "Quán Ăn Tám - Cơm Tấm & Bánh Hỏi , Bún Cá - Tuyên Quang",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/6fjHSaApkR"
+   ],
+   "tags": [
+    "bún cá",
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2819",
+   "name": "Cơm Chiên Mì Xào Gia Khang - Nguyễn Hội Phú Trinh",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/W8dy25Aq8"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2820",
+   "name": "Thuận Ký - Quán Cơm Chiên & Mì Xào - 50 Lê Duẩn",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2BGrxmzoYG"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2821",
+   "name": "Cơm Gà & Gà Chiên Mắm Tỏi - Cơm Gà Hẻm",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2BGrvXOkBk"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2822",
+   "name": "Cơm Gà Sốt Nhà Hương - Nguyễn Văn Trỗi",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/gS49k25oh"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2823",
+   "name": "Bún Chả Ông Hào - Trần Đại Nghĩa",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/7fboV3Bpoj"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2824",
+   "name": "Quán Thu - Mì Quảng, Bún Thịt Nướng & Hủ Tiếu",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/1W1BHrPw9L"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2825",
+   "name": "Bánh Ướt Lòng Gà NAGONBO - Lê Quý Đôn",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/6L6R12AtVw"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2826",
+   "name": "Mì cay SEOUL - 95 Võ Văn Kiệt",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2qWYibL5cR"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2827",
+   "name": "Phố Mì Cay Seoul PT - Tôn Đức Thắng",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/4B1wJPgWzL"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2828",
+   "name": "Bếp Cô Cầm - Gà Ủ Muối & Chân Gà Sốt Thái",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/8VAvYkc5Ls"
+   ],
+   "tags": [
+    "gà ủ muối",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2829",
+   "name": "Gà Ủ Muối & Chân Gà Sốt Thái - Ăn Vặt Phan Thiết",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/4fyCzweqQp"
+   ],
+   "tags": [
+    "gà ủ muối",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2830",
+   "name": "Lẩu Thái 39k - Lê Duẩn",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/1BOKtmYm0r"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2831",
+   "name": "Tiệm Ăn Vặt Tini - Chân Gà Mắm Tỏi - Tôn Đức Thắng",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/6fjHJJdTkK"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2832",
+   "name": "Gà Rán 301 - Tuyên Quang",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/gS4HkBgUW"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2833",
+   "name": "Gà Rán & Burger Lotteria - Phan Thiết Coopmart",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2VtiJ7nKNX"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2834",
+   "name": "Bánh Tráng Tây Ninh Ngọc Sáng - Tôn Thất Bách",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2VtiQ3YIMQ"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2835",
+   "name": "SURIFOOD 1 - BÁNH TRÁNG TÓP MỠ & TRÀ SỮA",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2qWYqVdhho"
+   ],
+   "tags": [
+    "bánh tráng",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2836",
+   "name": "Ăn Vặt Siêu Ngon - Bánh Tráng Tây Ninh & Xiên Que",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/AKcZnrXZ6Z"
+   ],
+   "tags": [
+    "xiên que",
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2837",
+   "name": "Đồ Nướng Xiên Que TEABOX - Trần Hưng Đạo",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/3B9PGsd1Ky"
+   ],
+   "tags": [
+    "xiên que"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2838",
+   "name": "Tàu Hũ & Chè Mây - 103 Tuyên Quang",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/3VmFi9vVtn"
+   ],
+   "tags": [
+    "chè",
+    "tàu hũ"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2839",
+   "name": "Tiệm Chè & Trà Sữa Nghé Ọ - Võ Hữu",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/1W1BD8FfZz"
+   ],
+   "tags": [
+    "chè",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2840",
+   "name": "Trái Cây & Trà Sữa BỰ - Lê Duẩn",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/9AQcPQHi8c"
+   ],
+   "tags": [
+    "hoa quả",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2841",
+   "name": "DuyBi - Nước Ép, Trái Cây & Ăn Vặt - 212A Bùi Thị Xuân",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2qWYpviLYf"
+   ],
+   "tags": [
+    "hoa quả",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2842",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - 153 Trần Hưng Đạo Phan Thiết",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/907C3btJoR"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2843",
+   "name": "Lavie.C Coffee & Tea - Take Away - Cao Thắng",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/9V3SgbjEZc"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2844",
+   "name": "Nhím Trà Sữa - Hamburger & Ăn Vặt - Nguyễn Đình Chiểu",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/1LhkvysEGs"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2845",
+   "name": "LEEON - Kem Tươi & Trà Sữa - A2 Võ Văn Kiệt",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/4qHd9cjDJV"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2846",
+   "name": "Gạo Tea - Trà Trái Cây, Trà Sữa & Nước Ép - Đặng Văn Lãnh",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/8fULjSNou5"
+   ],
+   "tags": [
+    "trà trái cây",
+    "trà sữa",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2847",
+   "name": "Cafe OYO - Trà Trái Cây",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/9Kk2XrUqEO"
+   ],
+   "tags": [
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2848",
+   "name": "T&T Juice And Coffee - Võ Văn Kiệt",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/20xRp5swN9"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2849",
+   "name": "Nước Ép, Sinh Tố & Đá Xay - Gu Fruit Juice",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/8KrVNiF3cU"
+   ],
+   "tags": [
+    "sinh tố",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2850",
+   "name": "TRÁI CÂY THANH HẢI - TRÁI CÂY, SINH TỐ & KEM PLAN - 470 Thủ Khoa Huân",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/50b3SBoV2p"
+   ],
+   "tags": [
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2851",
+   "name": "Tiệm Trà 2X - Trà Sữa, Trà Chanh & Trà Trái Cây - 198 Võ Thị Sáu",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/8AY5G8Aczu"
+   ],
+   "tags": [
+    "trà chanh",
+    "trà sữa",
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2852",
+   "name": "Tiệm Của Bảy - Bông Lan Trứng Muối & Trà Chanh",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/7KyyGW3VyK"
+   ],
+   "tags": [
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2853",
+   "name": "Tồ Coffee - Matcha, Houjicha & Coffee - 24 Đinh Tiên Hoàng",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/2BGrzXG490"
+   ],
+   "tags": [
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2854",
+   "name": "Lavie.C Matcha - Latte - 40 Cao Thắng",
+   "area": "Tp. Phan Thiết",
+   "city": "Phan Thiết",
+   "cityId": "phan-thiet",
+   "links": [
+    "https://spf.shopee.vn/9Kk2XT4zjZ"
+   ],
+   "tags": [
+    "matcha"
    ],
    "hidden": false
   }
