@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-30T17:05:12.000Z",
+ "updated": "2026-12-01T03:45:53.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -530,6 +530,13 @@
    "lat": 20.917,
    "lng": 106.674,
    "sf": "hai-phong"
+  },
+  {
+   "id": "can-tho-ninh-kieu",
+   "name": "Ninh Kiều",
+   "lat": 10.03,
+   "lng": 105.77,
+   "sf": "can-tho"
   }
  ],
  "dishes": {
@@ -50964,6 +50971,1136 @@
    ],
    "tags": [
     "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2408",
+   "name": "Xôi Xá Xíu - Nguyễn Trãi",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3LSogVTDrO"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2409",
+   "name": "Bánh Mì Xôi Mặn Kim Ngân - Đồ Ăn - Nguyễn Văn Cừ Nối Dài",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/8fUL2NNs2V"
+   ],
+   "tags": [
+    "xôi",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2410",
+   "name": "Huyền Trân - Bánh Uớt, Bánh Cuốn & Bún Nem Nướng Chả Giò - Cách Mạng Tháng 8",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9V3S2sfUQV"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2411",
+   "name": "Bánh Cuốn & Bánh Ướt Nóng - Út Tho 4 - Đề Thám",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/4Vem5y0jQR"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2412",
+   "name": "Bánh Mì & Cafe 24 Giờ - Nguyễn Văn Cừ",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/907BRLMijW"
+   ],
+   "tags": [
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2413",
+   "name": "Tấn Tài - Bánh Mì Chả Cá & Gà Nướng Muối Ớt",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/2qWY67mWaV"
+   ],
+   "tags": [
+    "bánh mì",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2414",
+   "name": "Phở Tài 2 - Nguyễn Văn Cừ",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3g5f55J4HD"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2415",
+   "name": "Phở Tài 1 - Trần Quang Khải",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/5qA9fO3heY"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2416",
+   "name": "Bún Riêu - Mì Trộn Phương Ú",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/qlThkt9Z9"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2417",
+   "name": "Hủ Tiếu & Bún Riêu Thanh Phong",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/1qe0w049xa"
+   ],
+   "tags": [
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2418",
+   "name": "Lê Trần - Bánh Canh, Cháo Lá Dứa & Chè",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9Kk1pvs5ZP"
+   ],
+   "tags": [
+    "bánh canh",
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2419",
+   "name": "TIỆM BÁNH CANH - ANH BA CHỈ - CHI NHÁNH 2 NGUYỄN VĂN CỪ NỐI DÀI",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/4LLLu5OtOB"
+   ],
+   "tags": [
+    "bánh canh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2420",
+   "name": "Thanh Tùng - Cháo Lòng, Cháo Thịt Bằm & Bánh Canh - Khu Giảng Viên ĐHCT",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3B9OZ92mBF"
+   ],
+   "tags": [
+    "cháo lòng",
+    "bánh canh",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2421",
+   "name": "Giang Thị - Cháo Lòng Cái Tắc",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/qlTpxi1cQ"
+   ],
+   "tags": [
+    "cháo lòng",
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2422",
+   "name": "Bún Mọc 35 - Đặc Sản Kim Sơn - Trần Minh Sơn",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9Kk1r0Mh1d"
+   ],
+   "tags": [
+    "bún mọc"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2423",
+   "name": "Bún Má Heo & Bún Mọc Chả - Hiệp Hoài",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/6L6QLwE7mw"
+   ],
+   "tags": [
+    "bún mọc"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2424",
+   "name": "CƠM TẤM TÚ DƯƠNG - 16 Lý Tự Trọng",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/AUvzDaZuvc"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2425",
+   "name": "Cơm Tấm Minh Phát",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/8fUL2U7qO9"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2426",
+   "name": "Dimsum Hongkong Quán",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/7pvE3MSPrK"
+   ],
+   "tags": [
+    "dimsum"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2427",
+   "name": "Huỳnh Gia Food - Mì Trộn, Chân Gà & Há Cảo - CN 30 Tháng 04",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3g5f7huTJb"
+   ],
+   "tags": [
+    "dimsum",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2428",
+   "name": "Cháo Sườn Cần Thơ - Cô Ba - Nguyễn Việt Hồng",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/30pyMBBAmZ"
+   ],
+   "tags": [
+    "cháo sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2429",
+   "name": "Bác Ba- Mỳ Cay, Gỏi Cuốn, Bún Thịt Xào & Bún Bò Xào",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9pgIQL7Eh8"
+   ],
+   "tags": [
+    "bún bò",
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2430",
+   "name": "Nguyên Khang - Bún Bò Huế & Bún Cua - Hoàng Quốc Việt",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/1CMl96fUQ"
+   ],
+   "tags": [
+    "bún bò"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2431",
+   "name": "Bún Cá Châu Đốc - Bún Riêu Cua CÔ BA",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/8pnlHP4bSZ"
+   ],
+   "tags": [
+    "bún cá",
+    "bún riêu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2432",
+   "name": "Tri Thảo - Bún Cá Châu Đốc",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/907BUypWBm"
+   ],
+   "tags": [
+    "bún cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2433",
+   "name": "Cơm Nhà Cô Ba - Cơm Sườn, Nui Xào Bò & Mì Xào - Mạc Thiên Tích",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/70M75om2HY"
+   ],
+   "tags": [
+    "cơm sườn",
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2434",
+   "name": "Cơm Phần - Cơm Sườn Cô Tám",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9V3S5bGOWq"
+   ],
+   "tags": [
+    "cơm sườn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2435",
+   "name": "Cơm Xào, Mì Xào & Nui Xào - Phương Duy - Nguyễn Văn Cừ",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/4qHcTdecSG"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2436",
+   "name": "Mì Xào Hai Anh Em",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/4fyCKy1nOt"
+   ],
+   "tags": [
+    "mì xào"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2437",
+   "name": "Bò 9999 - Nem Nướng & Bò Lá Lốt - Nguyễn Văn Cừ Nối Dài",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9AQbeN4nmv"
+   ],
+   "tags": [
+    "nem nướng",
+    "bò lá lốt"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2438",
+   "name": "Nem Nướng Nha Trang - 41 Mạc Thiên Tích",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/50b2gqYtTp"
+   ],
+   "tags": [
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2439",
+   "name": "Bánh Xèo Ninh Thuận - Nguyễn Văn Linh",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/BVmxc7Ywd"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2440",
+   "name": "Cô Ba - Bánh Xèo Giòn - Khu Dân Cư 30",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/6fjGlbe9Ti"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2441",
+   "name": "Mì Gà Tần & Mì Gà Tiềm Ớt Hiểm - Trần Việt Châu",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3VmEuJHcoc"
+   ],
+   "tags": [
+    "mì gà tần"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2442",
+   "name": "Trà Sữa & Doner Kebab Two-Ti",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9AQbmMSCbQ"
+   ],
+   "tags": [
+    "kebab",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2443",
+   "name": "Bánh Mì Thổ Nhĩ Kỳ DONER KEBAB - Bánh Mì - 227 Đường 3/2",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3VmF4L7BZ8"
+   ],
+   "tags": [
+    "kebab",
+    "bánh mì"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2444",
+   "name": "Cơm Gà Kim - Nguyễn Văn Cừ",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/1LhkIgRPUR"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2445",
+   "name": "Cơm Gà & Mì Trộn MŨM MĨM - Hẻm 12 Đường 3/2",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/6VPqSMP5fh"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2446",
+   "name": "Cơm Rang A Sim - Đường 30 Tháng 4",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3VmEsbcJ9C"
+   ],
+   "tags": [
+    "cơm rang"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2447",
+   "name": "Bún Chả Hà Nội Kim Anh - Trương Định",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/qlTkOO2DM"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2448",
+   "name": "Quán Cô Linh - Bún Chả Hà Nội",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/5qA9iQK5PX"
+   ],
+   "tags": [
+    "bún chả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2449",
+   "name": "Bún Đậu Mắm Tôm Phố Bắc",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/4qHcTYk93c"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2450",
+   "name": "Bún Đậu Mắm Tôm Nhà Cốm",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/7fbnrbVsqb"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2451",
+   "name": "Quán 74 - Bún Thịt Xào & Bún Thịt Nướng - Phạm Ngũ Lão",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/6An05uk8CH"
+   ],
+   "tags": [
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2452",
+   "name": "Cô Linh - Bánh Ướt Lòng Gà",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/7fbntpL1u8"
+   ],
+   "tags": [
+    "lòng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2453",
+   "name": "Bún Xào & Mì Cay Bà 7 - Coffee Tattoo",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/5VXJGEi4c0"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2454",
+   "name": "Order Food - Cơm, Mì Trộn & Mì Cay - Nguyễn Văn Cừ",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/40iVTYmeqT"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2455",
+   "name": "Ăn Vặt Thảo Thảo - Chân Gà Sốt Thái, Cá Viên Chiên & Gà Ủ Muối - Trần Văn Long",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3VmEsXLdY1"
+   ],
+   "tags": [
+    "gà ủ muối",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2456",
+   "name": "Ăn Vặt Meo Meo - Chân Gà Sốt Thái & Gà Ủ Muối & Chân Gà Sả Tắc",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3B9OUZ6kRK"
+   ],
+   "tags": [
+    "gà ủ muối",
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2457",
+   "name": "Lẩu Thái TiNy - Ăn Uống - Bế Văn Đàn",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/gS3XFtVNT"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2458",
+   "name": "Kimchi KC - Lẩu Kim Chi 79K",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/6L6QIWYagS"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2459",
+   "name": "Chân Gà Hoàng Vũ",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/qlTlgjThA"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2460",
+   "name": "Ăn Vặt Nhà Thu - Chân Gà Sốt Thái - Trần Hưng Đạo",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/60TZwPpPZi"
+   ],
+   "tags": [
+    "chân gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2461",
+   "name": "Mì Trộn Indomie - Mì Mie",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/AAJ8rBxfJJ"
+   ],
+   "tags": [
+    "indomie"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2462",
+   "name": "Gà Rán Sốt Cay Phô Mai - Tuyết Phạm - Hẻm 12 Đường 3 Tháng 2",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/8AY4RI3U5m"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2463",
+   "name": "Gà Rán Five Star - 62 Nguyễn Văn Cừ",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/5LDt4ByF99"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2464",
+   "name": "Bếp Của Ben - Bánh Tráng Chấm - Nguyễn Thị Minh Khai",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/2LaHVhAkdv"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2465",
+   "name": "Ăn Vặt, Bánh Tráng & Cá Viên 9999",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/1gKaiqyzLN"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2466",
+   "name": "Chè Hẻm Cần Thơ - Hẻm 142 Mậu Thân",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/7AfXM0EoB5"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2467",
+   "name": "Chè Cô Chu - Ăn Vặt",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/8KrUlAckJV"
+   ],
+   "tags": [
+    "chè"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2468",
+   "name": "Ngân Cakes - Sữa Chua, Cà Phê & Ăn Vặt",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3VmEtY9wAy"
+   ],
+   "tags": [
+    "sữa chua",
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2469",
+   "name": "Lơ Ngơ - Tiệm Sữa Chua Và Sữa Bò Tươi- 49H Mạc Thiên Tích",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/907BaD8A2D"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2470",
+   "name": "Fruity Fresh - Trái Cây Cắt Sẵn",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/4qHcU0dIsn"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2471",
+   "name": "Cô Diễm - Trái Cây Ướp Lạnh",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9pgIT8yXrd"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2472",
+   "name": "Tiệm Cà Phê Míc Ky",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3LSoh9R1Jj"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2473",
+   "name": "Coffee SPORT - Nguyễn Văn Cừ",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9V3S2Vbr8r"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2474",
+   "name": "CHEN - Trà Sữa Hồng Trà - 66/583 Đường 30/4",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/7AfXFWkIst"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2475",
+   "name": "Trà Sữa Ăn Vặt 1993 - Xô Viết Nghệ Tĩnh",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/qlThxObUD"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2476",
+   "name": "Trà Sữa & Trà Trái Cây Kim",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/W8dJgmfXt"
+   ],
+   "tags": [
+    "trà trái cây",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2477",
+   "name": "Xúm - Matcha & Trà Trái Cây",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9zzidFHVIh"
+   ],
+   "tags": [
+    "trà trái cây",
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2478",
+   "name": "DOMINO - Trà Sữa & Nước Ép",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/40iVUC6vWI"
+   ],
+   "tags": [
+    "nước ép",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2479",
+   "name": "Nước Ép Nam Nhân - Đường 3/2",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/114tusBiEh"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2480",
+   "name": "PuKa - Sinh Tố & Nước Ép Trái Cây",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/3LSohBYK94"
+   ],
+   "tags": [
+    "sinh tố",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2481",
+   "name": "Sinh Tố Nước Ép 116 - Đường 3/2",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/7pvEA73SUq"
+   ],
+   "tags": [
+    "sinh tố",
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2482",
+   "name": "1987 Tiệm Trà Chanh Sen - Mậu Thân",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/7AfXOCdChx"
+   ],
+   "tags": [
+    "trà chanh"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2483",
+   "name": "Trà Bí Đao Tươi Đài Loan Mr. Bí",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/4LLM3EkZMJ"
+   ],
+   "tags": [
+    "trà bí đao"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2484",
+   "name": "Matcha Nga - Milk Tea - Nguyễn Văn Cừ",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/9V3SAEOTkC"
+   ],
+   "tags": [
+    "matcha"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2485",
+   "name": "Brewway Coffee - Coldbrew, Cà Phê & Matcha - 161 Trần Hưng Đạo",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/4B1vpGjhtH"
+   ],
+   "tags": [
+    "matcha",
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2486",
+   "name": "Bếp Nhà Trân Ăn Vặt Cần Thơ - Đồ Nhậu & Tré Trộn & Gà Ủ Muối - Đường 3/2",
+   "area": "Q. Ninh Kiều",
+   "city": "Ninh Kiều",
+   "cityId": "can-tho-ninh-kieu",
+   "links": [
+    "https://spf.shopee.vn/907BY8gsSn"
+   ],
+   "tags": [
+    "đồ nhậu",
+    "gà ủ muối"
    ],
    "hidden": false
   }
