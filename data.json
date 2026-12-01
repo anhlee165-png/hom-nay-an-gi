@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:46:50.000Z",
+ "updated": "2026-12-01T03:46:53.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -52829,6 +52829,150 @@
    "tags": [
     "sinh tố",
     "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2537",
+   "name": "Bánh Mì Chả Cá Cô Hoa - 41 Đường 30 Tháng 4",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/20xRB8LNWk"
+   ],
+   "tags": [
+    "bánh mì",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2538",
+   "name": "Bánh Mì Chả Cá Zada Trang - Trần Quốc Toản",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/20xRDpnxNw"
+   ],
+   "tags": [
+    "bánh mì",
+    "chả cá"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2539",
+   "name": "Cơm Tấm, Mì Súp Nâu Cay & Bún Riêu Tôm XE ĐẨY QUÁN",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/9V3S6oTtDV"
+   ],
+   "tags": [
+    "bún riêu",
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2540",
+   "name": "Gà rán và Mì Ý - Jollibee EC Lý Thường Kiệt - Sóc Trăng",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/8fUL4dT3FJ"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2541",
+   "name": "Gà Rán FKT 30/4 Sóc Trăng - Đường 30/4",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/5LDt769TIF"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2542",
+   "name": "Highlands Coffee - Trà, Cà Phê & Bánh - Vincom Sóc Trăng",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/9zziiK9wk0"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2543",
+   "name": "Thuận Phát Coffee - Phú Lợi",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/8pnlLo8RZ5"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2544",
+   "name": "Trà Sữa & Ăn Vặt FLAMINGO - Xô Viết Nghệ Tĩnh",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/7KyxTBTTS8"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2545",
+   "name": "TRÀ NGHÉ - Trà Sữa, Kimbap & Ăn Vặt",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/4fyCJH99MY"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2546",
+   "name": "Chí Dĩnh - Mía Mix, Matcha & Cà Phê - Lê Lợi",
+   "area": "Tp. Sóc Trăng",
+   "city": "Sóc Trăng",
+   "cityId": "soc-trang",
+   "links": [
+    "https://spf.shopee.vn/7pvEEMCRDr"
+   ],
+   "tags": [
+    "matcha",
+    "cà phê"
    ],
    "hidden": false
   }
