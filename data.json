@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:47:46.000Z",
+ "updated": "2026-12-01T03:48:09.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -551,6 +551,13 @@
    "lat": 10.0,
    "lng": 105.75,
    "sf": "can-tho"
+  },
+  {
+   "id": "long-thanh",
+   "name": "Long Thành",
+   "lat": 10.783,
+   "lng": 106.95,
+   "sf": "dong-nai"
   }
  ],
  "dishes": {
@@ -54210,6 +54217,106 @@
    ],
    "tags": [
     "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2633",
+   "name": "Bún Đậu Chợ Đồn - Lê Lai",
+   "area": "Long Thành",
+   "city": "Long Thành",
+   "cityId": "long-thanh",
+   "links": [
+    "https://spf.shopee.vn/5VXJVOzIeI"
+   ],
+   "tags": [
+    "bún đậu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2634",
+   "name": "Mì Cay Quán - An Phước",
+   "area": "Long Thành",
+   "city": "Long Thành",
+   "cityId": "long-thanh",
+   "links": [
+    "https://spf.shopee.vn/1qe16irXiz"
+   ],
+   "tags": [
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2635",
+   "name": "Trà Sữa, Ăn Vặt & Mì Cay Anh Vương",
+   "area": "Long Thành",
+   "city": "Long Thành",
+   "cityId": "long-thanh",
+   "links": [
+    "https://spf.shopee.vn/LpDQlq7wA"
+   ],
+   "tags": [
+    "mì cay",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2636",
+   "name": "Trái Tươi, Tea & Coffee Minh Nguyệt",
+   "area": "Long Thành",
+   "city": "Long Thành",
+   "cityId": "long-thanh",
+   "links": [
+    "https://spf.shopee.vn/6VPqoErlie"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2637",
+   "name": "Mỡ Tea - Trà Sữa & Trà Trái Cây - Tổ 15B Ấp 7",
+   "area": "Long Thành",
+   "city": "Long Thành",
+   "cityId": "long-thanh",
+   "links": [
+    "https://spf.shopee.vn/9V3SJWtvRh"
+   ],
+   "tags": [
+    "trà sữa",
+    "trà trái cây"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2638",
+   "name": "Trà Sữa Nọng - Chu Văn An",
+   "area": "Long Thành",
+   "city": "Long Thành",
+   "cityId": "long-thanh",
+   "links": [
+    "https://spf.shopee.vn/9zziukIuxE"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2639",
+   "name": "Trà Chanh 5k - Ấp 3 An Phước",
+   "area": "Long Thành",
+   "city": "Long Thành",
+   "cityId": "long-thanh",
+   "links": [
+    "https://spf.shopee.vn/7VINy00PAb"
+   ],
+   "tags": [
+    "trà chanh"
    ],
    "hidden": false
   }
