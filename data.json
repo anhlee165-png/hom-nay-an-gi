@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-01T03:46:47.000Z",
+ "updated": "2026-12-01T03:46:50.000Z",
  "config": {
   "SHOPEEFOOD_AFFILIATE_ID": "",
   "SHOPEEFOOD_AFFILIATE_PARAM": "aff_id",
@@ -543,6 +543,13 @@
    "name": "Bình Thủy",
    "lat": 10.07,
    "lng": 105.74,
+   "sf": "can-tho"
+  },
+  {
+   "id": "can-tho-cai-rang",
+   "name": "Cái Răng",
+   "lat": 10.0,
+   "lng": 105.75,
    "sf": "can-tho"
   }
  ],
@@ -52436,6 +52443,392 @@
    "tags": [
     "nước ép",
     "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2510",
+   "name": "TIỆM CỦA THOẢNG - XÔI XÉO & XÔI KHÚC HÀ NỘI - KDC CHIẾN THẮNG",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/7pvE88ERMt"
+   ],
+   "tags": [
+    "xôi"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2511",
+   "name": "Bánh Cuốn Nóng & Bánh Ướt Nóng Gia Hân",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/2gD7uH1hIM"
+   ],
+   "tags": [
+    "bánh cuốn"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2512",
+   "name": "Quán Mẹ Cún - Bánh Cuốn Nóng, Bánh Tằm & Bún Thịt Nướng",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/9fMsG0gBRU"
+   ],
+   "tags": [
+    "bánh cuốn",
+    "bún thịt nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2513",
+   "name": "Phở Thu - Cái Răng",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/9Kk1pU6d7Y"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2514",
+   "name": "Phở Z586 - KDC586",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/6q2gt7ndP7"
+   ],
+   "tags": [
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2515",
+   "name": "Nem Nướng Cái Răng & Bún Riêu Cua Cô Trang - Trần Chiên",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/8pnlHmTGy1"
+   ],
+   "tags": [
+    "bún riêu",
+    "nem nướng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2516",
+   "name": "Bún Mọc Kim Liên",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/8pnlLDZpej"
+   ],
+   "tags": [
+    "bún mọc"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2517",
+   "name": "Mì Cay, Mì Trộn & Cơm Tấm Long Xuyên - Hậu Thạnh Mỹ",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/1gKaj3hhsF"
+   ],
+   "tags": [
+    "cơm tấm",
+    "mì cay"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2518",
+   "name": "Cơm Tấm 95",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/7AfXHvboPZ"
+   ],
+   "tags": [
+    "cơm tấm"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2519",
+   "name": "Muối Coffee - Bánh Xèo Mekong",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/9pgIa4ndaP"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2520",
+   "name": "Ngọc Nhân Quán - Bánh Xèo",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/3qP5RM34wz"
+   ],
+   "tags": [
+    "bánh xèo"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2521",
+   "name": "Cơm Gà Minh Khôi - Khu Văn Hoá Tây Đô",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/1BOK9Vwup3"
+   ],
+   "tags": [
+    "cơm gà"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2522",
+   "name": "Lẩu Bò & Phở Kiều Oanh",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/8KrUkE49ac"
+   ],
+   "tags": [
+    "lẩu",
+    "phở"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2523",
+   "name": "Quán Việt Bình - Lẩu Bao Tử Nấu Tiêu",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/qlTspTJpM"
+   ],
+   "tags": [
+    "lẩu"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2524",
+   "name": "A Trung Nhân - Gà Rán & Khoai Tây Lắc - Tây Đô",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/114tyzEMrw"
+   ],
+   "tags": [
+    "gà rán"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2525",
+   "name": "Bánh Tráng Chú Lê",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/4fyCI0bcmp"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2526",
+   "name": "Bánh Tráng Trộn Gấu Ú - Trương Vĩnh Nguyên",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/5fqjXZt2IM"
+   ],
+   "tags": [
+    "bánh tráng"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2527",
+   "name": "Sữa Chua & Panna Cotta - NHÀ BENZ",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/9AQbpL7IeI"
+   ],
+   "tags": [
+    "sữa chua"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2528",
+   "name": "MIX Fruit - Trái Cây Gọt Sẵn - KDC Hồng Loan 5C",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/6q2gzYXa64"
+   ],
+   "tags": [
+    "hoa quả"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2529",
+   "name": "WIMI Coffee Roasters - 49 Võ Nguyên Giáp",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/8fUL2ruqhy"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2530",
+   "name": "Tiệm Cơm, Mì Trộn & Cà Phê An Cưng",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/AAJ8r4jidm"
+   ],
+   "tags": [
+    "cà phê"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2531",
+   "name": "Trà Sữa Mixue - Go! Cần Thơ",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/AAJ8thVR16"
+   ],
+   "tags": [
+    "trà sữa",
+    "mixue"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2532",
+   "name": "Trà Sữa Nọng - Đường Số 11",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/2BGrP5Eo9Y"
+   ],
+   "tags": [
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2533",
+   "name": "Tiệm Trà Thơm - Trà Trái Cây, Trà Sữa & Cafe - Đường 44",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/6fjGnc65Ya"
+   ],
+   "tags": [
+    "trà trái cây",
+    "trà sữa"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2534",
+   "name": "Cơm Quê 68 - Cơm & Nước Ép - Đường D17",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/1qe0yxDpcw"
+   ],
+   "tags": [
+    "nước ép"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2535",
+   "name": "Nước Ép & Sinh Tố CÀ NA - Nước Ép Và Sinh Tố - Phạm Hùng",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/8pnlNcWqA7"
+   ],
+   "tags": [
+    "nước ép",
+    "sinh tố"
+   ],
+   "hidden": false
+  },
+  {
+   "id": "p2536",
+   "name": "Nước Ép, Trà & Sinh Tố 1991 - Khu Vực Phú Mỹ",
+   "area": "Q. Cái Răng",
+   "city": "Cái Răng",
+   "cityId": "can-tho-cai-rang",
+   "links": [
+    "https://spf.shopee.vn/70M7D57CEv"
+   ],
+   "tags": [
+    "sinh tố",
+    "nước ép"
    ],
    "hidden": false
   }
