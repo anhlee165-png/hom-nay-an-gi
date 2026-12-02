@@ -129,9 +129,6 @@ def build():
     urls = [("/", "1.0")]
     made = []
     hubs = []
-    import importlib.util as _iu
-    _sp = _iu.spec_from_file_location("build_quan", os.path.join(ROOT, "seo", "build_quan.py"))
-    bq = _iu.module_from_spec(_sp); _sp.loader.exec_module(bq)
     for c in d["cities"]:
         cp = [p for p in partners if (p.get("cityId") or "ha-noi") == c["id"]]
         if len(cp) < MIN_PARTNERS:
@@ -198,14 +195,6 @@ def build():
                         lambda mm: mm.group(0) if mm.group(1) in built else "", t)
             if t2 != t:
                 open(fp, "w", encoding="utf-8").write(t2)
-        # trang quán theo món (seo/build_quan.py)
-        quan = []
-        try:
-            quan = bq.build_city(c, cp, page, crumbs, ROOT, {m[1] for m in MEALS})
-            for qp, _, _ in quan:
-                urls.append((qp, "0.7")); made.append(qp)
-        except Exception as ex:
-            print("LỖI build_quan", cid, ex)
         hubs.append((cid, city, len(cp)))
         # trang thành phố
         path = f"/{cid}/"
@@ -217,9 +206,7 @@ def build():
 <h1>Hôm nay ăn gì ở {e(city)}?</h1>
 <p class="lead">Chọn bữa bên dưới để xem món hợp giờ và quán ở {e(city)} đang giao. Hoặc mở thẳng trò xóc quẻ để trời chọn giúp.</p>
 <a class="cta" href="/?city={cid}&amp;ref=seo">🎲 Xóc quẻ chọn món ở {e(city)}<small>miễn phí, không cần cài app</small></a>
-{li}""" + (f"""
-<h2>Quán theo món ở {e(city)}</h2>
-<ul class="links">{"".join(f'<li><a href="{qp}">Quán {e(t)} ({n})</a></li>' for qp, t, n in quan)}</ul>""" if quan else "")
+{li}"""
         open(os.path.join(ROOT, cid, "index.html"), "w", encoding="utf-8").write(
             page(title, desc, path, body, crumbs([("Hôm nay ăn gì", "/"), (city, path)])))
         urls.insert(1, (path, "0.9")); made.append(path)
