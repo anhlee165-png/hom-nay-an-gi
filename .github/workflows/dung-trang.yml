@@ -1,0 +1,56 @@
+# Tự dựng lại trang SEO (thành phố, bữa, món video) + sitemap khi data.json hoặc seo/ đổi,
+# rồi báo công cụ tìm kiếm (IndexNow: Bing, Yandex, Seznam...) các trang vừa đổi.
+# Phòng IT & Dữ liệu AL Group, 02/12/2026. Chạy trên GitHub Actions (repo công khai, miễn phí).
+name: Dựng trang SEO + IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths: ["data.json", "seo/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: dung-trang
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  dung:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dựng trang
+        run: python3 seo/build.py | tail -5
+
+      - name: Commit nếu có trang đổi
+        id: commit
+        run: |
+          # bỏ qua thay đổi chỉ do ngày lastmod trong sitemap
+          if [ -z "$(git status --porcelain --untracked-files=all -- . ':(exclude)sitemap.xml')" ]; then
+            echo "Không có trang nào đổi."
+            git checkout -- sitemap.xml 2>/dev/null || true
+            exit 0
+          fi
+          git config user.name "homnayangi-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Tự dựng lại trang SEO (Actions)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && break
+            sleep $((i * 10))
+          done
+
+      - name: Báo IndexNow các trang vừa đổi
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: python3 tools/indexnow.py "$BEFORE"

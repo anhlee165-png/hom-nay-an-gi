@@ -1,0 +1,326 @@
+{
+ "_ghi_chu": "Danh sách món có video Linda/mèo gà. seo/build_mon.py dựng trang /mon/<slug>/ cho từng món. 'dish' phải trùng tên trong data.json. 'shopee' = link tiếp thị liên kết (tài khoản sếp), chỉ đồ có trên hình. Thêm món mới: thêm 1 dòng rồi push.",
+ "mon": [
+  {
+   "dish": "Thịt lợn gác bếp",
+   "kenh": "linda",
+   "title": "Thịt gác bếp kho tỏi hành",
+   "shopee": [
+    {
+     "name": "Thịt trâu gác bếp Tây Bắc",
+     "link": "https://s.shopee.vn/7KyuznhGB0"
+    },
+    {
+     "name": "Hạt dổi + mắc khén Tây Bắc",
+     "link": "https://s.shopee.vn/5LDqcPKZbA"
+    },
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Cá suối nướng",
+   "kenh": "linda",
+   "title": "Cá suối nướng ống tre",
+   "shopee": [
+    {
+     "name": "Dao rựa chẻ tre",
+     "link": "https://s.shopee.vn/3LSmFFXgUO"
+    },
+    {
+     "name": "Hạt dổi nếp rừng",
+     "link": "https://s.shopee.vn/LpAfKsF1M"
+    }
+   ]
+  },
+  {
+   "dish": "Thịt kho trứng",
+   "kenh": "linda",
+   "shopee": [
+    {
+     "name": "Nồi đất kho nắp kính",
+     "link": "https://s.shopee.vn/8KrSC5jXEn"
+    },
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Vịt om sấu",
+   "kenh": "linda",
+   "video": "https://youtube.com/shorts/SWx4IKMabZc",
+   "shopee": [
+    {
+     "name": "Sấu ngâm đường",
+     "link": "https://s.shopee.vn/2LaF3dwIqi"
+    }
+   ]
+  },
+  {
+   "dish": "Măng xào tỏi",
+   "kenh": "linda",
+   "video": "https://youtube.com/shorts/9_k-bOJGJmI",
+   "shopee": [
+    {
+     "name": "Măng nứa tép rừng khô",
+     "link": "https://s.shopee.vn/3B9M2eJaid"
+    },
+    {
+     "name": "Chảo gang đúc",
+     "link": "https://s.shopee.vn/5VXMWtsgWD"
+    }
+   ]
+  },
+  {
+   "dish": "Cà ri gà",
+   "kenh": "linda",
+   "video": "https://youtube.com/shorts/qKCaX9epsBg",
+   "shopee": [
+    {
+     "name": "Bột cà ri Ấn Độ",
+     "link": "https://s.shopee.vn/4qHa1lXxr2"
+    },
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    }
+   ]
+  },
+  {
+   "dish": "Phở gà",
+   "kenh": "linda",
+   "video": "https://youtube.com/shorts/7Pz8x2RGsLY",
+   "shopee": [
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Mì gà tần",
+   "kenh": "linda",
+   "shopee": [
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Xôi ngũ sắc",
+   "kenh": "linda",
+   "shopee": []
+  },
+  {
+   "dish": "Cháo trai",
+   "kenh": "linda",
+   "shopee": [
+    {
+     "name": "Chảo gang đúc",
+     "link": "https://s.shopee.vn/5VXMWtsgWD"
+    }
+   ]
+  },
+  {
+   "dish": "Lòng lợn luộc chấm mắm",
+   "kenh": "linda",
+   "shopee": [
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Bánh chưng",
+   "kenh": "linda",
+   "title": "Bánh chưng mini",
+   "shopee": []
+  },
+  {
+   "dish": "Nộm hoa chuối",
+   "kenh": "linda",
+   "shopee": [
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Bún đậu mắm tôm",
+   "kenh": "linda",
+   "shopee": [
+    {
+     "name": "Chảo gang đúc",
+     "link": "https://s.shopee.vn/5VXMWtsgWD"
+    }
+   ]
+  },
+  {
+   "dish": "Bánh bột lọc",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Bánh chuối hấp",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Bánh cuốn nóng",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Bắp xào bơ",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Bò lúc lắc khoai tây",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Chè đậu đỏ",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Gỏi đu đủ",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Hủ tiếu xào",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Khoai lang kén",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Mực xào chua ngọt",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Nem nướng Nha Trang",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Sò điệp nướng mỡ hành",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Cơm sườn xào chua ngọt",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Cơm trứng chiên thịt",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Khoai tây bơ tỏi",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Mì Quảng",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Hủ tiếu Nam Vang",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Bánh khọt",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Bánh bèo",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Bún bò Huế",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Bún cá",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Gỏi cuốn",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Chả giò",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Cơm chiên trứng",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Chè chuối nướng",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Chè bắp",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Xôi xoài",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Rau muống xào tỏi",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Tôm rim",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Canh bí đỏ",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Đậu hũ sốt cà chua",
+   "kenh": "meoga",
+   "shopee": []
+  },
+  {
+   "dish": "Bánh mì ốp la",
+   "kenh": "meoga",
+   "shopee": []
+  }
+ ]
+}

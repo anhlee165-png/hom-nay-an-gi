@@ -179,6 +179,14 @@ def build():
         open(os.path.join(ROOT, cid, "index.html"), "w", encoding="utf-8").write(
             page(title, desc, path, body, crumbs([("Hôm nay ăn gì", "/"), (city, path)])))
         urls.insert(1, (path, "0.9")); made.append(path)
+    # trang món có video Linda / mèo gà (seo/mon_video.json), phòng IT thêm 02/12
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("build_mon", os.path.join(ROOT, "seo", "build_mon.py"))
+        bm = importlib.util.module_from_spec(spec); spec.loader.exec_module(bm)
+        urls += bm.build(d, page, crumbs, shop_card)
+    except Exception as ex:  # lỗi trang món không được làm hỏng trang thành phố
+        print("LỖI build_mon:", ex)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
