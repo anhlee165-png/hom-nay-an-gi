@@ -60,6 +60,9 @@ ul.dish li{background:#fff;border:1px solid var(--line);border-radius:12px;paddi
 footer{color:var(--mute);font-size:13px;margin:32px 0 16px}
 @media(max-width:420px){ul.dish{grid-template-columns:1fr}.shop img{width:72px;height:48px}}"""
 
+# Đếm lượt vào + lượt bấm đặt món (không cookie, không dữ liệu cá nhân), đọc ở /so-lieu/.
+TRACK = """<script>(function(){try{var N="https://abacus.jasoncameron.dev/hit/homnayangi-xyz/",d=new Date(Date.now()+7*36e5).toISOString().slice(0,10).replace(/-/g,""),h=function(k){try{fetch(N+k,{keepalive:true}).catch(function(){})}catch(e){}};var S=window.sessionStorage,f=document.referrer||"",r=(new URLSearchParams(location.search).get("ref")||"").toLowerCase().replace(/[^a-z0-9]/g,"").slice(0,12);if(!r)r=/google\\./.test(f)?"google":/bing\\./.test(f)?"bing":/facebook|fb\\.|messenger/.test(f)?"fb":/youtube|youtu\\.be/.test(f)?"yt":/zalo/.test(f)?"zalo":/tiktok/.test(f)?"tt":/homnayangi/.test(f)?"":f?"khac":"thang";var v=0;try{v=S.getItem("hv")}catch(e){}if(!v){try{S.setItem("hv",1)}catch(e){}h("v-"+d);if(r)h("r-"+r+"-"+d)}h("p-"+d);document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a[href*='shopee.vn']");if(a)h((/s\\.shopee/.test(a.href)?"m-":"c-")+d)},true)}catch(e){}})();</script>"""
+
 def page(title, desc, path, body, jsonld):
     url = SITE + path
     return f"""<!DOCTYPE html>
@@ -85,7 +88,7 @@ def page(title, desc, path, body, jsonld):
 <body><div class="wrap">
 {body}
 <footer>Hôm nay ăn gì? · <a href="/">homnayangi.xyz</a> · Một sản phẩm của AL Group. Một số liên kết quán là liên kết tiếp thị liên kết, bạn đặt món giá vẫn như bình thường.</footer>
-</div></body></html>
+</div>{TRACK}</body></html>
 """
 
 def crumbs(items):
@@ -102,12 +105,33 @@ def shop_card(p, dish_hint=None):
             f'<p>{e(addr)}</p><p>Có: {e(tags)}</p>'
             f'<a class="btn" href="{e(link)}" rel="sponsored nofollow noopener" target="_blank">Xem menu & đặt trên ShopeeFood →</a></div></div>')
 
+def trang_chu(hubs):
+    """Ghi khối liên kết thành phố vào index.html (giữa 2 dấu SEO-LINKS) để Google lần ra trang con.
+    Khối thu gọn mặc định, không phải dãy link chân trang."""
+    p = os.path.join(ROOT, "index.html")
+    s = open(p, encoding="utf-8").read()
+    a, b = "<!--SEO-LINKS-->", "<!--/SEO-LINKS-->"
+    if a not in s:
+        return
+    hubs = sorted(hubs, key=lambda h: -h[2])
+    li = "".join(f'<a href="/{cid}/">{e(n)}</a>' for cid, n, _ in hubs)
+    blk = (f'{a}<details class="seo-dir"><summary>📍 Quán ngon theo thành phố · {len(hubs)} nơi</summary>'
+           f'<div class="seo-ls">{li}<a href="/mon/">🎬 Món trong video</a></div></details>'
+           f'<script>window.SEO_CITIES={json.dumps([h[0] for h in hubs])}</script>{b}')
+    s = s[:s.index(a)] + blk + s[s.index(b) + len(b):]
+    open(p, "w", encoding="utf-8").write(s)
+
+
 def build():
     d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
     partners = [p for p in vis(d["partners"]) if p.get("links")]
     today = datetime.date.today().isoformat()
     urls = [("/", "1.0")]
     made = []
+    hubs = []
+    import importlib.util as _iu
+    _sp = _iu.spec_from_file_location("build_quan", os.path.join(ROOT, "seo", "build_quan.py"))
+    bq = _iu.module_from_spec(_sp); _sp.loader.exec_module(bq)
     for c in d["cities"]:
         cp = [p for p in partners if (p.get("cityId") or "ha-noi") == c["id"]]
         if len(cp) < MIN_PARTNERS:
@@ -165,6 +189,24 @@ def build():
             open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(page(title, desc, path, body, ld))
             urls.append((path, "0.8")); made.append(path)
             meal_links.append((slug, q, short, len(dishes), len(rows)))
+        # bỏ link "Bữa khác" trỏ tới bữa không đủ quán để làm trang (tránh link 404)
+        built = {m[0] for m in meal_links}
+        for m in meal_links:
+            fp = os.path.join(ROOT, cid, m[0], "index.html")
+            t = open(fp, encoding="utf-8").read()
+            t2 = re.sub(r'<li><a href="/%s/([a-z-]+)/">[^<]*</a></li>' % re.escape(cid),
+                        lambda mm: mm.group(0) if mm.group(1) in built else "", t)
+            if t2 != t:
+                open(fp, "w", encoding="utf-8").write(t2)
+        # trang quán theo món (seo/build_quan.py)
+        quan = []
+        try:
+            quan = bq.build_city(c, cp, page, crumbs, ROOT, {m[1] for m in MEALS})
+            for qp, _, _ in quan:
+                urls.append((qp, "0.7")); made.append(qp)
+        except Exception as ex:
+            print("LỖI build_quan", cid, ex)
+        hubs.append((cid, city, len(cp)))
         # trang thành phố
         path = f"/{cid}/"
         title = f"Hôm nay ăn gì ở {city}? Chọn món sáng, trưa, tối, đêm + {len(cp)} quán giao tận nơi"
@@ -175,7 +217,9 @@ def build():
 <h1>Hôm nay ăn gì ở {e(city)}?</h1>
 <p class="lead">Chọn bữa bên dưới để xem món hợp giờ và quán ở {e(city)} đang giao. Hoặc mở thẳng trò xóc quẻ để trời chọn giúp.</p>
 <a class="cta" href="/?city={cid}&amp;ref=seo">🎲 Xóc quẻ chọn món ở {e(city)}<small>miễn phí, không cần cài app</small></a>
-{li}"""
+{li}""" + (f"""
+<h2>Quán theo món ở {e(city)}</h2>
+<ul class="links">{"".join(f'<li><a href="{qp}">Quán {e(t)} ({n})</a></li>' for qp, t, n in quan)}</ul>""" if quan else "")
         open(os.path.join(ROOT, cid, "index.html"), "w", encoding="utf-8").write(
             page(title, desc, path, body, crumbs([("Hôm nay ăn gì", "/"), (city, path)])))
         urls.insert(1, (path, "0.9")); made.append(path)
@@ -190,7 +234,8 @@ def build():
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
-    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /admin/\n\nSitemap: {SITE}/sitemap.xml\n")
+    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /so-lieu/\n\nSitemap: {SITE}/sitemap.xml\n")
+    trang_chu(hubs)
     print(len(made), "trang:"); print("\n".join(made))
 
 if __name__ == "__main__":
