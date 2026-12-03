@@ -1,0 +1,36 @@
+# Kiểm link hỏng hằng tuần (thứ Hai 9:00 giờ VN). Chỉ đọc và báo cáo, không sửa dữ liệu.
+# Có link hỏng thì mở (hoặc cập nhật) issue "Báo cáo link hỏng" trong repo.
+name: Kiểm link hỏng
+
+on:
+  schedule:
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  kiem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kiểm
+        id: kiem
+        run: python3 tools/kiem_link.py | tee bao-cao.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Ghi issue nếu có link hỏng
+        if: steps.kiem.outputs.hong != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          N=$(gh api "repos/${{ github.repository }}/issues?state=open&per_page=100" --jq '.[] | select(.title=="Báo cáo link hỏng") | .number' | head -1)
+          if [ -n "$N" ]; then
+            gh api -X POST "repos/${{ github.repository }}/issues/$N/comments" -F body=@bao-cao.md >/dev/null
+          else
+            gh api -X POST "repos/${{ github.repository }}/issues" -f title="Báo cáo link hỏng" -F body=@bao-cao.md >/dev/null
+          fi

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Số liệu homnayangi</title>
+<style>body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff8f1;color:#1e1b18}.w{max-width:760px;margin:0 auto;padding:16px}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:14px}th,td{padding:8px;border-bottom:1px solid #f0e3d6;text-align:right}th:first-child,td:first-child{text-align:left}
+th{background:#ff5a36;color:#fff;font-weight:700}tfoot td{font-weight:700}.m{color:#7a6f66;font-size:13px}h2{font-size:18px;margin:24px 0 8px}</style></head>
+<body><div class="w"><h1>Số liệu homnayangi.xyz</h1>
+<p class="m">Đếm từ 03/12/2026, không cookie, không dữ liệu cá nhân. Lượt vào = phiên trình duyệt. Bấm ShopeeFood = bấm nút đặt quán. Bấm Shopee = bấm đồ dùng trên trang món. Đơn và hoa hồng thật xem ở Shopee Tiếp thị liên kết.</p>
+<table id="t"><thead><tr><th>Ngày</th><th>Lượt vào</th><th>Lượt xem trang</th><th>Bấm ShopeeFood</th><th>Bấm Shopee</th></tr></thead><tbody></tbody><tfoot></tfoot></table>
+<h2>Nguồn khách (14 ngày)</h2><table id="r"><thead><tr><th>Nguồn</th><th>Lượt vào</th></tr></thead><tbody></tbody></table>
+<p class="m">thang = gõ thẳng/mở từ app chat; seo = từ trang thành phố; linda, meoga = link trong video; google, bing, fb, yt, zalo, tt = tự nhận từ trang dẫn.</p></div>
+<script>
+const N="https://abacus.jasoncameron.dev/get/homnayangi-xyz/";
+const g=k=>fetch(N+k).then(r=>r.ok?r.json():{value:0}).then(j=>j.value||0).catch(()=>0);
+const days=[...Array(14)].map((_,i)=>new Date(Date.now()+7*36e5-i*864e5).toISOString().slice(0,10).replace(/-/g,""));
+const REF=["thang","seo","google","bing","fb","yt","zalo","tt","linda","meoga","nhom","khac"];
+(async()=>{const tb=document.querySelector("#t tbody"),S=[0,0,0,0];
+for(const d of days){const v=await Promise.all(["v-","p-","c-","m-"].map(k=>g(k+d)));v.forEach((x,i)=>S[i]+=x);
+tb.insertAdjacentHTML("beforeend",`<tr><td>${d.slice(6)}/${d.slice(4,6)}</td>${v.map(x=>`<td>${x}</td>`).join("")}</tr>`)}
+document.querySelector("#t tfoot").innerHTML=`<tr><td>14 ngày</td>${S.map(x=>`<td>${x}</td>`).join("")}</tr>`;
+const rb=document.querySelector("#r tbody");const RS=await Promise.all(REF.map(r=>Promise.all(days.map(d=>g(`r-${r}-${d}`))).then(a=>a.reduce((x,y)=>x+y,0))));REF.forEach((r,i)=>{if(RS[i])rb.insertAdjacentHTML("beforeend",`<tr><td>${r}</td><td>${RS[i]}</td></tr>`)});
+if(!rb.children.length)rb.innerHTML='<tr><td colspan="2">Chưa có lượt vào nào.</td></tr>'})();
+</script></body></html>
