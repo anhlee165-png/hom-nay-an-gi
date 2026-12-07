@@ -1697,6 +1697,12 @@
     "price": 40,
     "cat": "vat",
     "hidden": false
+   },
+   {
+    "name": "Khô heo xé sợi",
+    "price": 45,
+    "cat": "vat",
+    "hidden": false
    }
   ],
   "uong": [
