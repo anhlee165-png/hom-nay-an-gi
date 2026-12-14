@@ -326,6 +326,26 @@
    "dish": "Khô heo xé sợi",
    "kenh": "meoga",
    "shopee": []
+  },
+  {
+   "dish": "Cá kho tộ",
+   "kenh": "meoga",
+   "shopee": [
+    {
+     "name": "Nồi đất kho nắp kính",
+     "link": "https://s.shopee.vn/8KrSC5jXEn"
+    }
+   ]
+  },
+  {
+   "dish": "Bánh xèo",
+   "kenh": "meoga",
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
   }
  ]
 }
