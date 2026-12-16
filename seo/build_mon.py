@@ -81,9 +81,9 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         shop_items = m.get("shopee") or []
         mua = ""
         if shop_items:
-            li = "".join(f'<li><a href="{e(s["link"])}" rel="sponsored nofollow noopener" target="_blank">{e(s["name"])}</a></li>'
+            li = "".join(f'<li><a href="{e(s["link"])}" rel="sponsored nofollow noopener" target="_blank">{e(s["name"])}</a> <small>(link tiếp thị liên kết)</small></li>'
                          for s in shop_items)
-            mua = (f'<h2>Đồ dùng, nguyên liệu trong video</h2><ul class="links">{li}</ul>'
+            mua = (f'<h2>Mua đồ dùng, nguyên liệu trong video</h2><ul class="links">{li}</ul>'
                    f'<p style="font-size:13px;color:var(--mute)">Đây là liên kết tiếp thị liên kết Shopee: bạn mua giá vẫn như bình thường, '
                    f'homnayangi nhận một phần hoa hồng nhỏ để duy trì trang.</p>')
         shops, shown = "", 0
