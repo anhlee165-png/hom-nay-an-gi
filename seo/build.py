@@ -87,7 +87,7 @@ def page(title, desc, path, body, jsonld):
 </head>
 <body><div class="wrap">
 {body}
-<footer>Hôm nay ăn gì? · <a href="/">homnayangi.xyz</a> · Một sản phẩm của AL Group. Một số liên kết quán là liên kết tiếp thị liên kết, bạn đặt món giá vẫn như bình thường.</footer>
+<footer>Hôm nay ăn gì? · <a href="/">homnayangi.xyz</a> · Một sản phẩm của AL Group. Một số liên kết là liên kết tiếp thị liên kết, bạn mua giá vẫn như bình thường. · <a href="/do-bep/">Đồ bếp đáng mua</a><br>© 2026 AL Group · <a href="https://algroupholding.com">algroupholding.com</a> · Liên hệ hỗ trợ: hotro.algroupholding@gmail.com</footer>
 </div>{TRACK}</body></html>
 """
 
@@ -218,6 +218,13 @@ def build():
         urls += bm.build(d, page, crumbs, shop_card)
     except Exception as ex:  # lỗi trang món không được làm hỏng trang thành phố
         print("LỖI build_mon:", ex)
+    # trang đồ bếp đáng mua (seo/do_bep.json, link Shopee aff), thêm 17/12
+    try:
+        spec = importlib.util.spec_from_file_location("build_do_bep", os.path.join(ROOT, "seo", "build_do_bep.py"))
+        bd = importlib.util.module_from_spec(spec); spec.loader.exec_module(bd)
+        urls += bd.build(page, crumbs)
+    except Exception as ex:
+        print("LỖI build_do_bep:", ex)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
