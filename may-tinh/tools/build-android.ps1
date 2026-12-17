@@ -8,7 +8,9 @@ $KEYS = 'E:\Claude-QC\may-tinh-build\keys'; $OUT = 'E:\Claude-QC\may-tinh-build\
 New-Item -ItemType Directory -Force $KEYS, $OUT | Out-Null
 $KS = "$KEYS\maytinh-upload.p12"; $PF = "$KEYS\MAT-KHAU-KEY.txt"
 if (-not (Test-Path $KS)) {
-  $pw = -join ((48..57 + 97..122) | Get-Random -Count 24 | ForEach-Object { [char]$_ }); Set-Content -NoNewline $PF $pw
+  if (Test-Path $PF) { throw "Có $PF nhưng không có khoá – kiểm tra lại thư mục keys" }
+  $pw = -join ((48..57 + 97..122) | Get-Random -Count 24 | ForEach-Object { [char]$_ }); [IO.File]::WriteAllText($PF, $pw)
+  if (-not (Test-Path $PF)) { throw "Không ghi được $PF" }
   keytool -genkeypair -storetype PKCS12 -keystore $KS -alias maytinh-upload -keyalg RSA -keysize 2048 -validity 10000 -storepass $pw -keypass $pw -dname "CN=AL Group, O=AL Group, L=Ho Chi Minh, C=VN"
 }
 $pw = (Get-Content -Raw $PF).Trim()
@@ -20,10 +22,11 @@ Add-Content android\app\build.gradle @"
 android {
   signingConfigs { alupload { storeFile file("$ksPath"); storeType "pkcs12"; storePassword "$pw"; keyAlias "maytinh-upload"; keyPassword "$pw" } }
   buildTypes { release { signingConfig signingConfigs.alupload } }
+  defaultConfig { externalNativeBuild { cmake { arguments "-DCMAKE_OBJECT_PATH_MAX=240" } } }
 }
 "@
-Set-Content android\local.properties ("sdk.dir=" + ($env:ANDROID_HOME -replace '\\', '/'))
-(Get-Content android\gradle.properties) -notmatch '^reactNativeArchitectures=' | Set-Content android\gradle.properties
+[IO.File]::WriteAllText("$PWD\android\local.properties", "sdk.dir=" + ($env:ANDROID_HOME -replace '\\', '/'))
+$gp = (Get-Content android\gradle.properties) -notmatch '^reactNativeArchitectures='; [IO.File]::WriteAllLines("$PWD\android\gradle.properties", $gp)
 Add-Content android\gradle.properties "`nreactNativeArchitectures=arm64-v8a,armeabi-v7a"
 $app = Get-Content app.json -Raw | ConvertFrom-Json; $v = $app.expo.version; $vc = $app.expo.android.versionCode
 Push-Location android; .\gradlew.bat --no-daemon bundleRelease assembleRelease; Pop-Location
