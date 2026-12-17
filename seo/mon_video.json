@@ -114,7 +114,16 @@
   {
    "dish": "Xôi ngũ sắc",
    "kenh": "linda",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bột lá cẩm tím nấu xôi",
+     "link": "https://s.shopee.vn/8fUlB6LhlQ"
+    },
+    {
+     "name": "Nếp cái hoa vàng",
+     "link": "https://s.shopee.vn/3qPVQL4yX8"
+    }
+   ]
   },
   {
    "dish": "Cháo trai",
@@ -140,7 +149,16 @@
    "dish": "Bánh chưng",
    "kenh": "linda",
    "title": "Bánh chưng mini",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Khuôn gói bánh chưng vuông",
+     "link": "https://s.shopee.vn/8poBNQuYGR"
+    },
+    {
+     "name": "Nếp cái hoa vàng",
+     "link": "https://s.shopee.vn/3qPVQL4yX8"
+    }
+   ]
   },
   {
    "dish": "Nộm hoa chuối",
@@ -165,167 +183,448 @@
   {
    "dish": "Bánh bột lọc",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bột năng làm bánh bột lọc",
+     "link": "https://s.shopee.vn/1BOkFLzgZJ"
+    },
+    {
+     "name": "Xửng hấp inox",
+     "link": "https://s.shopee.vn/9AR1mA6g9D"
+    }
+   ]
   },
   {
    "dish": "Bánh chuối hấp",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    },
+    {
+     "name": "Xửng hấp inox",
+     "link": "https://s.shopee.vn/9AR1mA6g9D"
+    }
+   ]
   },
   {
    "dish": "Bánh cuốn nóng",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bột lọc làm bánh cuốn, bánh giò",
+     "link": "https://s.shopee.vn/80F4NvE5sP"
+    },
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
   },
   {
    "dish": "Bắp xào bơ",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bơ lạt",
+     "link": "https://s.shopee.vn/5LEJD1f5XR"
+    },
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
   },
   {
    "dish": "Bò lúc lắc khoai tây",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chảo gang đúc",
+     "link": "https://s.shopee.vn/5VXMWtsgWD"
+    },
+    {
+     "name": "Bơ lạt",
+     "link": "https://s.shopee.vn/5LEJD1f5XR"
+    }
+   ]
   },
   {
    "dish": "Chè đậu đỏ",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Đậu đỏ hạt nhỏ nấu chè",
+     "link": "https://s.shopee.vn/5fr9be0iBz"
+    },
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    }
+   ]
   },
   {
    "dish": "Gỏi đu đủ",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Dao bào sợi đu đủ, cà rốt",
+     "link": "https://s.shopee.vn/6fjgnUJagT"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   },
   {
    "dish": "Hủ tiếu xào",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Hủ tiếu khô Sa Đéc",
+     "link": "https://s.shopee.vn/7AfxOPdCkk"
+    },
+    {
+     "name": "Chảo gang đúc",
+     "link": "https://s.shopee.vn/5VXMWtsgWD"
+    }
+   ]
   },
   {
    "dish": "Khoai lang kén",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
   },
   {
    "dish": "Mực xào chua ngọt",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   },
   {
    "dish": "Nem nướng Nha Trang",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bánh tráng cuốn (bánh đa nem)",
+     "link": "https://s.shopee.vn/3g65DzCFiE"
+    },
+    {
+     "name": "Bếp nướng than hoa gấp gọn",
+     "link": "https://s.shopee.vn/2Vu7pqXfqu"
+    }
+   ]
   },
   {
    "dish": "Sò điệp nướng mỡ hành",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bếp nướng than hoa gấp gọn",
+     "link": "https://s.shopee.vn/2Vu7pqXfqu"
+    }
+   ]
   },
   {
    "dish": "Cơm sườn xào chua ngọt",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   },
   {
    "dish": "Cơm trứng chiên thịt",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   },
   {
    "dish": "Khoai tây bơ tỏi",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bơ lạt",
+     "link": "https://s.shopee.vn/5LEJD1f5XR"
+    },
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
   },
   {
    "dish": "Mì Quảng",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Mì Quảng khô",
+     "link": "https://s.shopee.vn/AAJYxwQ4dO"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   },
   {
    "dish": "Hủ tiếu Nam Vang",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Hủ tiếu khô Sa Đéc",
+     "link": "https://s.shopee.vn/7AfxOPdCkk"
+    },
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    }
+   ]
   },
   {
    "dish": "Bánh khọt",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Khuôn bánh khọt 12 lỗ chống dính",
+     "link": "https://s.shopee.vn/2BHHRFD9vy"
+    },
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    }
+   ]
   },
   {
    "dish": "Bánh bèo",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chén sứ nhỏ hấp bánh bèo",
+     "link": "https://s.shopee.vn/5Aut0lfbw8"
+    },
+    {
+     "name": "Xửng hấp inox",
+     "link": "https://s.shopee.vn/9AR1mA6g9D"
+    }
+   ]
   },
   {
    "dish": "Bún bò Huế",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Mắm ruốc Huế",
+     "link": "https://s.shopee.vn/AUwPMZgCqa"
+    },
+    {
+     "name": "Bún gạo khô",
+     "link": "https://s.shopee.vn/115K37dx37"
+    }
+   ]
   },
   {
    "dish": "Bún cá",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bún gạo khô",
+     "link": "https://s.shopee.vn/115K37dx37"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   },
   {
    "dish": "Gỏi cuốn",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bánh tráng cuốn (bánh đa nem)",
+     "link": "https://s.shopee.vn/3g65DzCFiE"
+    },
+    {
+     "name": "Bún gạo khô",
+     "link": "https://s.shopee.vn/115K37dx37"
+    }
+   ]
   },
   {
    "dish": "Chả giò",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Bánh tráng rế cuốn chả giò",
+     "link": "https://s.shopee.vn/20xrExvf60"
+    },
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
   },
   {
    "dish": "Cơm chiên trứng",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   },
   {
    "dish": "Chè chuối nướng",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    },
+    {
+     "name": "Bếp nướng than hoa gấp gọn",
+     "link": "https://s.shopee.vn/2Vu7pqXfqu"
+    }
+   ]
   },
   {
    "dish": "Chè bắp",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    }
+   ]
   },
   {
    "dish": "Xôi xoài",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Nếp cái hoa vàng",
+     "link": "https://s.shopee.vn/3qPVQL4yX8"
+    },
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    }
+   ]
   },
   {
    "dish": "Rau muống xào tỏi",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chảo gang đúc",
+     "link": "https://s.shopee.vn/5VXMWtsgWD"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   },
   {
    "dish": "Tôm rim",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    },
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
   },
   {
    "dish": "Canh bí đỏ",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    }
+   ]
   },
   {
    "dish": "Đậu hũ sốt cà chua",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   },
   {
    "dish": "Bánh mì ốp la",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Bơ lạt",
+     "link": "https://s.shopee.vn/5LEJD1f5XR"
+    }
+   ]
   },
   {
    "dish": "Khô heo xé sợi",
    "kenh": "meoga",
-   "shopee": []
+   "shopee": [
+    {
+     "name": "Lá chanh sấy khô",
+     "link": "https://s.shopee.vn/1qeR2gCFok"
+    },
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
   },
   {
    "dish": "Cá kho tộ",
