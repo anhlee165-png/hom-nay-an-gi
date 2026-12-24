@@ -87,7 +87,7 @@ def page(title, desc, path, body, jsonld):
 </head>
 <body><div class="wrap">
 {body}
-<footer>Hôm nay ăn gì? · <a href="/">homnayangi.xyz</a> · Một sản phẩm của AL Group. Một số liên kết là liên kết tiếp thị liên kết, bạn mua giá vẫn như bình thường. · <a href="/do-bep/">Đồ bếp đáng mua</a><br>© 2026 AL Group · <a href="https://algroupholding.com">algroupholding.com</a> · Liên hệ hỗ trợ: hotro.algroupholding@gmail.com</footer>
+<footer>Hôm nay ăn gì? · <a href="/">homnayangi.xyz</a> · Một sản phẩm của AL Group. Một số liên kết là liên kết tiếp thị liên kết, bạn mua giá vẫn như bình thường. · <a href="/do-bep/">Đồ bếp đáng mua</a> · <a href="/tet/">Món Tết 2027</a><br>© 2026 AL Group · <a href="https://algroupholding.com">algroupholding.com</a> · Liên hệ hỗ trợ: hotro.algroupholding@gmail.com</footer>
 </div>{TRACK}</body></html>
 """
 
@@ -116,7 +116,7 @@ def trang_chu(hubs):
     hubs = sorted(hubs, key=lambda h: -h[2])
     li = "".join(f'<a href="/{cid}/">{e(n)}</a>' for cid, n, _ in hubs)
     blk = (f'{a}<details class="seo-dir"><summary>📍 Quán ngon theo thành phố · {len(hubs)} nơi</summary>'
-           f'<div class="seo-ls">{li}<a href="/mon/">🎬 Món trong video</a></div></details>'
+           f'<div class="seo-ls">{li}<a href="/mon/">🎬 Món trong video</a><a href="/tet/">🧧 Món Tết 2027</a></div></details>'
            f'<script>window.SEO_CITIES={json.dumps([h[0] for h in hubs])}</script>{b}')
     s = s[:s.index(a)] + blk + s[s.index(b) + len(b):]
     open(p, "w", encoding="utf-8").write(s)
@@ -225,6 +225,13 @@ def build():
         urls += bd.build(page, crumbs)
     except Exception as ex:
         print("LỖI build_do_bep:", ex)
+    # trang món Tết + lịch mua sắm (seo/build_tet.py), thêm 24/12
+    try:
+        spec = importlib.util.spec_from_file_location("build_tet", os.path.join(ROOT, "seo", "build_tet.py"))
+        bt = importlib.util.module_from_spec(spec); spec.loader.exec_module(bt)
+        urls += bt.build(page, crumbs)
+    except Exception as ex:
+        print("LỖI build_tet:", ex)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
