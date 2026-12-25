@@ -11,7 +11,7 @@ import json, os, unicodedata, re, html, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KENH = {
     "linda": ("Linda Làm Dâu Việt", "https://www.youtube.com/@lindalamdauviet"),
-    "meoga": ("Cat & Rooster Kitchen", None),
+    "meoga": ("Cat & Rooster Kitchen", "https://www.youtube.com/channel/UCs0OvZV31W3AoVdltrebsjg"),
 }
 MAX_SHOPS = 30
 
@@ -59,7 +59,7 @@ def cong_thuc(ten, ct):
             f'<div class="card"><h3 style="margin:0 0 8px">Các bước</h3><ol style="margin:0;padding-left:22px">{buoc}</ol></div>')
 
 
-def ld_cong_thuc(ten, path, desc, ct, vid, anh=None):
+def ld_cong_thuc(ten, path, desc, ct, vid, anh=None, ngay=None, dai=None):
     r = {"@context": "https://schema.org", "@type": "Recipe", "name": ten, "description": desc,
          "url": "https://homnayangi.xyz" + path, "author": {"@type": "Organization", "name": "Hôm nay ăn gì"},
          "totalTime": f"PT{ct['phut']}M", "recipeCuisine": "Việt Nam",
@@ -70,6 +70,10 @@ def ld_cong_thuc(ten, path, desc, ct, vid, anh=None):
         r["image"] = ["https://homnayangi.xyz" + anh]
     elif vid:
         r["image"] = [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"]
+    if vid and ngay:  # chỉ khai video khi biết ngày đăng thật (Google bắt buộc uploadDate)
+        r["video"] = {"@type": "VideoObject", "name": f"Cách làm {lc(ten)}", "description": desc,
+                      "thumbnailUrl": [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"], "uploadDate": ngay,
+                      "embedUrl": f"https://www.youtube.com/embed/{vid}", **({"duration": dai} if dai else {})}
     return r
 
 
@@ -163,7 +167,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
                 f"{title_name}: {len(ps)} quán giao tận nơi trên ShopeeFood và đồ dùng để tự nấu tại nhà.")
         ld = [crumbs([("Hôm nay ăn gì", "/"), ("Món trong video", "/mon/"), (title_name, path)])]
         if ct:
-            ld.append(ld_cong_thuc(title_name, path, desc, ct, vid, anh))
+            ld.append(ld_cong_thuc(title_name, path, desc, ct, vid, anh, m.get("video_ngay"), m.get("video_dai")))
         out = os.path.join(ROOT, "mon", slug)
         os.makedirs(out, exist_ok=True)
         open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(
