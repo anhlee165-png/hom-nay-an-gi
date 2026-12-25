@@ -55,7 +55,14 @@ def ghi(page, crumbs, path, ten, title, desc, body, them=None):
     os.makedirs(d, exist_ok=True)
     nav = f'<nav class="crumb"><a href="/">Hôm nay ăn gì</a> › <a href="/tet/">Món Tết 2027</a> › {e(ten)}</nav>\n'
     ld = [crumbs([("Hôm nay ăn gì", "/"), ("Món Tết 2027", "/tet/"), (ten, path)])] + (them or [])
-    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page(title, desc, path, nav + body, ld))
+    anh = f"/tet/anh/{path.strip('/').split('/')[-1]}.jpg"  # thẻ tóm tắt để lưu/chia sẻ (tạo bằng seo/the_tet.py)
+    if os.path.exists(ROOT + anh):
+        body += (f'<h2>Lưu hình này vào điện thoại</h2><p><a href="{anh}"><img src="{anh}" alt="{e(ten)}: thẻ tóm tắt" width="1080" height="1350" '
+                 f'loading="lazy" style="width:100%;height:auto;border-radius:12px"></a></p>')
+    t = page(title, desc, path, nav + body, ld)
+    if os.path.exists(ROOT + anh):
+        t = t.replace("https://homnayangi.xyz/web.png", "https://homnayangi.xyz" + anh)
+    open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(t)
 
 def build(page, crumbs):
     h = json.load(open(os.path.join(ROOT, "seo", "hang_tet.json"), encoding="utf-8"))
