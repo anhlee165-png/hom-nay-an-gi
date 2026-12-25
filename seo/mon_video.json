@@ -1197,6 +1197,80 @@
    "dish": "Sinh tố bơ",
    "kenh": "",
    "shopee": []
+  },
+  {
+   "dish": "Giò xào",
+   "rieng": true,
+   "tet": true,
+   "shopee": [
+    {
+     "name": "Chảo Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Xôi gấc",
+   "rieng": true,
+   "tet": true,
+   "shopee": [
+    {
+     "name": "Xửng hấp",
+     "link": "https://s.shopee.vn/9AR1mA6g9D"
+    }
+   ]
+  },
+  {
+   "dish": "Canh bóng thả",
+   "rieng": true,
+   "tet": true,
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
+  },
+  {
+   "dish": "Mứt dừa",
+   "rieng": true,
+   "tet": true,
+   "shopee": [
+    {
+     "name": "Chảo Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
+  },
+  {
+   "dish": "Chè kho",
+   "rieng": true,
+   "tet": true,
+   "shopee": [
+    {
+     "name": "Chảo Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
+  },
+  {
+   "dish": "Nộm su hào",
+   "rieng": true,
+   "tet": true,
+   "shopee": [
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
   }
  ]
 }
