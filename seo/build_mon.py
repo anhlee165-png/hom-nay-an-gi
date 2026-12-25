@@ -39,6 +39,38 @@ def yt_id(u):
     return m.group(1) if m else None
 
 
+def thoi_gian(p):
+    return f"{p} phút" if p < 60 else f"{p // 60} giờ" + (f" {p % 60} phút" if p % 60 else "")
+
+
+def cong_thuc(ten, ct):
+    """Khối công thức: nguyên liệu + từng bước (seo/cong_thuc.json, cùng dữ liệu với app Hôm nay ăn gì)."""
+    nhom = {"t": "Chính", "r": "Rau, đồ thơm", "v": "Gia vị"}
+    nl = ""
+    for k, nhan in nhom.items():
+        xs = [x for x in ct["nl"] if x[2] == k]
+        if xs:
+            nl += f"<p style=\"margin:10px 0 4px\"><b>{nhan}</b></p><ul style=\"margin:0;padding-left:20px\">" + \
+                  "".join(f"<li>{e(a)}: {e(b)}</li>" for a, b, _ in xs) + "</ul>"
+    buoc = "".join(f'<li id="buoc-{i}" style="margin:0 0 10px">{e(b)}</li>' for i, b in enumerate(ct["buoc"], 1))
+    return (f'<h2 id="cong-thuc">Cách làm {e(lc(ten))}</h2>'
+            f'<p style="color:var(--mute)">Khoảng {thoi_gian(ct["phut"])} · Độ khó: {e(ct["kho"].lower())} · Món {e(ct["vung"])}</p>'
+            f'<div class="card"><h3 style="margin:0">Nguyên liệu</h3>{nl}</div>'
+            f'<div class="card"><h3 style="margin:0 0 8px">Các bước</h3><ol style="margin:0;padding-left:22px">{buoc}</ol></div>')
+
+
+def ld_cong_thuc(ten, path, desc, ct, vid):
+    r = {"@context": "https://schema.org", "@type": "Recipe", "name": ten, "description": desc,
+         "url": "https://homnayangi.xyz" + path, "author": {"@type": "Organization", "name": "Hôm nay ăn gì"},
+         "totalTime": f"PT{ct['phut']}M", "recipeCuisine": "Việt Nam",
+         "recipeIngredient": [f"{a}: {b}" for a, b, _ in ct["nl"]],
+         "recipeInstructions": [{"@type": "HowToStep", "position": i, "text": b,
+                                 "url": f"https://homnayangi.xyz{path}#buoc-{i}"} for i, b in enumerate(ct["buoc"], 1)]}
+    if vid:
+        r["image"] = [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"]
+    return r
+
+
 def build(d=None, page=None, crumbs=None, shop_card=None):
     """d = data.json đã đọc; page/crumbs/shop_card = hàm dựng của build.py (dùng chung giao diện)."""
     if page is None:  # chạy riêng
@@ -49,6 +81,8 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
     if d is None:
         d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
     cfg = json.load(open(os.path.join(ROOT, "seo", "mon_video.json"), encoding="utf-8"))
+    ct_all = json.load(open(os.path.join(ROOT, "seo", "cong_thuc.json"), encoding="utf-8"))
+    ten_trang = {m["dish"]: (m.get("title") or m["dish"]) for m in cfg["mon"]}
     partners = [p for p in d["partners"] if not p.get("hidden") and p.get("links")]
     cities = {c["id"]: c["name"] for c in d["cities"]}
     known = {}
@@ -83,7 +117,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         if shop_items:
             li = "".join(f'<li><a href="{e(s["link"])}" rel="sponsored nofollow noopener" target="_blank">{e(s["name"])}</a> <small>(link tiếp thị liên kết)</small></li>'
                          for s in shop_items)
-            mua = (f'<h2>Mua đồ dùng, nguyên liệu trong video</h2><ul class="links">{li}</ul>'
+            mua = (f'<h2>Mua đồ dùng, nguyên liệu</h2><ul class="links">{li}</ul>'
                    f'<p style="font-size:13px;color:var(--mute)">Đây là liên kết tiếp thị liên kết Shopee: bạn mua giá vẫn như bình thường, '
                    f'homnayangi nhận một phần hoa hồng nhỏ để duy trì trang.</p>')
         shops, shown = "", 0
@@ -96,24 +130,38 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         if not shops:
             shops = '<p class="lead">Máy đang tìm thêm quán bán món này. Mở bản đầy đủ để tìm quán gần bạn trên bản đồ.</p>'
         price = f"khoảng {dish['price']}k một suất" if dish.get("price") else ""
-        intro = (f"{title_name} trong video của kênh {kname}." if kname else f"{title_name}.") + \
+        intro = (f"{title_name} trong video của kênh {kname}." if kname and vid else f"Công thức {lc(title_name)} nấu tại nhà.") + \
                 (f" Ăn ngoài quán thì {price}." if price else "") + \
                 f" Trang này gom {len(ps)} quán giao {lc(name)} ở {len(by_city)} thành phố, kèm đồ dùng để tự nấu ở nhà."
         kenh_link = f' · <a href="{e(kurl)}" target="_blank" rel="noopener">Xem thêm video {e(kname)}</a>' if kurl else ""
+        ct = ct_all.get(name)
+        ctb = cong_thuc(title_name, ct) if ct else ""
+        lien = ""
+        if ct:  # món gần giống: cùng bữa, chung nhiều nguyên liệu nhất
+            toi = {x[0] for x in ct["nl"]}
+            gan = sorted((k for k in ct_all if k != name and k in ten_trang and set(ct_all[k]["bua"]) & set(ct["bua"])),
+                         key=lambda k: (-len(toi & {x[0] for x in ct_all[k]["nl"]}), abs(ct_all[k]["phut"] - ct["phut"]), k))[:5]
+            lien = "<h2>Món khác dễ nấu</h2><ul class=\"links\">" + "".join(
+                f'<li><a href="/mon/{slugify(ten_trang[k])}/">{e(ten_trang[k])}</a> <small>· {thoi_gian(ct_all[k]["phut"])}</small></li>' for k in gan) + "</ul>"
         body = f"""<nav class="crumb"><a href="/">Hôm nay ăn gì</a> › <a href="/mon/">Món trong video</a> › {e(title_name)}</nav>
-<h1>{e(title_name)}: tự nấu hay đặt quán?</h1>
+<h1>{e(title_name)}: cách làm tại nhà và quán giao tận nơi</h1>
 <p class="lead">{e(intro)}{kenh_link}</p>
 {video}
-<a class="cta" href="{e(app)}">🎲 Tìm quán {e(lc(name))} gần bạn<small>miễn phí, không cần cài app</small></a>
+{ctb}
 {mua}
+<a class="cta" href="{e(app)}">🎲 Lười nấu? Tìm quán {e(lc(name))} gần bạn<small>miễn phí, không cần cài app</small></a>
 <h2>Quán giao {e(lc(name))} tận nơi</h2>
-{shops}"""
-        desc = f"{title_name}: video nấu món, {len(ps)} quán giao tận nơi trên ShopeeFood và đồ dùng để tự nấu tại nhà."
+{shops}
+{lien}"""
+        desc = (f"Cách làm {lc(title_name)} khoảng {thoi_gian(ct['phut'])}: {len(ct['nl'])} nguyên liệu, {len(ct['buoc'])} bước. Kèm {len(ps)} quán giao tận nơi trên ShopeeFood." if ct else
+                f"{title_name}: {len(ps)} quán giao tận nơi trên ShopeeFood và đồ dùng để tự nấu tại nhà.")
         ld = [crumbs([("Hôm nay ăn gì", "/"), ("Món trong video", "/mon/"), (title_name, path)])]
+        if ct:
+            ld.append(ld_cong_thuc(title_name, path, desc, ct, vid))
         out = os.path.join(ROOT, "mon", slug)
         os.makedirs(out, exist_ok=True)
         open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(
-            page(f"{title_name}: xem video, đặt quán hoặc tự nấu | Hôm nay ăn gì", desc, path, body, ld))
+            page(f"Cách làm {lc(title_name)} tại nhà, nguyên liệu và từng bước | Hôm nay ăn gì", desc, path, body, ld))
         urls.append((path, "0.7"))
         cards.append((slug, title_name, kname, len(ps)))
     # trang danh sách
@@ -121,7 +169,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
                  f'<p style="margin:4px 0 0;color:var(--mute)">{e(k)} · {n} quán</p></div>' for s, t, k, n in cards)
     body = f"""<nav class="crumb"><a href="/">Hôm nay ăn gì</a> › Món trong video</nav>
 <h1>Món trong video Linda và mèo gà</h1>
-<p class="lead">Xem video nấu, rồi chọn: tự nấu với đồ dùng gợi ý, hoặc đặt quán gần bạn.</p>{li}"""
+<p class="lead">{len(cards)} công thức có nguyên liệu và từng bước. Chọn tự nấu, hoặc đặt quán gần bạn.</p>{li}"""
     os.makedirs(os.path.join(ROOT, "mon"), exist_ok=True)
     open(os.path.join(ROOT, "mon", "index.html"), "w", encoding="utf-8").write(
         page("Món trong video Linda và mèo gà | Hôm nay ăn gì", "Các món trong video Linda Làm Dâu Việt và Cat & Rooster Kitchen: quán giao tận nơi và đồ dùng để tự nấu.",
