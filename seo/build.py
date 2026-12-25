@@ -232,6 +232,13 @@ def build():
         urls += bt.build(page, crumbs)
     except Exception as ex:
         print("LỖI build_tet:", ex)
+    # /tet/sam-tet/ và /tet/mam-co/ (seo/build_tet2.py, seo/hang_tet.json), thêm 25/12
+    try:
+        spec = importlib.util.spec_from_file_location("build_tet2", os.path.join(ROOT, "seo", "build_tet2.py"))
+        b2 = importlib.util.module_from_spec(spec); spec.loader.exec_module(b2)
+        urls += b2.build(page, crumbs)
+    except Exception as ex:
+        print("LỖI build_tet2:", ex)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
