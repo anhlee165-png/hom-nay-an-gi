@@ -50,6 +50,7 @@ def build(page, crumbs):
 {lich}
 <h2>{mons.count('class="card"')} món cho mâm cỗ và đãi khách</h2>
 {mons}
+<p>Còn dưa hành, thịt đông, củ kiệu, xôi gấc? Xem <a href="/mon/mon-tet/">tất cả công thức món Tết</a>.</p>
 <a class="cta" href="/tet/sam-tet/">🛒 Danh sách sắm Tết 2027<small>bánh mứt, đồ khô, trang trí</small></a>
 <p>Chưa biết mâm cỗ gồm món gì? Xem <a href="/tet/mam-co/">mâm cỗ ba miền</a>.</p>
 <h2>Đồ bếp nên có trước Tết</h2>
