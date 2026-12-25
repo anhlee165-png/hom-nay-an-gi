@@ -54,7 +54,7 @@ def cong_thuc(ten, ct):
                   "".join(f"<li>{e(a)}: {e(b)}</li>" for a, b, _ in xs) + "</ul>"
     buoc = "".join(f'<li id="buoc-{i}" style="margin:0 0 10px">{e(b)}</li>' for i, b in enumerate(ct["buoc"], 1))
     return (f'<h2 id="cong-thuc">Cách làm {e(lc(ten))}</h2>'
-            f'<p style="color:var(--mute)">Khoảng {thoi_gian(ct["phut"])} · Độ khó: {e(ct["kho"].lower())} · Món {e(ct["vung"])}</p>'
+            f'<p style="color:var(--mute)">Khoảng {thoi_gian(ct["phut"])} · Độ khó: {e(ct["kho"].lower())} · Món {e(ct["vung"][:1].lower() + ct["vung"][1:] if ct["vung"].startswith("miền") else ct["vung"])}</p>'
             f'<div class="card"><h3 style="margin:0">Nguyên liệu</h3>{nl}</div>'
             f'<div class="card"><h3 style="margin:0 0 8px">Các bước</h3><ol style="margin:0;padding-left:22px">{buoc}</ol></div>')
 
