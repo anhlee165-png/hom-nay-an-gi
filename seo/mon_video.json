@@ -942,6 +942,261 @@
      "link": "https://s.shopee.vn/3g65DzCFiE"
     }
    ]
+  },
+  {
+   "dish": "Bò sốt vang",
+   "kenh": "meoga",
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Cà ri bò",
+   "kenh": "meoga",
+   "shopee": [
+    {
+     "name": "Bột cà ri Ấn Độ",
+     "link": "https://s.shopee.vn/4qHa1lXxr2"
+    },
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    }
+   ]
+  },
+  {
+   "dish": "Bún thịt nướng",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Bếp nướng than hoa gấp gọn",
+     "link": "https://s.shopee.vn/2Vu7pqXfqu"
+    },
+    {
+     "name": "Bún gạo khô",
+     "link": "https://s.shopee.vn/115K37dx37"
+    }
+   ]
+  },
+  {
+   "dish": "Bún mọc",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Bún gạo khô",
+     "link": "https://s.shopee.vn/115K37dx37"
+    }
+   ]
+  },
+  {
+   "dish": "Phở cuốn",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
+  },
+  {
+   "dish": "Phở xào bò",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Cơm rang dưa bò",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
+  },
+  {
+   "dish": "Cơm rang thập cẩm",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
+  },
+  {
+   "dish": "Bánh trôi bánh chay",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Xửng hấp inox",
+     "link": "https://s.shopee.vn/9AR1mA6g9D"
+    },
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    }
+   ]
+  },
+  {
+   "dish": "Chè đỗ đen",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Nước cốt dừa",
+     "link": "https://s.shopee.vn/70M4bnjXZ6"
+    }
+   ]
+  },
+  {
+   "dish": "Xôi xéo",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Nếp cái hoa vàng",
+     "link": "https://s.shopee.vn/3qPVQL4yX8"
+    },
+    {
+     "name": "Xửng hấp inox",
+     "link": "https://s.shopee.vn/9AR1mA6g9D"
+    }
+   ]
+  },
+  {
+   "dish": "Bún bò Nam Bộ",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Bún gạo khô",
+     "link": "https://s.shopee.vn/115K37dx37"
+    }
+   ]
+  },
+  {
+   "dish": "Ếch om chuối đậu",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
+  },
+  {
+   "dish": "Cà tím om đậu",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    }
+   ]
+  },
+  {
+   "dish": "Thịt luộc mắm tôm",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Súp gà nấm",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    }
+   ]
+  },
+  {
+   "dish": "Giò heo hầm măng",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Măng nứa tép rừng khô",
+     "link": "https://s.shopee.vn/3B9M2eJaid"
+    }
+   ]
+  },
+  {
+   "dish": "Chân gà sả tắc",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Lá chanh sấy khô",
+     "link": "https://s.shopee.vn/1qeR2gCFok"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
+  },
+  {
+   "dish": "Bánh mì thịt nướng",
+   "kenh": "",
+   "shopee": [
+    {
+     "name": "Bếp nướng than hoa gấp gọn",
+     "link": "https://s.shopee.vn/2Vu7pqXfqu"
+    },
+    {
+     "name": "Bơ lạt",
+     "link": "https://s.shopee.vn/5LEJD1f5XR"
+    }
+   ]
+  },
+  {
+   "dish": "Sinh tố bơ",
+   "kenh": "",
+   "shopee": []
   }
  ]
 }
