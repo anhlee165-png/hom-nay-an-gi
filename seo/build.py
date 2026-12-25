@@ -5,6 +5,7 @@ Chạy lại mỗi khi data.json đổi:  python3 seo/build.py
 Sinh ra: /<thanh-pho>/index.html, /<thanh-pho>/<bua>/index.html, sitemap.xml, robots.txt
 Chỉ làm trang cho thành phố đã có quán (tránh trang rỗng, mỏng nội dung).
 """
+import importlib.util
 import json, html, os, unicodedata, datetime, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -115,9 +116,21 @@ def trang_chu(hubs):
         return
     hubs = sorted(hubs, key=lambda h: -h[2])
     li = "".join(f'<a href="/{cid}/">{e(n)}</a>' for cid, n, _ in hubs)
-    blk = (f'{a}<details class="seo-dir"><summary>📍 Quán ngon theo thành phố · {len(hubs)} nơi</summary>'
+    # món đã có trang công thức: nút "Tự nấu ở nhà" ở kết quả xóc quẻ, xúc xắc đọc bảng này
+    sp = importlib.util.spec_from_file_location("build_mon", os.path.join(ROOT, "seo", "build_mon.py"))
+    bm = importlib.util.module_from_spec(sp); sp.loader.exec_module(bm)
+    ct = json.load(open(os.path.join(ROOT, "seo", "cong_thuc.json"), encoding="utf-8"))
+    ds = [m for m in json.load(open(os.path.join(ROOT, "seo", "mon_video.json"), encoding="utf-8"))["mon"] if m["dish"] in ct]
+    ds = {m["dish"].lower(): bm.slugify(m.get("title") or m["dish"]) for m in ds}
+    ds = {k: v for k, v in ds.items() if os.path.exists(os.path.join(ROOT, "mon", v, "index.html"))}
+    nhom = [("mon-tet", "🧧 Món Tết"), ("nau-nhanh-30-phut", "⏱️ Dưới 30 phút"), ("mon-an-sang", "🌅 Ăn sáng"),
+            ("mon-tu-thit-bo", "🥩 Thịt bò"), ("mon-ca-tom", "🐟 Cá, tôm"), ("che-banh-an-vat", "🍮 Chè, ăn vặt")]
+    nau = (f'<div class="seo-dir"><b style="font-size:14px">🍳 Tự nấu ở nhà · {len(ds)} công thức</b><div class="seo-ls">'
+           + "".join(f'<a href="/mon/{s_}/">{t_}</a>' for s_, t_ in nhom if os.path.exists(os.path.join(ROOT, "mon", s_, "index.html")))
+           + '<a href="/mon/">Xem tất cả</a></div></div>')
+    blk = (f'{a}{nau}<details class="seo-dir"><summary>📍 Quán ngon theo thành phố · {len(hubs)} nơi</summary>'
            f'<div class="seo-ls">{li}<a href="/mon/">🍳 Công thức món ăn</a><a href="/tet/">🧧 Món Tết 2027</a></div></details>'
-           f'<script>window.SEO_CITIES={json.dumps([h[0] for h in hubs])}</script>{b}')
+           f'<script>window.SEO_CITIES={json.dumps([h[0] for h in hubs])};window.MON_CT={json.dumps(ds, ensure_ascii=False)}</script>{b}')
     s = s[:s.index(a)] + blk + s[s.index(b) + len(b):]
     open(p, "w", encoding="utf-8").write(s)
 
@@ -212,7 +225,6 @@ def build():
         urls.insert(1, (path, "0.9")); made.append(path)
     # trang món có video Linda / mèo gà (seo/mon_video.json), phòng IT thêm 02/12
     try:
-        import importlib.util
         spec = importlib.util.spec_from_file_location("build_mon", os.path.join(ROOT, "seo", "build_mon.py"))
         bm = importlib.util.module_from_spec(spec); spec.loader.exec_module(bm)
         urls += bm.build(d, page, crumbs, shop_card)
