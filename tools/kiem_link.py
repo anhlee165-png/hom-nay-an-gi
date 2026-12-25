@@ -9,7 +9,8 @@ import collections, concurrent.futures as cf, http.client, json, os, socket, tim
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (compatible; homnayangi-linkcheck/1.1; +https://homnayangi.xyz)"
-MA = "an_17399130532"  # mã tiếp thị của sếp phải còn trong địa chỉ đích
+# mã tiếp thị hợp lệ; mã thứ hai dùng cho 80 quán ở Vinh, chủ trang dặn giữ nguyên
+MA = ("an_17399130532", "an_17311960435")
 
 
 def check(url):
@@ -61,7 +62,7 @@ def main():
                     hong.append((loai, ten, url, ma))
                 elif ma not in (200, 301, 302, 303, 307, 308):
                     khong.append((loai, ten, url, ma))
-                elif toi and MA not in toi:
+                elif toi and not any(m in toi for m in MA):
                     mat_ma.append((loai, ten, url, urllib.parse.urlsplit(toi).netloc))
             if i == 40 and sum(1 for r in khong if r[0] == "quán") >= 40:
                 dung = "máy chủ Shopee không trả lời máy kiểm"
