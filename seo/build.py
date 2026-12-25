@@ -116,7 +116,7 @@ def trang_chu(hubs):
     hubs = sorted(hubs, key=lambda h: -h[2])
     li = "".join(f'<a href="/{cid}/">{e(n)}</a>' for cid, n, _ in hubs)
     blk = (f'{a}<details class="seo-dir"><summary>📍 Quán ngon theo thành phố · {len(hubs)} nơi</summary>'
-           f'<div class="seo-ls">{li}<a href="/mon/">🎬 Món trong video</a><a href="/tet/">🧧 Món Tết 2027</a></div></details>'
+           f'<div class="seo-ls">{li}<a href="/mon/">🍳 Công thức món ăn</a><a href="/tet/">🧧 Món Tết 2027</a></div></details>'
            f'<script>window.SEO_CITIES={json.dumps([h[0] for h in hubs])}</script>{b}')
     s = s[:s.index(a)] + blk + s[s.index(b) + len(b):]
     open(p, "w", encoding="utf-8").write(s)

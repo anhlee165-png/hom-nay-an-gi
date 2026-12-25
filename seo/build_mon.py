@@ -56,7 +56,8 @@ def cong_thuc(ten, ct):
     return (f'<h2 id="cong-thuc">Cách làm {e(lc(ten))}</h2>'
             f'<p style="color:var(--mute)">Khoảng {thoi_gian(ct["phut"])} · Độ khó: {e(ct["kho"].lower())} · Món {e(ct["vung"][:1].lower() + ct["vung"][1:] if ct["vung"].startswith("miền") else ct["vung"])}</p>'
             f'<div class="card"><h3 style="margin:0">Nguyên liệu</h3>{nl}</div>'
-            f'<div class="card"><h3 style="margin:0 0 8px">Các bước</h3><ol style="margin:0;padding-left:22px">{buoc}</ol></div>')
+            f'<div class="card"><h3 style="margin:0 0 8px">Các bước</h3><ol style="margin:0;padding-left:22px">{buoc}</ol></div>'
+            + (f'<div class="card"><h3 style="margin:0 0 6px">Mẹo nhỏ</h3><p style="margin:0">{e(ct["meo"])}</p></div>' if ct.get("meo") else ""))
 
 
 def ld_cong_thuc(ten, path, desc, ct, vid, anh=None, ngay=None, dai=None):
@@ -113,7 +114,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
             by_city.setdefault(p.get("cityId") or "ha-noi", []).append(p)
         order = sorted(by_city, key=lambda c: (-len(by_city[c]), cities.get(c, c)))
         kname, kurl = KENH.get(m.get("kenh"), ("", None))
-        app = f"/?mon={urllib.parse.quote(name)}&ref=mon-{m.get('kenh','')}"
+        app = f"/?mon={urllib.parse.quote(name)}&ref=mon-{m.get('kenh') or 'web'}"
         vid = yt_id(m.get("video"))
         video = (f'<div class="card" style="padding:0;overflow:hidden"><iframe style="width:100%;aspect-ratio:9/16;max-height:640px;border:0;display:block" '
                  f'src="https://www.youtube-nocookie.com/embed/{vid}" title="{e(title_name)}" loading="lazy" '
@@ -153,7 +154,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
                          key=lambda k: (-len(toi & {x[0] for x in ct_all[k]["nl"]}), abs(ct_all[k]["phut"] - ct["phut"]), k))[:5]
             lien = "<h2>Món khác dễ nấu</h2><ul class=\"links\">" + "".join(
                 f'<li><a href="/mon/{slugify(ten_trang[k])}/">{e(ten_trang[k])}</a> <small>· {thoi_gian(ct_all[k]["phut"])}</small></li>' for k in gan) + "</ul>"
-        body = f"""<nav class="crumb"><a href="/">Hôm nay ăn gì</a> › <a href="/mon/">Món trong video</a> › {e(title_name)}</nav>
+        body = f"""<nav class="crumb"><a href="/">Hôm nay ăn gì</a> › <a href="/mon/">Công thức món ăn</a> › {e(title_name)}</nav>
 <h1>{e(title_name)}: cách làm tại nhà{" và quán giao tận nơi" if ps else ""}</h1>
 <p class="lead">{e(intro)}{kenh_link}</p>
 {hinh}{video}
@@ -165,7 +166,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
 {lien}"""
         desc = (f"Cách làm {lc(title_name)} khoảng {thoi_gian(ct['phut'])}: {len(ct['nl'])} nguyên liệu, {len(ct['buoc'])} bước." + (f" Kèm {len(ps)} quán giao tận nơi trên ShopeeFood." if ps else " Có định lượng cho cả nhà.") if ct else
                 f"{title_name}: {len(ps)} quán giao tận nơi trên ShopeeFood và đồ dùng để tự nấu tại nhà.")
-        ld = [crumbs([("Hôm nay ăn gì", "/"), ("Món trong video", "/mon/"), (title_name, path)])]
+        ld = [crumbs([("Hôm nay ăn gì", "/"), ("Công thức món ăn", "/mon/"), (title_name, path)])]
         if ct:
             ld.append(ld_cong_thuc(title_name, path, desc, ct, vid, anh, m.get("video_ngay"), m.get("video_dai")))
         out = os.path.join(ROOT, "mon", slug)
@@ -178,13 +179,13 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
     # trang danh sách
     li = "".join(f'<div class="card"><h3 style="margin:0"><a href="/mon/{s}/">{e(t)}</a></h3>'
                  f'<p style="margin:4px 0 0;color:var(--mute)">{e(k)}{f" · {n} quán" if n else ""}</p></div>' for s, t, k, n in cards)
-    body = f"""<nav class="crumb"><a href="/">Hôm nay ăn gì</a> › Món trong video</nav>
-<h1>Món trong video Linda và mèo gà</h1>
+    body = f"""<nav class="crumb"><a href="/">Hôm nay ăn gì</a> › Công thức món ăn</nav>
+<h1>Công thức món ăn, có video Linda và mèo gà</h1>
 <p class="lead">{len(cards)} công thức có nguyên liệu và từng bước. Chọn tự nấu, hoặc đặt quán gần bạn.</p>{li}"""
     os.makedirs(os.path.join(ROOT, "mon"), exist_ok=True)
     open(os.path.join(ROOT, "mon", "index.html"), "w", encoding="utf-8").write(
-        page("Món trong video Linda và mèo gà | Hôm nay ăn gì", "Các món trong video Linda Làm Dâu Việt và Cat & Rooster Kitchen: quán giao tận nơi và đồ dùng để tự nấu.",
-             "/mon/", body, crumbs([("Hôm nay ăn gì", "/"), ("Món trong video", "/mon/")])))
+        page("Công thức món ăn Việt dễ nấu, có video | Hôm nay ăn gì", "Các món trong video Linda Làm Dâu Việt và Cat & Rooster Kitchen: quán giao tận nơi và đồ dùng để tự nấu.",
+             "/mon/", body, crumbs([("Hôm nay ăn gì", "/"), ("Công thức món ăn", "/mon/")])))
     urls.insert(0, ("/mon/", "0.8"))
     print(len(cards), "trang món")
     return urls
