@@ -106,6 +106,15 @@ def shop_card(p, dish_hint=None):
             f'<p>{e(addr)}</p><p>Có: {e(tags)}</p>'
             f'<a class="btn" href="{e(link)}" rel="sponsored nofollow noopener" target="_blank">Xem menu & đặt trên ShopeeFood →</a></div></div>')
 
+def mon_ct():
+    """{tên món viết thường: slug} của món đã có trang công thức /mon/<slug>/."""
+    sp = importlib.util.spec_from_file_location("build_mon", os.path.join(ROOT, "seo", "build_mon.py"))
+    bm = importlib.util.module_from_spec(sp); sp.loader.exec_module(bm)
+    ct = json.load(open(os.path.join(ROOT, "seo", "cong_thuc.json"), encoding="utf-8"))
+    ds = json.load(open(os.path.join(ROOT, "seo", "mon_video.json"), encoding="utf-8"))["mon"]
+    ds = {m["dish"].lower(): bm.slugify(m.get("title") or m["dish"]) for m in ds if m["dish"] in ct}
+    return {k: v for k, v in ds.items() if os.path.exists(os.path.join(ROOT, "mon", v, "index.html"))}
+
 def trang_chu(hubs):
     """Ghi khối liên kết thành phố vào index.html (giữa 2 dấu SEO-LINKS) để Google lần ra trang con.
     Khối thu gọn mặc định, không phải dãy link chân trang."""
@@ -116,13 +125,7 @@ def trang_chu(hubs):
         return
     hubs = sorted(hubs, key=lambda h: -h[2])
     li = "".join(f'<a href="/{cid}/">{e(n)}</a>' for cid, n, _ in hubs)
-    # món đã có trang công thức: nút "Tự nấu ở nhà" ở kết quả xóc quẻ, xúc xắc đọc bảng này
-    sp = importlib.util.spec_from_file_location("build_mon", os.path.join(ROOT, "seo", "build_mon.py"))
-    bm = importlib.util.module_from_spec(sp); sp.loader.exec_module(bm)
-    ct = json.load(open(os.path.join(ROOT, "seo", "cong_thuc.json"), encoding="utf-8"))
-    ds = [m for m in json.load(open(os.path.join(ROOT, "seo", "mon_video.json"), encoding="utf-8"))["mon"] if m["dish"] in ct]
-    ds = {m["dish"].lower(): bm.slugify(m.get("title") or m["dish"]) for m in ds}
-    ds = {k: v for k, v in ds.items() if os.path.exists(os.path.join(ROOT, "mon", v, "index.html"))}
+    ds = mon_ct()  # nút "Tự nấu ở nhà" ở kết quả xóc quẻ, xúc xắc đọc bảng này
     nhom = [("mon-tet", "🧧 Món Tết"), ("nau-nhanh-30-phut", "⏱️ Dưới 30 phút"), ("mon-an-sang", "🌅 Ăn sáng"),
             ("mon-tu-thit-bo", "🥩 Thịt bò"), ("mon-ca-tom", "🐟 Cá, tôm"), ("che-banh-an-vat", "🍮 Chè, ăn vặt")]
     nau = (f'<div class="seo-dir"><b style="font-size:14px">🍳 Tự nấu ở nhà · {len(ds)} công thức</b><div class="seo-ls">'
@@ -142,6 +145,8 @@ def build():
     urls = [("/", "1.0")]
     made = []
     hubs = []
+    nau = mon_ct()
+    ten_mon = lambda t: f'<a href="/mon/{nau[t.lower()]}/">{e(t)}</a>' if t.lower() in nau else e(t)
     for c in d["cities"]:
         cp = [p for p in partners if (p.get("cityId") or "ha-noi") == c["id"]]
         if len(cp) < MIN_PARTNERS:
@@ -166,7 +171,7 @@ def build():
             desc = (f"{q} ở {city}: {len(dishes)} món hợp giờ {hours.lower()} như "
                     f"{', '.join(x['name'] for x in dishes[:4])}… kèm {len(rows)} quán {city} đặt được trên ShopeeFood. "
                     f"Lưỡng lự thì xóc một quẻ cho trời chọn.")
-            dish_li = "".join(f'<li>{e(x["name"])} <span>· khoảng {money(x["price"])}' +
+            dish_li = "".join(f'<li>{ten_mon(x["name"])} <span>· khoảng {money(x["price"])}' +
                               (f' · {len(ps)} quán' if ps else "") + "</span></li>" for x, ps in matched)
             shops = "".join(shop_card(p) for _, p in rows[:24])
             pool = json.dumps([[x["name"], [p["links"][0] for p in ps][:3], [p["name"] for p in ps][:3]]
@@ -180,6 +185,7 @@ def build():
 <a class="cta" href="{e(app)}">🎲 Mở bản đầy đủ: xóc quẻ, ném xúc xắc, quay xem ai trả tiền<small>{e(city)} · {e(short)} · miễn phí, không cần cài app</small></a>
 <h2>{len(dishes)} món {e(short.lower())} hay được chọn</h2>
 <ul class="dish">{dish_li}</ul>
+<p style="font-size:14px;color:var(--mute)">Bấm tên món có gạch chân để xem cách nấu ở nhà.</p>
 <h2>Quán {e(short.lower())} ở {e(city)} giao tận nơi</h2>
 {shops}
 <h2>Mẹo chọn món nhanh</h2>
