@@ -6,7 +6,7 @@ Gọi từ seo/build.py (trả về danh sách url để đưa vào sitemap). Ch
 Mỗi trang: tên món, video (nếu có), đồ dùng/nguyên liệu mua trên Shopee (link tiếp thị liên kết),
 quán giao món đó theo thành phố (ShopeeFood), nút mở app chọn món.
 """
-import collections, json, os, unicodedata, re, html, urllib.parse
+import collections, importlib.util, json, os, unicodedata, re, html, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KENH = {
@@ -102,7 +102,6 @@ def ld_cong_thuc(ten, path, desc, ct, vid, anh=None, ngay=None, dai=None):
 def build(d=None, page=None, crumbs=None, shop_card=None):
     """d = data.json đã đọc; page/crumbs/shop_card = hàm dựng của build.py (dùng chung giao diện)."""
     if page is None:  # chạy riêng
-        import importlib.util
         spec = importlib.util.spec_from_file_location("b", os.path.join(ROOT, "seo", "build.py"))
         b = importlib.util.module_from_spec(spec); spec.loader.exec_module(b)
         page, crumbs, shop_card = b.page, b.crumbs, b.shop_card
@@ -118,6 +117,13 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         for x in xs:
             if not x.get("hidden"):
                 known.setdefault(x["name"], (meal, x))
+    spec_tp = importlib.util.spec_from_file_location("thanh_pho", os.path.join(ROOT, "seo", "thanh_pho.py"))
+    tp = importlib.util.module_from_spec(spec_tp); spec_tp.loader.exec_module(tp)
+    noi_co = {}  # slug món -> thành phố coi đây là món quen
+    for c, xs in tp.DAC_SAN.items():
+        for _, sl in xs:
+            if sl and c in cities and c not in noi_co.setdefault(sl, []) and os.path.exists(os.path.join(ROOT, c, "index.html")):
+                noi_co[sl].append(c)
     urls, cards, goi = [], [], []
     for m in cfg["mon"]:
         name = m["dish"]
@@ -151,6 +157,8 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
                 f'<figcaption style="font-size:13px;color:var(--mute);margin-top:4px">Hình minh hoạ tạo bằng AI</figcaption></figure>') if anh else ""
         shop_items = m.get("shopee") or []
         mua = ""
+        noi = "".join(f'<li><a href="/{c}/">Ăn gì ở {e(cities[c])}</a></li>' for c in noi_co.get(slug, []))
+        noi = f'<h2>Món quen ở đâu?</h2><ul class="links">{noi}</ul>' if noi else ""
         if shop_items:
             li = "".join(f'<li><a href="{e(s["link"])}" rel="sponsored nofollow noopener" target="_blank">{e(s["name"])}</a> <small>(link tiếp thị liên kết)</small></li>'
                          for s in shop_items)
@@ -192,6 +200,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
 <p class="lead">{e(intro)}{kenh_link}</p>
 {hinh}{video}
 {ctb}
+{noi}
 {mua}
 {quan}
 {lien}"""
