@@ -109,6 +109,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
     cfg = json.load(open(os.path.join(ROOT, "seo", "mon_video.json"), encoding="utf-8"))
     ct_all = json.load(open(os.path.join(ROOT, "seo", "cong_thuc.json"), encoding="utf-8"))
+    loi_mo = json.load(open(os.path.join(ROOT, "seo", "loi_mo.json"), encoding="utf-8"))
     ten_trang = {m["dish"]: (m.get("title") or m["dish"]) for m in cfg["mon"]}
     partners = [p for p in d["partners"] if not p.get("hidden") and p.get("links")]
     cities = {c["id"]: c["name"] for c in d["cities"]}
@@ -137,7 +138,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         path = f"/mon/{slug}/"
         n = norm(name)
         # "bo_quan": nhãn quán chỉ gần giống tên món (vd "chả cá" ra quán bún chả cá) thì không gom quán
-        ps = [] if m.get("bo_quan") else [p for p in partners if any(norm(t) in n for t in p.get("tags", []))]
+        ps = [] if rieng or m.get("bo_quan") else [p for p in partners if any(norm(t) in n for t in p.get("tags", []))]
         # nhãn chung nhất của các quán gom được: "cơm gà" chứ không nói quá thành "cơm gà Hải Nam"
         nhan = collections.Counter(norm(t) for p in ps for t in p.get("tags", []) if norm(t) in n)
         nhan = lc(name) if nhan.get(n, 0) == len(ps) else " hoặc ".join(t for t, _ in nhan.most_common(2))
@@ -175,9 +176,11 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         if not shops:
             shops = '<p class="lead">Máy đang tìm thêm quán bán món này. Mở bản đầy đủ để tìm quán gần bạn trên bản đồ.</p>'
         price = f"khoảng {dish['price']}k một suất" if dish.get("price") else ""
-        intro = (f"{title_name} trong video của kênh {kname}." if kname and vid else f"Công thức {lc(title_name)} nấu tại nhà.") + \
+        mo = loi_mo.get(name, "")  # lời mở viết riêng từng món (seo/loi_mo.json)
+        intro = mo + (" " if mo else "") + (f"{title_name} trong video của kênh {kname}." if kname and vid else "" if mo else f"Công thức {lc(title_name)} nấu tại nhà.") + \
                 (f" Ăn ngoài quán thì {price}." if price else "") + \
-                (f" Trang này gom {len(ps)} quán có {nhan} ở {len(by_city)} thành phố, kèm đồ dùng để tự nấu ở nhà." if ps else " Kèm đồ dùng, nguyên liệu nên mua để tự nấu ở nhà.")
+                (f" Trang này gom {len(ps)} quán có {nhan} ở {len(by_city)} thành phố, kèm đồ dùng để tự nấu ở nhà." if ps else "" if mo else " Kèm đồ dùng, nguyên liệu nên mua để tự nấu ở nhà.")
+        intro = " ".join(intro.split())
         kenh_link = f' · <a href="{e(kurl)}" target="_blank" rel="noopener">Xem thêm video {e(kname)}</a>' if kurl else ""
         ct = ct_all.get(name)
         ctb = cong_thuc(title_name, ct) if ct else ""
@@ -206,6 +209,9 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
 {lien}"""
         desc = (f"Cách làm {lc(title_name)} khoảng {thoi_gian(ct['phut'])}: {len(ct['nl'])} nguyên liệu, {len(ct['buoc'])} bước." + (f" Kèm {len(ps)} quán có {nhan} trên ShopeeFood." if ps else " Có định lượng cho cả nhà.") if ct else
                 f"{title_name}: {len(ps)} quán có {nhan} trên ShopeeFood và đồ dùng để tự nấu tại nhà.")
+        if mo and ct:  # mô tả trên Google: câu đầu của lời mở + số liệu công thức
+            cau = mo.split(". ")[0].rstrip(".") + "."
+            desc = f"{cau} Cách làm {lc(title_name)} khoảng {thoi_gian(ct['phut'])}, {len(ct['nl'])} nguyên liệu, {len(ct['buoc'])} bước."
         ld = [crumbs([("Hôm nay ăn gì", "/"), ("Công thức món ăn", "/mon/"), (title_name, path)])]
         if ct:
             ld.append(ld_cong_thuc(title_name, path, desc, ct, vid, anh, m.get("video_ngay"), m.get("video_dai")))
