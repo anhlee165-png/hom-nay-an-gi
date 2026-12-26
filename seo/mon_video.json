@@ -1861,6 +1861,106 @@
      "link": "https://s.shopee.vn/7fcDzOCWCQ"
     }
    ]
+  },
+  {
+   "dish": "Súp lươn",
+   "rieng": true,
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Chảo chống dính Elmich",
+     "link": "https://s.shopee.vn/5VXNS4IMc7"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
+  },
+  {
+   "dish": "Lẩu cá đuối",
+   "rieng": true,
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
+  },
+  {
+   "dish": "Lẩu thả",
+   "rieng": true,
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
+  },
+  {
+   "dish": "Bánh khoái",
+   "rieng": true,
+   "shopee": [
+    {
+     "name": "Chảo gang đúc",
+     "link": "https://s.shopee.vn/5VXMWtsgWD"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
+  },
+  {
+   "dish": "Bánh hỏi lòng heo",
+   "rieng": true,
+   "shopee": [
+    {
+     "name": "Xửng hấp inox",
+     "link": "https://s.shopee.vn/9AR1mA6g9D"
+    },
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Thớt gỗ nghiến",
+     "link": "https://s.shopee.vn/7VIQuWLg6K"
+    }
+   ]
+  },
+  {
+   "dish": "Bún bề bề",
+   "rieng": true,
+   "shopee": [
+    {
+     "name": "Nồi inox 3 đáy",
+     "link": "https://s.shopee.vn/3Vmf1joNYD"
+    },
+    {
+     "name": "Bún gạo khô",
+     "link": "https://s.shopee.vn/115K37dx37"
+    },
+    {
+     "name": "Nước mắm Phú Quốc",
+     "link": "https://s.shopee.vn/7fcDzOCWCQ"
+    }
+   ]
   }
  ]
 }
