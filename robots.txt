@@ -5,3 +5,4 @@ Disallow: /so-lieu/
 
 Sitemap: https://homnayangi.xyz/sitemap.xml
 Sitemap: https://homnayangi.xyz/sitemap-chinh.xml
+Sitemap: https://homnayangi.xyz/sitemap-bua.xml
