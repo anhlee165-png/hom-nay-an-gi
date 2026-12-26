@@ -260,7 +260,13 @@ def build():
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
-    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /so-lieu/\n\nSitemap: {SITE}/sitemap.xml\n")
+    # sơ đồ nhỏ: trang chủ, thành phố, món, Tết (không có trang từng bữa) để Google đọc trước
+    bua = {m[1] for m in MEALS}
+    nho = [u for u, _ in urls if u.strip("/").split("/")[-1] not in bua]
+    open(os.path.join(ROOT, "sitemap-chinh.xml"), "w").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "".join(f"  <url><loc>{SITE}{u}</loc></url>\n" for u in nho) + "</urlset>\n")
+    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /so-lieu/\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-chinh.xml\n")
     trang_chu(hubs)
     print(len(made), "trang:"); print("\n".join(made))
 
