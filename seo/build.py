@@ -260,13 +260,14 @@ def build():
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
-    # sơ đồ nhỏ: trang chủ, thành phố, món, Tết (không có trang từng bữa) để Google đọc trước
+    # Search Console kẹt với tên sitemap.xml ("Không thể tìm nạp") nên chia thêm 2 tệp tên khác, 26/12 đọc được ngay
     bua = {m[1] for m in MEALS}
-    nho = [u for u, _ in urls if u.strip("/").split("/")[-1] not in bua]
-    open(os.path.join(ROOT, "sitemap-chinh.xml"), "w").write(
-        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-        + "".join(f"  <url><loc>{SITE}{u}</loc></url>\n" for u in nho) + "</urlset>\n")
-    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /so-lieu/\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-chinh.xml\n")
+    la_bua = lambda u: u.strip("/").split("/")[-1] in bua
+    for ten, ds in (("sitemap-chinh.xml", [u for u, _ in urls if not la_bua(u)]), ("sitemap-bua.xml", [u for u, _ in urls if la_bua(u)])):
+        open(os.path.join(ROOT, ten), "w").write(
+            '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "".join(f"  <url><loc>{SITE}{u}</loc></url>\n" for u in ds) + "</urlset>\n")
+    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /admin/\nDisallow: /so-lieu/\n\nSitemap: {SITE}/sitemap.xml\nSitemap: {SITE}/sitemap-chinh.xml\nSitemap: {SITE}/sitemap-bua.xml\n")
     trang_chu(hubs)
     print(len(made), "trang:"); print("\n".join(made))
 
