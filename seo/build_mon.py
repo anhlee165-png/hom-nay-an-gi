@@ -6,7 +6,7 @@ Gọi từ seo/build.py (trả về danh sách url để đưa vào sitemap). Ch
 Mỗi trang: tên món, video (nếu có), đồ dùng/nguyên liệu mua trên Shopee (link tiếp thị liên kết),
 quán giao món đó theo thành phố (ShopeeFood), nút mở app chọn món.
 """
-import json, os, unicodedata, re, html, urllib.parse
+import collections, json, os, unicodedata, re, html, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KENH = {
@@ -130,7 +130,11 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         slug = slugify(title_name)
         path = f"/mon/{slug}/"
         n = norm(name)
-        ps = [p for p in partners if any(norm(t) in n for t in p.get("tags", []))]
+        # "bo_quan": nhãn quán chỉ gần giống tên món (vd "chả cá" ra quán bún chả cá) thì không gom quán
+        ps = [] if m.get("bo_quan") else [p for p in partners if any(norm(t) in n for t in p.get("tags", []))]
+        # nhãn chung nhất của các quán gom được: "cơm gà" chứ không nói quá thành "cơm gà Hải Nam"
+        nhan = collections.Counter(norm(t) for p in ps for t in p.get("tags", []) if norm(t) in n)
+        nhan = lc(name) if nhan.get(n, 0) == len(ps) else " hoặc ".join(t for t, _ in nhan.most_common(2))
         by_city = {}
         for p in ps:
             by_city.setdefault(p.get("cityId") or "ha-noi", []).append(p)
@@ -165,7 +169,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         price = f"khoảng {dish['price']}k một suất" if dish.get("price") else ""
         intro = (f"{title_name} trong video của kênh {kname}." if kname and vid else f"Công thức {lc(title_name)} nấu tại nhà.") + \
                 (f" Ăn ngoài quán thì {price}." if price else "") + \
-                (f" Trang này gom {len(ps)} quán giao {lc(name)} ở {len(by_city)} thành phố, kèm đồ dùng để tự nấu ở nhà." if ps else " Kèm đồ dùng, nguyên liệu nên mua để tự nấu ở nhà.")
+                (f" Trang này gom {len(ps)} quán có {nhan} ở {len(by_city)} thành phố, kèm đồ dùng để tự nấu ở nhà." if ps else " Kèm đồ dùng, nguyên liệu nên mua để tự nấu ở nhà.")
         kenh_link = f' · <a href="{e(kurl)}" target="_blank" rel="noopener">Xem thêm video {e(kname)}</a>' if kurl else ""
         ct = ct_all.get(name)
         ctb = cong_thuc(title_name, ct) if ct else ""
@@ -181,7 +185,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
             if nhom_cua:
                 lien += "<p>Xem thêm: " + " · ".join(f'<a href="/mon/{s}/">{e(t)}</a>' for s, t in nhom_cua) + "</p>"
         quan = (f'<a class="cta" href="{e(app)}">🎲 Lười nấu? Tìm quán {e(lc(name))} gần bạn<small>miễn phí, không cần cài app</small></a>'
-                f'\n<h2>Quán giao {e(lc(name))} tận nơi</h2>\n{shops}') if not rieng else \
+                f'\n<h2>Quán có {e(nhan)} giao tận nơi</h2>\n{shops}') if not rieng else \
                f'<a class="cta" href="{e(app)}">🎲 Chưa biết hôm nay ăn gì? Xóc quẻ chọn món<small>miễn phí, không cần cài app</small></a>'
         body = f"""<nav class="crumb"><a href="/">Hôm nay ăn gì</a> › <a href="/mon/">Công thức món ăn</a> › {e(title_name)}</nav>
 <h1>{e(title_name)}: cách làm tại nhà{" và quán giao tận nơi" if ps else ""}</h1>
@@ -191,8 +195,8 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
 {mua}
 {quan}
 {lien}"""
-        desc = (f"Cách làm {lc(title_name)} khoảng {thoi_gian(ct['phut'])}: {len(ct['nl'])} nguyên liệu, {len(ct['buoc'])} bước." + (f" Kèm {len(ps)} quán giao tận nơi trên ShopeeFood." if ps else " Có định lượng cho cả nhà.") if ct else
-                f"{title_name}: {len(ps)} quán giao tận nơi trên ShopeeFood và đồ dùng để tự nấu tại nhà.")
+        desc = (f"Cách làm {lc(title_name)} khoảng {thoi_gian(ct['phut'])}: {len(ct['nl'])} nguyên liệu, {len(ct['buoc'])} bước." + (f" Kèm {len(ps)} quán có {nhan} trên ShopeeFood." if ps else " Có định lượng cho cả nhà.") if ct else
+                f"{title_name}: {len(ps)} quán có {nhan} trên ShopeeFood và đồ dùng để tự nấu tại nhà.")
         ld = [crumbs([("Hôm nay ăn gì", "/"), ("Công thức món ăn", "/mon/"), (title_name, path)])]
         if ct:
             ld.append(ld_cong_thuc(title_name, path, desc, ct, vid, anh, m.get("video_ngay"), m.get("video_dai")))
