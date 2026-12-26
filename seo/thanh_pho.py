@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""Nội dung riêng cho trang thành phố: món quen của từng nơi và các nơi gần nhau (dùng trong seo/build.py).
+DAC_SAN: món gắn với địa phương được biết rộng rãi; (tên hiện, slug /mon/ nếu có công thức)."""
+
+DAC_SAN = {
+    "ha-noi": [("phở bò", "pho-bo-tai"), ("bún chả", "bun-cha-ha-noi"), ("bún đậu mắm tôm", "bun-dau-mam-tom"), ("bánh cuốn Thanh Trì", "banh-cuon-nong"), ("chả cá", "cha-ca-ha-noi"), ("xôi xéo", "xoi-xeo")],
+    "tp-hcm": [("cơm tấm", "com-tam-suon-bi-cha"), ("hủ tiếu Nam Vang", "hu-tieu-nam-vang"), ("bún thịt nướng", "bun-thit-nuong"), ("bánh mì thịt", ""), ("phá lấu", "")],
+    "da-nang": [("mì Quảng", "mi-quang"), ("bánh tráng cuốn thịt heo", ""), ("bún chả cá", ""), ("bánh xèo", "banh-xeo")],
+    "hoi-an": [("cao lầu", ""), ("cơm gà Hội An", ""), ("mì Quảng", "mi-quang"), ("bánh mì", "")],
+    "hue": [("bún bò Huế", "bun-bo-hue"), ("cơm hến", ""), ("bánh bèo", "banh-beo"), ("bánh khoái", ""), ("chè Huế", "")],
+    "hai-phong": [("bánh đa cua", ""), ("bánh mì cay", ""), ("nem cua bể", "")],
+    "quang-ninh": [("chả mực", ""), ("bún bề bề", ""), ("sữa chua trân châu Hạ Long", "sua-chua-tran-chau")],
+    "hai-duong": [("bún cá rô đồng", "bun-ca-ro-dong"), ("bánh đậu xanh", "")],
+    "ninh-binh": [("phở bò Nam Định", ""), ("bánh xíu páo", "")],
+    "thai-nguyen": [("cơm lam", ""), ("bánh chưng Bờ Đậu", "")],
+    "bac-ninh": [("nem Bùi", ""), ("bánh phu thê", "")],
+    "thanh-hoa": [("nem chua", ""), ("bánh cuốn", ""), ("bánh khoái tép", "")],
+    "vinh": [("cháo lươn", ""), ("súp lươn", ""), ("bánh mướt", "")],
+    "quang-ngai": [("don", ""), ("ram bắp", ""), ("cá bống sông Trà", "")],
+    "gia-lai": [("bánh xèo tôm nhảy", ""), ("bún chả cá", ""), ("bánh hỏi lòng heo", ""), ("nem chợ Huyện", "")],
+    "tuy-hoa": [("bánh canh hẹ", ""), ("bánh hỏi lòng heo", ""), ("mắt cá ngừ đại dương", "")],
+    "khanh-hoa": [("nem nướng Ninh Hòa", "nem-nuong-nha-trang"), ("bún sứa", ""), ("bún chả cá", ""), ("bánh căn", "")],
+    "phan-rang": [("bánh căn", ""), ("bánh canh chả cá", ""), ("cơm gà Phan Rang", "")],
+    "phan-thiet": [("bánh căn", ""), ("lẩu thả", ""), ("bánh canh chả cá", ""), ("bánh xèo", "banh-xeo")],
+    "lam-dong": [("lẩu gà lá é", "lau-ga-la-e"), ("bánh căn", ""), ("bánh tráng nướng", "banh-trang-nuong"), ("nem nướng", "nem-nuong-nha-trang"), ("kem bơ", "")],
+    "dak-lak": [("bún đỏ", ""), ("bò một nắng", ""), ("cà phê Buôn Ma Thuột", "")],
+    "dong-nai": [("gỏi cá Biên Hòa", ""), ("gỏi bưởi Tân Triều", "")],
+    "vung-tau": [("bánh khọt", "banh-khot"), ("lẩu cá đuối", "")],
+    "tay-ninh": [("bánh canh Trảng Bàng", ""), ("bánh tráng phơi sương", "")],
+    "my-tho": [("hủ tiếu Mỹ Tho", "")],
+    "can-tho": [("lẩu mắm", ""), ("bánh cống", ""), ("nem nướng Cái Răng", ""), ("bún cá", "bun-ca")],
+    "soc-trang": [("bún nước lèo", ""), ("bánh pía", ""), ("bánh cống", "")],
+    "tra-vinh": [("bún nước lèo", ""), ("bánh canh Bến Có", "")],
+    "bac-lieu": [("bún bò cay", ""), ("bánh tằm", "")],
+    "long-xuyen": [("bún cá", ""), ("cơm tấm Long Xuyên", "")],
+    "an-giang": [("bún cá Kiên Giang", "")],
+}
+
+NHOM_GAN = [
+    ["ha-noi", "ha-dong", "ha-noi-*"],
+    ["tp-hcm", "ho-chi-minh-*", "di-an", "thuan-an", "thu-dau-mot"],
+    ["da-nang", "da-nang-*", "hoi-an", "hue"],
+    ["hai-phong", "hai-phong-*", "hai-duong", "quang-ninh"],
+    ["ha-noi", "bac-ninh", "thai-nguyen", "hai-duong", "quang-ninh", "ninh-binh", "hai-phong", "thanh-hoa"],
+    ["thanh-hoa", "vinh", "hue"],
+    ["da-nang", "quang-ngai", "gia-lai", "tuy-hoa", "khanh-hoa"],
+    ["khanh-hoa", "phan-rang", "phan-thiet", "lam-dong", "dak-lak", "tuy-hoa"],
+    ["dong-nai", "vung-tau", "tay-ninh", "thu-dau-mot", "tp-hcm", "ho-chi-minh-thu-duc", "di-an", "phan-thiet"],
+    ["can-tho", "can-tho-*", "vinh-long", "vi-thanh", "soc-trang"],
+    ["can-tho", "vinh-long", "tra-vinh", "my-tho", "dong-thap", "long-xuyen", "an-giang", "soc-trang", "bac-lieu", "ca-mau", "vi-thanh"],
+]
+
+
+def gan(cid, co_trang):
+    """Các nơi có trang nằm cùng nhóm với cid, giữ thứ tự, tối đa 16."""
+    ra = []
+    hop = lambda mau, x: x == mau or (mau.endswith("-*") and x.startswith(mau[:-1]))
+    for g in NHOM_GAN:
+        if any(hop(m, cid) for m in g):
+            ra += [x for m in g for x in co_trang if hop(m, x) and x != cid and x not in ra]
+    return list(dict.fromkeys(ra))[:16]

@@ -5,7 +5,7 @@ Chạy lại mỗi khi data.json đổi:  python3 seo/build.py
 Sinh ra: /<thanh-pho>/index.html, /<thanh-pho>/<bua>/index.html, sitemap.xml, robots.txt
 Chỉ làm trang cho thành phố đã có quán (tránh trang rỗng, mỏng nội dung).
 """
-import importlib.util
+import collections, importlib.util
 import json, html, os, unicodedata, datetime, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -146,6 +146,10 @@ def build():
     made = []
     hubs = []
     nau = mon_ct()
+    sp = importlib.util.spec_from_file_location("thanh_pho", os.path.join(ROOT, "seo", "thanh_pho.py"))
+    tp = importlib.util.module_from_spec(sp); sp.loader.exec_module(tp)
+    dem = collections.Counter(p.get("cityId") or "ha-noi" for p in partners)
+    co_trang = {c["id"]: c["name"] for c in d["cities"] if dem[c["id"]] >= MIN_PARTNERS}
     ten_mon = lambda t: f'<a href="/mon/{nau[t.lower()]}/">{e(t)}</a>' if t.lower() in nau else e(t)
     for c in d["cities"]:
         cp = [p for p in partners if (p.get("cityId") or "ha-noi") == c["id"]]
@@ -217,15 +221,43 @@ def build():
         hubs.append((cid, city, len(cp)))
         # trang thành phố
         path = f"/{cid}/"
-        title = f"Hôm nay ăn gì ở {city}? Chọn món sáng, trưa, tối, đêm + {len(cp)} quán giao tận nơi"
-        desc = f"Bí món ở {city}? Chọn theo bữa: sáng, trưa, tối, ăn đêm, ăn vặt, đồ uống, nhậu. {len(cp)} quán {city} trên ShopeeFood và nút xóc quẻ để trời chọn."
+        theo_mon = collections.defaultdict(list)
+        for p in cp:
+            for t in dict.fromkeys(norm(t) for t in p.get("tags", [])):
+                theo_mon[t].append(p)
+        dong = sorted((x for x in theo_mon.items() if len(x[1]) >= 2), key=lambda x: (-len(x[1]), x[0]))
+        # bỏ món trùng gần hết quán với món đã liệt kê (vd "lòng" và "cháo lòng")
+        gon = []
+        for t, ps in dong:
+            if not any((t in t0 or t0 in t) and len({x["id"] for x in ps} & {x["id"] for x in p0}) >= 0.7 * len(ps) for t0, p0 in gon):
+                gon.append((t, ps))
+        dong = gon[:12]
+        title = f"Ăn gì ở {city}? {len(cp)} quán giao tận nơi, chọn theo món và theo bữa"
+        desc = (f"Hôm nay ăn gì ở {city}: {len(cp)} quán đặt được trên ShopeeFood"
+                + (", nhiều nhất là " + ", ".join(f"{t} ({len(ps)} quán)" for t, ps in dong[:4]) if dong else "")
+                + ". Chọn theo bữa hoặc xóc quẻ cho trời chọn.")
         li = "".join(f'<div class="card"><h3 style="margin:0"><a href="/{cid}/{s}/">{e(q)} ở {e(city)}?</a></h3><p style="margin:4px 0 0;color:var(--mute)">{n1} món · {n2} quán</p></div>'
                      for s, q, _, n1, n2 in meal_links)
+        them = ""
+        if dong:
+            them += f"<h2>Món nào ở {e(city)} có nhiều quán giao?</h2>" + "".join(
+                f'<div class="card"><h3 style="margin:0">{e(t[:1].upper() + t[1:])} <span style="font-weight:400;font-size:14px;color:var(--mute)">· {len(ps)} quán</span></h3><ul class="links">'
+                + "".join(f'<li><a href="{e(p["links"][0])}" rel="sponsored nofollow noopener" target="_blank">{e(p["name"])}</a></li>' for p in ps[:4])
+                + "</ul></div>" for t, ps in dong)
+        ds = tp.DAC_SAN.get(cid)
+        if ds:
+            them += (f"<h2>Món quen của {e(city)}</h2><p>Người ở xa tới {e(city)} hay hỏi: "
+                     + ", ".join(f'<a href="/mon/{s_}/">{e(t_)}</a>' if s_ and os.path.exists(os.path.join(ROOT, "mon", s_, "index.html")) else e(t_) for t_, s_ in ds)
+                     + ". Món có gạch chân là có công thức tự nấu.</p>")
+        g = tp.gan(cid, co_trang)
+        if g:
+            them += "<h2>Ăn gì ở nơi gần đây?</h2><ul class=\"links\">" + "".join(f'<li><a href="/{x}/">Ăn gì ở {e(co_trang[x])}</a></li>' for x in g) + "</ul>"
+        them += '<h2>Tự nấu ở nhà</h2><p>Hôm nào không muốn đặt, xem <a href="/mon/">công thức các món quen</a> hoặc <a href="/mon/nau-nhanh-30-phut/">món nấu dưới 30 phút</a>.</p>'
         body = f"""<nav class="crumb"><a href="/">Hôm nay ăn gì</a> › {e(city)}</nav>
 <h1>Hôm nay ăn gì ở {e(city)}?</h1>
 <p class="lead">Chọn bữa bên dưới để xem món hợp giờ và quán ở {e(city)} đang giao. Hoặc mở thẳng trò xóc quẻ để trời chọn giúp.</p>
 <a class="cta" href="/?city={cid}&amp;ref=seo">🎲 Xóc quẻ chọn món ở {e(city)}<small>miễn phí, không cần cài app</small></a>
-{li}"""
+{li}{them}"""
         open(os.path.join(ROOT, cid, "index.html"), "w", encoding="utf-8").write(
             page(title, desc, path, body, crumbs([("Hôm nay ăn gì", "/"), (city, path)])))
         urls.insert(1, (path, "0.9")); made.append(path)
