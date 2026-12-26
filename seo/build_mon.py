@@ -6,7 +6,7 @@ Gọi từ seo/build.py (trả về danh sách url để đưa vào sitemap). Ch
 Mỗi trang: tên món, video (nếu có), đồ dùng/nguyên liệu mua trên Shopee (link tiếp thị liên kết),
 quán giao món đó theo thành phố (ShopeeFood), nút mở app chọn món.
 """
-import collections, importlib.util, json, os, unicodedata, re, html, urllib.parse
+import collections, hashlib, importlib.util, json, os, unicodedata, re, html, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KENH = {
@@ -89,7 +89,7 @@ def ld_cong_thuc(ten, path, desc, ct, vid, anh=None, ngay=None, dai=None):
          "recipeInstructions": [{"@type": "HowToStep", "position": i, "text": b,
                                  "url": f"https://homnayangi.xyz{path}#buoc-{i}"} for i, b in enumerate(ct["buoc"], 1)]}
     if anh:
-        r["image"] = ["https://homnayangi.xyz" + anh]
+        r["image"] = [urllib.parse.urljoin("https://homnayangi.xyz", anh)]
     elif vid:
         r["image"] = [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"]
     if vid and ngay:  # chỉ khai video khi biết ngày đăng thật (Google bắt buộc uploadDate)
@@ -97,6 +97,27 @@ def ld_cong_thuc(ten, path, desc, ct, vid, anh=None, ngay=None, dai=None):
                       "thumbnailUrl": [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"], "uploadDate": ngay,
                       "embedUrl": f"https://www.youtube.com/embed/{vid}", **({"duration": dai} if dai else {})}
     return r
+
+
+def anh_commons(x):
+    """Ảnh giấy phép tự do trên Wikimedia Commons (seo/anh_tu_do.json): địa chỉ ảnh, cỡ hiển thị, dòng ghi nguồn bắt buộc."""
+    ten = unicodedata.normalize("NFC", x["tep"]).replace(" ", "_")
+    m, q = hashlib.md5(ten.encode()).hexdigest(), urllib.parse.quote(ten)
+    goc = "https://upload.wikimedia.org/wikipedia/commons/"
+    w, h = x["w"], x["h"]
+    if w > 1280:
+        url, h, w = f"{goc}thumb/{m[0]}/{m[:2]}/{q}/1280px-{q}", round(h * 1280 / w), 1280
+    else:
+        url = f"{goc}{m[0]}/{m[:2]}/{q}"
+    gp = x["giay_phep"]
+    if gp == "PD":
+        gp = "phạm vi công cộng"
+    elif gp == "CC0":
+        gp = '<a href="https://creativecommons.org/publicdomain/zero/1.0/" rel="noopener" target="_blank">CC0</a>'
+    else:
+        loai, so = gp[3:].rsplit(" ", 1)
+        gp = f'<a href="https://creativecommons.org/licenses/{loai.lower()}/{so}/" rel="noopener" target="_blank">{gp}</a>'
+    return url, w, h, (f'Ảnh: {e(x["tac_gia"])}, {gp}, qua <a href="https://commons.wikimedia.org/wiki/File:{q}" rel="noopener" target="_blank">Wikimedia Commons</a>')
 
 
 def build(d=None, page=None, crumbs=None, shop_card=None):
@@ -109,6 +130,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         d = json.load(open(os.path.join(ROOT, "data.json"), encoding="utf-8"))
     cfg = json.load(open(os.path.join(ROOT, "seo", "mon_video.json"), encoding="utf-8"))
     ct_all = json.load(open(os.path.join(ROOT, "seo", "cong_thuc.json"), encoding="utf-8"))
+    tu_do = json.load(open(os.path.join(ROOT, "seo", "anh_tu_do.json"), encoding="utf-8"))
     loi_mo = json.load(open(os.path.join(ROOT, "seo", "loi_mo.json"), encoding="utf-8"))
     ten_trang = {m["dish"]: (m.get("title") or m["dish"]) for m in cfg["mon"]}
     partners = [p for p in d["partners"] if not p.get("hidden") and p.get("links")]
@@ -156,6 +178,10 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         anh = anh if os.path.exists(ROOT + anh) else None
         hinh = (f'<figure style="margin:0 0 16px"><img src="{anh}" alt="{e(title_name)}" width="1080" height="810" style="width:100%;height:auto;border-radius:16px;display:block">'
                 f'<figcaption style="font-size:13px;color:var(--mute);margin-top:4px">Hình minh hoạ tạo bằng AI</figcaption></figure>') if anh else ""
+        if not anh and not vid and name in tu_do:
+            anh, aw, ah, nguon = anh_commons(tu_do[name])
+            hinh = (f'<figure style="margin:0 0 16px"><img src="{anh}" alt="{e(title_name)}" width="{aw}" height="{ah}" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block">'
+                    f'<figcaption style="font-size:13px;color:var(--mute);margin-top:4px">{nguon}</figcaption></figure>')
         shop_items = m.get("shopee") or []
         mua = ""
         noi = "".join(f'<li><a href="/{c}/">Ăn gì ở {e(cities[c])}</a></li>' for c in noi_co.get(slug, []))
@@ -219,7 +245,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
         os.makedirs(out, exist_ok=True)
         open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(
             page(f"Cách làm {lc(title_name)} tại nhà, nguyên liệu và từng bước | Hôm nay ăn gì", desc, path, body, ld)
-            .replace("https://homnayangi.xyz/web.png", "https://homnayangi.xyz" + (anh or "/web.png")))
+            .replace("https://homnayangi.xyz/web.png", urllib.parse.urljoin("https://homnayangi.xyz", anh or "/web.png")))
         urls.append((path, "0.7"))
         cards.append((slug, title_name, kname if vid else "", len(ps)))
         if ct:
