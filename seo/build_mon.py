@@ -6,7 +6,7 @@ Gọi từ seo/build.py (trả về danh sách url để đưa vào sitemap). Ch
 Mỗi trang: tên món, video (nếu có), đồ dùng/nguyên liệu mua trên Shopee (link tiếp thị liên kết),
 quán giao món đó theo thành phố (ShopeeFood), nút mở app chọn món.
 """
-import collections, hashlib, importlib.util, json, os, unicodedata, re, html, urllib.parse
+import collections, hashlib, importlib.util, json, os, sys, unicodedata, re, html, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KENH = {
@@ -142,6 +142,8 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
                 known.setdefault(x["name"], (meal, x))
     spec_tp = importlib.util.spec_from_file_location("thanh_pho", os.path.join(ROOT, "seo", "thanh_pho.py"))
     tp = importlib.util.module_from_spec(spec_tp); spec_tp.loader.exec_module(tp)
+    sys.path.insert(0, os.path.join(ROOT, "seo"))
+    import noi_tet as nt
     noi_co = {}  # slug món -> thành phố coi đây là món quen
     for c, xs in tp.DAC_SAN.items():
         for _, sl in xs:
@@ -221,6 +223,7 @@ def build(d=None, page=None, crumbs=None, shop_card=None):
             nhom_cua = [(s, t) for s, t, _, loc in NHOM if loc(name, ct, m)]
             if nhom_cua:
                 lien += "<p>Xem thêm: " + " · ".join(f'<a href="/mon/{s}/">{e(t)}</a>' for s, t in nhom_cua) + "</p>"
+        lien += nt.cho_mon(slug)
         quan = (f'<a class="cta" href="{e(app)}">🎲 Lười nấu? Tìm quán {e(lc(name))} gần bạn<small>miễn phí, không cần cài app</small></a>'
                 f'\n<h2>Quán có {e(nhan)} giao tận nơi</h2>\n{shops}') if not rieng else \
                f'<a class="cta" href="{e(app)}">🎲 Chưa biết hôm nay ăn gì? Xóc quẻ chọn món<small>miễn phí, không cần cài app</small></a>'
