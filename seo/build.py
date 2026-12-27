@@ -6,7 +6,7 @@ Sinh ra: /<thanh-pho>/index.html, /<thanh-pho>/<bua>/index.html, sitemap.xml, ro
 Chỉ làm trang cho thành phố đã có quán (tránh trang rỗng, mỏng nội dung).
 """
 import collections, importlib.util
-import json, html, os, unicodedata, datetime, re
+import json, html, os, unicodedata, datetime, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://homnayangi.xyz"
@@ -148,6 +148,8 @@ def build():
     nau = mon_ct()
     sp = importlib.util.spec_from_file_location("thanh_pho", os.path.join(ROOT, "seo", "thanh_pho.py"))
     tp = importlib.util.module_from_spec(sp); sp.loader.exec_module(tp)
+    sys.path.insert(0, os.path.join(ROOT, "seo"))
+    import noi_tet as nt
     dem = collections.Counter(p.get("cityId") or "ha-noi" for p in partners)
     co_trang = {c["id"]: c["name"] for c in d["cities"] if dem[c["id"]] >= MIN_PARTNERS}
     ten_mon = lambda t: f'<a href="/mon/{nau[t.lower()]}/">{e(t)}</a>' if t.lower() in nau else e(t)
@@ -249,6 +251,7 @@ def build():
             them += (f"<h2>Món quen của {e(city)}</h2><p>Người ở xa tới {e(city)} hay hỏi: "
                      + ", ".join(f'<a href="/mon/{s_}/">{e(t_)}</a>' if s_ and os.path.exists(os.path.join(ROOT, "mon", s_, "index.html")) else e(t_) for t_, s_ in ds)
                      + ". Món có gạch chân là có công thức tự nấu.</p>")
+        them += nt.cho_thanh_pho(cid, city)
         g = tp.gan(cid, co_trang)
         if g:
             them += "<h2>Ăn gì ở nơi gần đây?</h2><ul class=\"links\">" + "".join(f'<li><a href="/{x}/">Ăn gì ở {e(co_trang[x])}</a></li>' for x in g) + "</ul>"

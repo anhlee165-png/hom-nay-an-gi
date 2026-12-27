@@ -2,7 +2,7 @@
 AL Group 25/12/2026. Hàng hoá ở seo/hang_tet.json: 'p' = shopid/itemid; giá, sao, lượt bán theo Shopee ngày cap_nhat."""
 import json, os, html, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_mon import cong_thuc, ld_cong_thuc, thoi_gian, slugify, lc
+from build_mon import anh_commons, cong_thuc, ld_cong_thuc, thoi_gian, slugify, lc
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 e = lambda t: html.escape(str(t), quote=True)
 GHI = ('<p style="font-size:13px;color:var(--mute)">Các nút Shopee là liên kết tiếp thị liên kết: bạn mua giá vẫn như bình thường, homnayangi nhận một phần '
@@ -52,6 +52,8 @@ HOP = {"Miến gà": ["688445715/25016633249"], "Thịt heo ngâm nước mắm"
 
 # lời mở, lỗi hay gặp, thay nguyên liệu, hỏi đáp riêng cho từng món Tết
 THEM = json.load(open(os.path.join(ROOT, "seo", "them_tet.json"), encoding="utf-8"))
+
+ANH = json.load(open(os.path.join(ROOT, "seo", "anh_tet.json"), encoding="utf-8"))  # ảnh thật giấy phép tự do, Wikimedia Commons
 
 def muc(tieu_de, cap):
     return f"<h2>{e(tieu_de)}</h2>" + "".join(f'<div class="card"><b>{e(a)}</b><p style="margin:4px 0 0">{e(b)}</p></div>' for a, b in cap)
@@ -147,13 +149,18 @@ def build(page, crumbs):
         desc = t.get("ta", desc)
         mo = f'<p>{e(t["mo"])}</p>' if t.get("mo") else ""
         them = "".join(muc(k, t[m]) for k, m in [("Lỗi hay gặp và cách chữa", "loi"), ("Thiếu nguyên liệu thì thay bằng gì?", "thay"), (f"Hỏi nhanh về {lc(ten)}", "hoi")] if t.get(m))
-        ld = ld_cong_thuc(ten, path, desc, c, None)
+        hinh, anh = "", None
+        if ten in ANH:
+            anh, aw, ah, nguon = anh_commons(ANH[ten])
+            hinh = (f'<figure style="margin:0 0 16px"><img src="{anh}" alt="{e(ANH[ten].get("alt", ten))}" width="{aw}" height="{ah}" style="width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:16px;display:block">'
+                    f'<figcaption style="font-size:13px;color:var(--mute);margin-top:4px">{nguon}</figcaption></figure>')
+        ld = ld_cong_thuc(ten, path, desc, c, None, anh)
         if c.get("cho"):  # tổng thời gian thật còn cộng ngày chờ nên không ghi totalTime
             ld.pop("totalTime")
         ghi(page, crumbs, path, ten, f"Cách làm {lc(ten)} ngày Tết, từng bước dễ theo | Hôm nay ăn gì", desc,
             f"""<h1>Cách làm {e(lc(ten))} ngày Tết</h1>
 <p class="lead">Món quen trong mâm cỗ {e(c["vung"])}. {len(c["buoc"])} bước, làm khoảng {thoi_gian(c["phut"])}{", chưa tính thời gian chờ" if c.get("cho") else ""}.</p>
-{mo}
+{hinh}{mo}
 {cong_thuc(ten, c)}
 {cho}
 <div class="card"><b>Bảo quản</b><p style="margin:4px 0 0">{e(c["luu"])}</p></div>
