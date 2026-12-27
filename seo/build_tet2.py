@@ -32,8 +32,8 @@ MAM = [
         ("Củ kiệu tôm khô", "T:Củ kiệu tôm khô"), ("Lạp xưởng", None), ("Chả giò", "cha-gio"), ("Gỏi cuốn", "goi-cuon"), ("Dưa giá", None)]),
 ]
 KE = [
-    ("Trước Tết 2 tuần", "Mua đồ khô: miến, măng, nấm, bánh tráng, nước mắm, lạp xưởng. Đặt khuôn, nồi, khay nếu cần giao hàng."),
-    ("Trước Tết 5 đến 7 ngày", "Muối dưa hành, dưa món, ngâm củ kiệu. Cuốn chả giò, xếp khay cất ngăn đông."),
+    ("Trước Tết 2 tuần", "Mua đồ khô: miến, măng, nấm, bánh tráng, nước mắm, lạp xưởng. Đặt khuôn, nồi, khay nếu cần giao hàng. Ngâm củ kiệu vì cần 7 đến 10 ngày mới ngấm."),
+    ("Trước Tết 5 đến 7 ngày", "Muối dưa hành, làm dưa món. Cuốn chả giò, xếp khay cất ngăn đông."),
     ("Trước Tết 2 đến 3 ngày", "Gói và luộc bánh chưng, bánh tét. Ngâm măng, luộc lại nhiều nước. Kho nồi thịt."),
     ("Ngày làm cỗ", "Luộc gà, nấu canh, đồ xôi, chiên nem sau cùng để lên mâm còn nóng giòn."),
 ]
@@ -49,6 +49,32 @@ def duong(s):
 # hàng gợi ý theo món: chỉ món thật sự dùng tới
 HOP = {"Miến gà": ["688445715/25016633249"], "Thịt heo ngâm nước mắm": ["1072058003/43151415170"], "Dưa món": ["1072058003/43151415170"],
        "Củ kiệu tôm khô": ["305913391/14723122780"], "Canh khổ qua dồn thịt": ["688445715/25016633249"], "Thịt đông": ["1072058003/43151415170"]}
+
+# lời mở, lỗi hay gặp, thay nguyên liệu, hỏi đáp riêng cho từng món Tết
+THEM = json.load(open(os.path.join(ROOT, "seo", "them_tet.json"), encoding="utf-8"))
+
+def muc(tieu_de, cap):
+    return f"<h2>{e(tieu_de)}</h2>" + "".join(f'<div class="card"><b>{e(a)}</b><p style="margin:4px 0 0">{e(b)}</p></div>' for a, b in cap)
+
+LICH_SAM = [
+    ("Từ nay tới Chủ nhật 24/1", "Đặt đồ khô và đồ dùng giao hàng: miến, măng, nấm, bánh tráng, nồi, khuôn, hũ thuỷ tinh. Ngâm củ kiệu trong tuần 24 đến 27/1 cho kịp ngấm."),
+    ("Thứ Bảy 30/1 (23 tháng Chạp, cúng ông Táo)", "Mua đồ cúng ông Táo, dọn bếp và tủ lạnh lấy chỗ. Bắt đầu muối dưa hành, làm dưa món."),
+    ("Chủ nhật 31/1 đến thứ Ba 2/2 (24 đến 26 Chạp)", "Mua bánh mứt, hạt, trà, nước ngọt, bao lì xì. Mua lá, nếp, đậu xanh nếu tự gói bánh. Làm thịt ngâm mắm."),
+    ("Thứ Tư 3/2 và thứ Năm 4/2 (27 và 28 Chạp)", "Gói, luộc bánh. Mua thịt, gà, giò chả, rau củ để được lâu. Hoa và mâm quả mua đợt này còn tươi qua Tết."),
+    ("Thứ Sáu 5/2 (29 Chạp, giao thừa)", "Chỉ mua thêm rau thơm, đậu hũ, bún tươi. Năm nay không có ngày 30 Tết nên đừng để dành việc sang hôm sau."),
+]
+LUONG_SAM = [
+    ("Bánh chưng hoặc bánh tét", "2 đến 3 cái cỡ vừa"), ("Gà", "1 con cúng giao thừa, thêm 1 con cất ngăn đông nếu cúng nhiều bữa"),
+    ("Thịt heo", "2 đến 3 kg cho cả món kho, canh và nem"), ("Giò, chả", "1 kg"), ("Trứng", "20 quả"),
+    ("Rau củ để lâu", "bắp cải, cà rốt, su hào, bí: khoảng 4 đến 5 kg"), ("Rau lá", "đủ ăn 2 ngày, phần sau mua khi chợ mở lại"),
+    ("Miến, măng, nấm khô", "500 g miến, 200 g măng, 100 g nấm"), ("Bánh mứt, hạt", "1 đến 1,5 kg tất cả các loại"),
+]
+HOI_SAM = [
+    ("Tết 2027 rơi vào ngày nào?", "Mùng 1 Tết Đinh Mùi là thứ Bảy 6/2/2027. Giao thừa là đêm thứ Sáu 5/2, tức 29 tháng Chạp, vì tháng này không có ngày 30."),
+    ("Nên mua gì online, mua gì ngoài chợ?", "Đồ khô, bánh kẹo đóng gói, đồ trang trí và đồ bếp mua online để so giá. Thịt cá, rau, hoa và trái cây nên xem tận tay ngoài chợ."),
+    ("Mua đồ khô cần nhìn gì?", "Xem ngày sản xuất, hạn dùng, tên nơi sản xuất và đánh giá có ảnh thật. Măng, mộc nhĩ, tôm khô màu quá trắng hoặc quá đỏ thì nên bỏ qua."),
+    ("Làm sao để không lãng phí?", "Chia thịt thành phần đủ một bữa rồi mới cấp đông, ghi ngày lên túi. Ăn hết đồ tươi trước, đồ khô để sau. Bánh mứt chỉ bóc từng gói."),
+]
 
 def ghi(page, crumbs, path, ten, title, desc, body, them=None):
     d = os.path.join(ROOT, *path.strip("/").split("/"))
@@ -73,7 +99,13 @@ def build(page, crumbs):
         f"""<h1>Sắm Tết 2027: cần mua gì, mua lúc nào?</h1>
 <p class="lead">Mùng 1 Tết Đinh Mùi là thứ Bảy 6/2/2027. Đồ khô và đồ dùng nên đặt trước ngày 24/1 vì sát Tết hàng hay giao chậm. Dưới đây là {n} món từ 4,7 sao, từ 1.000 lượt bán trên Shopee.</p>
 <div class="card"><b>Mẹo khỏi mua thừa</b><p style="margin:4px 0 0">Ghi thực đơn mâm cỗ trước rồi mới lên danh sách. Năm nay tháng Chạp chỉ có 29 ngày, chợ thường mở lại sau mùng 3, nên đồ tươi tính đủ cho khoảng 3 đến 4 ngày là vừa.</p></div>
+<h2>Lịch sắm Tết theo từng ngày</h2>
+{"".join(f'<div class="card"><b>{e(a)}</b><p style="margin:4px 0 0">{e(b)}</p></div>' for a, b in LICH_SAM)}
+<h2>Nhà 4 người nên mua bao nhiêu?</h2>
+<p>Mức gợi ý cho khoảng 4 ngày Tết, có vài lượt khách. Nhà về quê hoặc ăn cỗ ở ông bà thì bớt một nửa đồ tươi.</p>
+<div class="card"><ul style="margin:0;padding-left:20px">{"".join(f"<li><b>{e(a)}:</b> {e(b)}</li>" for a, b in LUONG_SAM)}</ul></div>
 {nhom}
+{muc("Hỏi nhanh khi sắm Tết", HOI_SAM)}
 <a class="cta" href="/tet/mam-co/">🧧 Xem gợi ý mâm cỗ ba miền<small>kèm món đã có công thức</small></a>
 <p>Cần nồi, chảo, máy xay thì xem <a href="/do-bep/">đồ bếp đáng mua</a>.</p>
 {GHI}""")
@@ -111,15 +143,21 @@ def build(page, crumbs):
         khac = sorted((k for k in ct if k != ten), key=lambda k: (ct[k]["mien"] != c["mien"], k))[:5]
         cho = f'<p><b>Lưu ý thời gian:</b> {e(c["cho"])}.</p>' if c.get("cho") else ""
         desc = f"Cách làm {lc(ten)} ngày Tết: {len(c['nl'])} nguyên liệu, {len(c['buoc'])} bước, khoảng {thoi_gian(c['phut'])}. Kèm cách bảo quản."
+        t = THEM.get(ten, {})
+        desc = t.get("ta", desc)
+        mo = f'<p>{e(t["mo"])}</p>' if t.get("mo") else ""
+        them = "".join(muc(k, t[m]) for k, m in [("Lỗi hay gặp và cách chữa", "loi"), ("Thiếu nguyên liệu thì thay bằng gì?", "thay"), (f"Hỏi nhanh về {lc(ten)}", "hoi")] if t.get(m))
         ld = ld_cong_thuc(ten, path, desc, c, None)
         if c.get("cho"):  # tổng thời gian thật còn cộng ngày chờ nên không ghi totalTime
             ld.pop("totalTime")
         ghi(page, crumbs, path, ten, f"Cách làm {lc(ten)} ngày Tết, từng bước dễ theo | Hôm nay ăn gì", desc,
             f"""<h1>Cách làm {e(lc(ten))} ngày Tết</h1>
 <p class="lead">Món quen trong mâm cỗ {e(c["vung"])}. {len(c["buoc"])} bước, làm khoảng {thoi_gian(c["phut"])}{", chưa tính thời gian chờ" if c.get("cho") else ""}.</p>
+{mo}
 {cong_thuc(ten, c)}
 {cho}
 <div class="card"><b>Bảo quản</b><p style="margin:4px 0 0">{e(c["luu"])}</p></div>
+{them}
 {"<h2>Nguyên liệu, đồ dùng mua sẵn</h2>" + mua if mua else ""}
 <h2>Món Tết khác</h2>
 <ul class="links">{"".join(f'<li><a href="/tet/{slugify(k)}/">{e(k)}</a> <small>· miền {e(ct[k]["mien"])}</small></li>' for k in khac)}</ul>
