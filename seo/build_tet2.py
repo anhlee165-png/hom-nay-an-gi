@@ -88,6 +88,13 @@ def build(page, crumbs):
         f"""<h1>Mâm cỗ Tết ba miền gồm những món gì?</h1>
 <p class="lead">Mỗi nhà một nếp, dưới đây là những món hay gặp ở từng miền để bạn chọn cho vừa số người ăn. Món có đường dẫn là món đã có công thức từng bước.</p>
 {mam}
+<h2>Nhà ít người thì chọn món thế nào?</h2>
+<p>Không cần làm đủ danh sách. Một mâm gọn cho 4 người nên có đủ năm vị trí, mỗi vị trí chọn một món:</p>
+<ul><li><b>Bánh hoặc xôi:</b> bánh chưng, bánh tét hoặc xôi gấc.</li><li><b>Món mặn chính:</b> gà luộc (Bắc), thịt heo ngâm mắm (Trung), thịt kho trứng (Nam).</li><li><b>Món chiên hoặc cuốn:</b> nem rán, chả giò, cuốn thịt heo.</li><li><b>Canh:</b> măng khô chân giò, miến gà hoặc khổ qua dồn thịt.</li><li><b>Món chua giải ngấy:</b> dưa hành, dưa món hoặc củ kiệu.</li></ul>
+<h2>Ba miền khác nhau ở đâu?</h2>
+<p>Miền Bắc Tết lạnh nên có thịt đông, canh măng và bánh chưng gói lá dong. Mâm cổ truyền hay bày 4 bát, 4 đĩa, nhiều người hiểu là bốn mùa, bốn phương; nhà làm cỗ to thì 6 bát, 6 đĩa hoặc hơn.</p>
+<p>Miền Trung chuộng món ngâm, món cuốn để được lâu và đậm vị: thịt ngâm nước mắm, tré, chả bò, ăn với dưa món và bánh tráng.</p>
+<p>Miền Nam trời nắng, mâm cỗ có nồi thịt kho nước dừa ăn mấy ngày và canh khổ qua, nhiều người nấu với ý mong cái khổ của năm cũ qua đi.</p>
 <h2>Làm món nào trước?</h2>
 {ke}
 <h2>Đồ khô nên mua trước</h2>
