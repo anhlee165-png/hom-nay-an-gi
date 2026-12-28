@@ -292,6 +292,13 @@ def build():
         urls += b2.build(page, crumbs)
     except Exception as ex:
         print("LỖI build_tet2:", ex)
+    # dữ liệu gọn cho app điện thoại (/app/du-lieu.json), thêm 28/12
+    try:
+        spec = importlib.util.spec_from_file_location("build_app", os.path.join(ROOT, "seo", "build_app.py"))
+        ba = importlib.util.module_from_spec(spec); spec.loader.exec_module(ba)
+        ba.build()
+    except Exception as ex:
+        print("LỖI build_app:", ex)
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + \
          "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{pr}</priority></url>\n" for u, pr in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(sm)
