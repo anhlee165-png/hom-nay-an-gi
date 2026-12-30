@@ -234,15 +234,15 @@ def build():
             if not any((t in t0 or t0 in t) and len({x["id"] for x in ps} & {x["id"] for x in p0}) >= 0.7 * len(ps) for t0, p0 in gon):
                 gon.append((t, ps))
         dong = gon[:12]
-        title = f"Ăn gì ở {city}? {len(cp)} quán giao tận nơi, chọn theo món và theo bữa"
-        desc = (f"Hôm nay ăn gì ở {city}: {len(cp)} quán đặt được trên ShopeeFood"
+        title = f"Ăn gì ở {city}? {len(cp)} quán ăn ở {city} giao tận nơi, chọn theo món"
+        desc = (f"Hôm nay ăn gì ở {city}: {len(cp)} quán ăn, quán nước đặt được trên ShopeeFood"
                 + (", nhiều nhất là " + ", ".join(f"{t} ({len(ps)} quán)" for t, ps in dong[:4]) if dong else "")
                 + ". Chọn theo bữa hoặc xóc quẻ cho trời chọn.")
         li = "".join(f'<div class="card"><h3 style="margin:0"><a href="/{cid}/{s}/">{e(q)} ở {e(city)}?</a></h3><p style="margin:4px 0 0;color:var(--mute)">{n1} món · {n2} quán</p></div>'
                      for s, q, _, n1, n2 in meal_links)
         them = ""
         if dong:
-            them += f"<h2>Món nào ở {e(city)} có nhiều quán giao?</h2>" + "".join(
+            them += f"<h2>Quán ăn ở {e(city)} theo món</h2>" + "".join(
                 f'<div class="card"><h3 style="margin:0">{e(t[:1].upper() + t[1:])} <span style="font-weight:400;font-size:14px;color:var(--mute)">· {len(ps)} quán</span></h3><ul class="links">'
                 + "".join(f'<li><a href="{e(p["links"][0])}" rel="sponsored nofollow noopener" target="_blank">{e(p["name"])}</a></li>' for p in ps[:4])
                 + "</ul></div>" for t, ps in dong)
